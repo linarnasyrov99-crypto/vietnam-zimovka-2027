@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Вьетнам · Зимовка в январе 2027 — Калькулятор и гид</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="eyebrow">Январь 2027 · 2 взрослых · 6 ч × 4 дн/нед</span>
+        <span class="badge-window">Окно без Тета: 11 янв – 3 фев</span>
+      </div>
+      <h1>Зимовка во Вьетнаме</h1>
+      <p class="hero-sub">
+        Калькулятор бюджета, честное сравнение пакета на 14 ночей vs самостоятельной поездки, районы с нормальным интернетом и прямые ссылки на бронь.
+      </p>
+
+      <nav class="main-tabs" role="tablist" aria-label="Разделы планировщика">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="calc">Калькулятор</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="compare">Пакет vs Сам (14 ночей)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="districts">Районы и жильё</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="links">Ссылки и чек-лист</button>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <!-- TAB 1: CALCULATOR -->
+      <section id="tab-calc" class="tab-panel active" role="tabpanel">
+        <div class="calc-grid">
+          <div class="controls-col">
+            <div class="card control-card">
+              <div class="control-group">
+                <div class="label-row">
+                  <label>Формат поездки</label>
+                  <span class="hint" id="mode-hint">Полная свобода дат и жилья</span>
+                </div>
+                <div class="segmented" data-control="mode">
+                  <button type="button" class="seg-btn active" data-value="diy">Самостоятельно</button>
+                  <button type="button" class="seg-btn" data-value="package">Пакетный тур (14 н.)</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="label-row">
+                  <label>Курорт</label>
+                  <span class="hint" id="resort-weather-hint">+26…+28°C · вода +24°C</span>
+                </div>
+                <div class="segmented three" data-control="resort">
+                  <button type="button" class="seg-btn" data-value="phuquoc">Фукуок</button>
+                  <button type="button" class="seg-btn active" data-value="nhatrang">Нячанг</button>
+                  <button type="button" class="seg-btn" data-value="danang">Дананг</button>
+                </div>
+                <p class="inline-note hidden" id="danang-package-note">
+                  В Дананг пакетных чартеров из регионов РФ почти нет — для расчёта показан самостоятельный вариант.
+                </p>
+              </div>
+
+              <div class="control-group">
+                <div class="label-row">
+                  <label>Город вылета</label>
+                  <span class="hint" id="city-hint">Без переезда на машине</span>
+                </div>
+                <div class="segmented four" data-control="city">
+                  <button type="button" class="seg-btn active" data-value="ufa">Уфа</button>
+                  <button type="button" class="seg-btn" data-value="ekb">Екб</button>
+                  <button type="button" class="seg-btn" data-value="kzn">Казань</button>
+                  <button type="button" class="seg-btn" data-value="ren">Оренбург</button>
+                </div>
+              </div>
+
+              <div class="control-group hidden" id="transfer-group">
+                <div class="label-row">
+                  <label>Как добраться из Уфы до аэропорта</label>
+                  <span class="hint" id="transfer-hint">Бензин + парковка в аэропорту</span>
+                </div>
+                <div class="segmented" data-control="transfer">
+                  <button type="button" class="seg-btn active" data-value="car">На машине + парковка</button>
+                  <button type="button" class="seg-btn" data-value="plane">Самолётом (×2)</button>
+                </div>
+              </div>
+
+              <div class="control-group" id="days-group">
+                <div class="label-row">
+                  <label for="days-slider">Длительность поездки</label>
+                  <span class="mono-pill" id="days-value">18 дней</span>
+                </div>
+                <input type="range" id="days-slider" min="14" max="21" step="1" value="18" />
+                <div class="range-marks">
+                  <span>14 дн (2 нед)</span>
+                  <span id="work-split-label">10 раб. / 8 вых.</span>
+                  <span>21 дн (3 нед)</span>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="label-row">
+                  <label>Уровень жилья (с Wi-Fi и столом)</label>
+                  <span class="hint" id="housing-hint">Кондо или отель 3*</span>
+                </div>
+                <div class="segmented" data-control="housing">
+                  <button type="button" class="seg-btn active" data-value="comfort">Апарты / отель 3*</button>
+                  <button type="button" class="seg-btn" data-value="hotel4">Отель 4* с завтраком</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="label-row">
+                  <label>Питание на двоих</label>
+                  <span class="hint" id="food-hint">Кафе + кофейни + фрукты</span>
+                </div>
+                <div class="segmented" data-control="food">
+                  <button type="button" class="seg-btn active" data-value="normal">Комфорт</button>
+                  <button type="button" class="seg-btn" data-value="plus">Рестораны чаще</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="label-row">
+                  <label>Передвижение на месте</label>
+                  <span class="hint" id="transport-hint">Безопасно без категории А</span>
+                </div>
+                <div class="segmented" data-control="transport">
+                  <button type="button" class="seg-btn active" data-value="grab">Такси Grab</button>
+                  <button type="button" class="seg-btn" data-value="bike">Аренда байка</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-col" id="summary-anchor">
+            <div class="card summary-card">
+              <div class="summary-header">
+                <div>
+                  <span class="summary-kicker" id="summary-kicker">Нячанг · Самостоятельно · 18 дн.</span>
+                  <div class="total-amount" id="total-rub">298 200 ₽</div>
+                  <div class="total-sub" id="total-usd">≈ $3 593 · 16 567 ₽/день на двоих</div>
+                </div>
+                <button type="button" class="icon-copy-btn" id="copy-summary-btn" title="Скопировать расчёт">
+                  Скопировать
+                </button>
+              </div>
+
+              <div class="delta-banner" id="delta-banner"></div>
+
+              <div class="stacked-bar" id="stacked-bar" aria-label="Структура бюджета"></div>
+              <div class="bar-legend" id="bar-legend"></div>
+
+              <div class="breakdown-list" id="breakdown-list"></div>
+
+              <div class="summary-footer-actions">
+                <a class="cta-link primary" id="dynamic-flight-link" href="#" target="_blank" rel="noopener noreferrer">
+                  Проверить билеты / туры →
+                </a>
+                <button type="button" class="cta-link secondary" id="goto-districts-btn">
+                  Посмотреть районы →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: PACKAGE VS DIY -->
+      <section id="tab-compare" class="tab-panel" role="tabpanel">
+        <div class="section-intro">
+          <h2>Пакетный тур на 14 ночей vs Самостоятельно</h2>
+          <p>Сравнение на двоих с вылетом из Уфы / Екатеринбурга в середине января 2027 (после 10 января, до Тета). В пакет включены перелёт, багаж, отель с завтраками, трансфер и базовая страховка; еда днём, экскурсии, Grab и eSIM считаются сверху одинаково.</p>
+        </div>
+
+        <div class="compare-grid" id="compare-cards"></div>
+
+        <div class="card verdict-card">
+          <h3>Короткий вердикт для зимовки с работой</h3>
+          <div class="verdict-grid">
+            <div class="verdict-item good">
+              <strong>Когда брать пакет (14 ночей)</strong>
+              <p>Если летите на <b>Фукуок</b> ровно на 2 недели: прямой чартер из Уфы или Екб + отель 3–4* часто дешевле на 15–35 тыс. ₽, без пересадок и беготни с трансфером. Главное — заранее по фото и отзывам проверить письменный стол и стабильность Wi-Fi в конкретном отеле.</p>
+            </div>
+            <div class="verdict-item info">
+              <strong>Когда ехать самостоятельно</strong>
+              <p>Если выбираете <b>Нячанг</b> или срок <b>17–21 день</b>: за те же деньги вы снимете полноценные апартаменты в новом ЖК (отдельная спальня, стол, кухня, оптика 100+ Мбит/с), не привязаны к расписанию чартера и легко комбинируете работу с поездками в Далат.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: DISTRICTS -->
+      <section id="tab-districts" class="tab-panel" role="tabpanel">
+        <div class="section-intro">
+          <h2>Оптимальные районы для жилья и работы</h2>
+          <p>Отбирали с учётом графика 6 часов × 4 дня в неделю: стабильная оптика, тишина для созвонов, кофейни рядом и удобный выход к морю.</p>
+        </div>
+
+        <div class="district-filter" role="group" aria-label="Фильтр по курорту">
+          <button type="button" class="pill-btn active" data-district-resort="all">Все курорты</button>
+          <button type="button" class="pill-btn" data-district-resort="phuquoc">Фукуок</button>
+          <button type="button" class="pill-btn" data-district-resort="nhatrang">Нячанг</button>
+          <button type="button" class="pill-btn" data-district-resort="danang">Дананг</button>
+        </div>
+
+        <div class="districts-grid" id="districts-grid"></div>
+
+        <div class="card avoid-card">
+          <h3>Где НЕ стоит селиться, если планируешь работать</h3>
+          <ul class="avoid-list">
+            <li><b>Grand World (север Фукуока):</b> красивая «Венеция» на 1 вечер, но жить там 2–3 недели неудобно — далеко от нормальных кафе, завышенные цены и ощущение декорации.</li>
+            <li><b>Сама зона Камрань (отели у аэропорта):</b> закрытые резорты в 35–40 км от Нячанга. На 3 недели с работой станет скучно, а за едой и кофейнями придётся ездить на такси.</li>
+            <li><b>Центр туристических баров (ул. Biet Thu в Нячанге, шумные переулки An Thuong в Дананге):</b> музыка до ночи мешает высыпаться перед рабочим днём. Лучше брать 2–3 линию или соседний спокойный квартал.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TAB 4: LINKS & CHECKLIST -->
+      <section id="tab-links" class="tab-panel" role="tabpanel">
+        <div class="section-intro">
+          <h2>Прямые ссылки и чек-лист подготовки</h2>
+          <p>Собрали проверенные площадки (включая те, где проходят карты РФ) и список дел перед вылетом — галочки сохраняются в браузере.</p>
+        </div>
+
+        <div class="links-grid">
+          <div class="card link-group-card">
+            <h3>Авиабилеты</h3>
+            <div class="link-list">
+              <a href="https://www.aviasales.ru/routes/ufa/pqc" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Aviasales · Уфа → Фукуок</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.aviasales.ru/routes/ufa/cxr" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Aviasales · Уфа → Нячанг (Камрань)</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.aviasales.ru/routes/svx/cxr" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Aviasales · Екатеринбург → Нячанг</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.aviasales.ru/routes/svx/pqc" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Aviasales · Екатеринбург → Фукуок</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.aviasales.ru/routes/kzn/dad" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Aviasales · Казань → Дананг</span>
+                <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card link-group-card">
+            <h3>Пакетные туры (14 ночей)</h3>
+            <div class="link-list">
+              <a href="https://level.travel/search/Ufa-RU-to-Any-VN" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Level.Travel · Туры во Вьетнам из Уфы</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://level.travel/search/Yekaterinburg-RU-to-Any-VN" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Level.Travel · Туры из Екатеринбурга</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://travelata.ru/vietnam" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Travelata · Все туры во Вьетнам</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://onlinetours.ru/tury/vietnam" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>OnlineTours · Чартеры и отели</span>
+                <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card link-group-card">
+            <h3>Жильё (оплата картами РФ и валютой)</h3>
+            <div class="link-list">
+              <a href="https://ostrovok.ru/hotel/vietnam/phu_quoc/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Ostrovok · Отели и апарты Фукуок</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://ostrovok.ru/hotel/vietnam/nha_trang/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Ostrovok · Кондо и отели Нячанг</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://ostrovok.ru/hotel/vietnam/da_nang/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Ostrovok · Апартаменты Дананг</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://ru.trip.com/hotels/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Trip.com · Азиатский выбор + карты РФ</span>
+                <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card link-group-card">
+            <h3>Связь, страховка и такси</h3>
+            <div class="link-list">
+              <a href="https://cherehapa.ru/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Cherehapa · Медстраховка (проверь опцию байка)</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.grab.com/vn/en/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Grab · Такси и доставка еды во Вьетнаме</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://vietteltelecom.vn/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Viettel · Лучшая связь и 4G/5G eSIM</span>
+                <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card checklist-card">
+          <div class="checklist-header">
+            <h3>Чек-лист перед вылетом</h3>
+            <span class="mono-pill" id="checklist-progress">0 / 7</span>
+          </div>
+          <div class="checklist-items" id="checklist-items"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MOBILE STICKY SUMMARY BAR -->
+  <div class="mobile-sticky-bar" id="mobile-sticky-bar">
+    <div class="mobile-sticky-info">
+      <span class="mobile-sticky-label" id="mobile-sticky-label">Нячанг · 18 дн.</span>
+      <strong class="mobile-sticky-total" id="mobile-sticky-total">298 200 ₽</strong>
+    </div>
+    <button type="button" class="mobile-sticky-btn" id="mobile-jump-btn">Смета ↑</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
