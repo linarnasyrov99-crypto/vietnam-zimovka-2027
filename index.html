@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Вьетнам · Зимовка в январе 2027 — Калькулятор и гид</title>
+  <title>Зимовка в Азии · Январь–февраль 2027 — Фукуок, Нячанг, Краби</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
@@ -13,18 +13,18 @@
   <div class="app-shell">
     <header class="hero">
       <div class="hero-top">
-        <span class="eyebrow">Январь 2027 · 2 взрослых · 6 ч × 4 дн/нед</span>
-        <span class="badge-window">Окно без Тета: 11 янв – 3 фев</span>
+        <span class="eyebrow">Январь–февраль 2027 · 2 взрослых · 6 ч × 4 дн/нед</span>
+        <span class="badge-window">Фукуок + Нячанг + Краби</span>
         <span class="badge-live" id="live-prices-badge">Загружаю цены Aviasales…</span>
       </div>
-      <h1>Зимовка во Вьетнаме</h1>
+      <h1>Зимовка в Азии</h1>
       <p class="hero-sub">
         Калькулятор бюджета, честное сравнение пакета на 14 ночей vs самостоятельной поездки, районы с нормальным интернетом и прямые ссылки на бронь.
       </p>
 
       <nav class="main-tabs" role="tablist" aria-label="Разделы планировщика">
         <button class="tab-btn active" role="tab" aria-selected="true" data-tab="calc">Калькулятор</button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-tab="compare">Пакет vs Сам (14 ночей)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="compare">Вьетнам: пакет vs сам</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="districts">Районы и жильё</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="links">Ссылки и чек-лист</button>
       </nav>
@@ -52,13 +52,14 @@
                   <label>Курорт</label>
                   <span class="hint" id="resort-weather-hint">+26…+28°C · вода +24°C</span>
                 </div>
-                <div class="segmented three" data-control="resort">
+                <div class="segmented four" data-control="resort">
                   <button type="button" class="seg-btn" data-value="phuquoc">Фукуок</button>
                   <button type="button" class="seg-btn active" data-value="nhatrang">Нячанг</button>
                   <button type="button" class="seg-btn" data-value="danang">Дананг</button>
+                  <button type="button" class="seg-btn" data-value="krabi">Краби</button>
                 </div>
                 <p class="inline-note hidden" id="danang-package-note">
-                  В Дананг пакетных чартеров из регионов РФ почти нет — для расчёта показан самостоятельный вариант.
+                  В Дананг и Краби прямых пакетных чартеров из регионов РФ почти нет — для расчёта показан самостоятельный вариант.
                 </p>
               </div>
 
@@ -174,7 +175,7 @@
           <div class="live-deals-head">
             <div>
               <h3>Живые билеты на Aviasales (от 4 янв – фев 2027)</h3>
-              <p class="live-deals-sub" id="live-deals-sub">Нячанг и Фукуок · туда-обратно, разные города (open-jaw) и в одну сторону · каждый час до 10 янв</p>
+              <p class="live-deals-sub" id="live-deals-sub">Нячанг, Фукуок и Краби · туда-обратно, разные города (open-jaw) и в одну сторону · каждый час до 10 янв</p>
             </div>
             <span class="mono-pill" id="live-deals-updated">—</span>
           </div>
@@ -218,6 +219,7 @@
           <button type="button" class="pill-btn" data-district-resort="phuquoc">Фукуок</button>
           <button type="button" class="pill-btn" data-district-resort="nhatrang">Нячанг</button>
           <button type="button" class="pill-btn" data-district-resort="danang">Дананг</button>
+          <button type="button" class="pill-btn" data-district-resort="krabi">Краби</button>
         </div>
 
         <div class="districts-grid" id="districts-grid"></div>
@@ -263,6 +265,14 @@
                 <span>Aviasales · Казань → Дананг</span>
                 <span class="arrow">↗</span>
               </a>
+              <a href="https://www.aviasales.ru/routes/svx/kbv" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Aviasales · Екатеринбург → Краби (Таиланд)</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.aviasales.ru/routes/ufa/kbv" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Aviasales · Уфа → Краби (Таиланд)</span>
+                <span class="arrow">↗</span>
+              </a>
             </div>
           </div>
 
@@ -301,6 +311,10 @@
               </a>
               <a href="https://ostrovok.ru/hotel/vietnam/da_nang/" target="_blank" rel="noopener noreferrer" class="ext-link">
                 <span>Ostrovok · Апартаменты Дананг</span>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://ostrovok.ru/hotel/thailand/krabi/" target="_blank" rel="noopener noreferrer" class="ext-link">
+                <span>Ostrovok · Отели и виллы Краби (Таиланд)</span>
                 <span class="arrow">↗</span>
               </a>
               <a href="https://ru.trip.com/hotels/" target="_blank" rel="noopener noreferrer" class="ext-link">

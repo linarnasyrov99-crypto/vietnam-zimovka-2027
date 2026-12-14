@@ -44,6 +44,17 @@ const RESORTS = {
     flightsOne: { ufa: 78000, ekb: 75000, kzn: 76000, ren: 88000 },
     package14: null,
     hasPackage: false
+  },
+  krabi: {
+    name: "Краби",
+    code: "kbv",
+    weather: "+30…+32°C · вода +28°C · сухой высокий сезон (Таиланд)",
+    nightPrice: { comfort: 4800, hotel4: 9500 },
+    foodDay: { normal: 3400, plus: 5000 },
+    grabDay: 1500,
+    flightsOne: { ufa: 82000, ekb: 78000, kzn: 79000, ren: 92000 },
+    package14: null,
+    hasPackage: false
   }
 };
 
@@ -183,6 +194,28 @@ const DISTRICTS = [
     places: "Ориентиры: Sala Danang Beach, HAIAN Beach, студии у набережной Vo Nguyen Giap.",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Son+Tra+Da+Nang",
     bookUrl: "https://ostrovok.ru/hotel/vietnam/da_nang/"
+  },
+  {
+    resort: "krabi",
+    resortName: "Краби",
+    name: "Ao Nang · тихие сои (2–3 линия)",
+    price: "4 500 – 8 500 ₽/ночь",
+    badges: ["Кофейни и лодки на острова", "Оптика 100+ Мбит", "Всё рядом"],
+    desc: "Главный центр Краби: удобные кафе, магазины 7-Eleven, прямой старт на лонгтейлах к Railay и островам. Селитесь в тихих переулках чуть выше главной дороги — тишина для созвонов и нормальные столы.",
+    places: "Ориентиры: Ao Nang Soi 8 / Soi 11, Panan Krabi, Sea Seeker, тихие апарты и виллы.",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Ao+Nang+Krabi",
+    bookUrl: "https://ostrovok.ru/hotel/thailand/ao_nang/"
+  },
+  {
+    resort: "krabi",
+    resortName: "Краби",
+    name: "Klong Muang (Клонг Муанг)",
+    price: "5 000 – 10 000 ₽/ночь",
+    badges: ["Спокойный пляж", "Тишина для deep work", "Виды на скалы"],
+    desc: "Зелёный, нетусовочный берег в 15–20 минутах от Ао Нанга. Идеален для спокойного рабочего ритма 6 ч/день без шума баров, чистый пляж и красивые закаты.",
+    places: "Ориентиры: Klong Muang Beach, Beyond Krabi, Nakamanda, тихие бунгало с бассейном.",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Klong+Muang+Beach+Krabi",
+    bookUrl: "https://ostrovok.ru/hotel/thailand/krabi/"
   }
 ];
 
@@ -332,7 +365,7 @@ function calculate(s) {
   } else {
     comparisonNote = {
       tone: "info",
-      text: "В Дананг прямых чартерных туров из регионов нет — оптимально лететь самостоятельно со стыковкой."
+      text: `В ${resort.name} прямых чартерных туров из регионов почти нет — оптимально лететь самостоятельно (можно с разными городами вылета и возврата).`
     };
   }
 
