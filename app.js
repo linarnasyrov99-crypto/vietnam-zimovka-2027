@@ -201,6 +201,7 @@ const state = {
   resort: "nhatrang", // phuquoc | nhatrang | danang
   city: "ufa",       // ufa | ekb | kzn | ren
   transfer: "car",   // car | plane
+  overnight: false,  // +5 000 ₽ ночёвка перед вылетом из другого города
   days: 18,
   housing: "comfort",// comfort | hotel4
   food: "normal",    // normal | plus
@@ -208,26 +209,41 @@ const state = {
   districtFilter: "all"
 };
 
-function fmt(num) {
-  return Math.round(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+let LIVE_PRICES = null;
+
+function fmtDateRu(iso) {
+  if (!iso) return "";
+  const [, m, d] = iso.split("-");
+  const months = ["", "янв", "фев", "мар", "апр", "май", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+  return `${Number(d)} ${months[Number(m)] || m}`;
 }
 
-function getRoadCost(cityKey, transfer, days) {
+function getLiveRoute(cityKey, resortKey) {
+  if (!LIVE_PRICES || !LIVE_PRICES.routes) return null;
+  return LIVE_PRICES.routes[`${cityKey}_${resortKey}`] || null;
+}
+
+function getRoadCost(cityKey, transfer, days, overnight = false) {
   if (cityKey === "ufa") return 1500;
   const c = CITIES[cityKey];
-  if (transfer === "plane") return c.planeRT2;
+  const hotelExtra = overnight ? 5000 : 0;
+  if (transfer === "plane") return c.planeRT2 + hotelExtra;
   if (cityKey === "ren") {
     const park = days <= 10 ? 2100 : 2100 + (days - 10) * 200;
-    return c.carFuel + park;
+    return c.carFuel + park + hotelExtra;
   }
-  return c.carFuel + c.parkPerDay * days;
+  return c.carFuel + c.parkPerDay * days + hotelExtra;
+}
+
+function fmt(num) {
+  return Math.round(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 }
 
 function calculate(s) {
   const resort = RESORTS[s.resort];
   const effectiveMode = (s.mode === "package" && resort.hasPackage) ? "package" : "diy";
   const days = effectiveMode === "package" ? 14 : s.days;
-  const roadCost = getRoadCost(s.city, s.transfer, days);
+  const roadCost = getRoadCost(s.city, s.transfer, days, s.overnight);
 
   const workDays = Math.round((days / 7) * 4);
   const freeDays = days - workDays;
@@ -432,11 +448,18 @@ function renderCalculator() {
   }).join("");
 
   // Breakdown rows
+  const overnightSuffix = (state.city !== "ufa" && state.overnight) ? " + ночёвка" : "";
   const roadSub = state.city === "ufa"
     ? "Такси до аэропорта Уфы"
     : state.transfer === "car"
-      ? `Авто Уфа ↔ ${city.name} + парковка (${calc.days} дн.)`
-      : `Перелёт Уфа ↔ ${city.name} (×2)`;
+      ? `Авто Уфа ↔ ${city.name} + парковка (${calc.days} дн.)${overnightSuffix}`
+      : `Перелёт Уфа ↔ ${city.name} (×2)${overnightSuffix}`;
+
+  const liveRoute = getLiveRoute(state.city, state.resort);
+  const bestFlight = liveRoute ? liveRoute.best_any : null;
+  const flightSub = bestFlight
+    ? `Aviasales: ${fmt(bestFlight.price)} ₽/чел · ${fmtDateRu(bestFlight.depart_date)}–${fmtDateRu(bestFlight.return_date)} (${bestFlight.changes === 0 ? "прямой" : `${bestFlight.changes} перес.`})`
+    : `~${fmt(resort.flightsOne[state.city])} ₽ за человека туда-обратно (базовая оценка)`;
 
   const rows = [];
   if (calc.effectiveMode === "package") {
@@ -448,7 +471,7 @@ function renderCalculator() {
   } else {
     rows.push({
       label: `Авиабилеты ${city.name} ↔ ${resort.name} (×2)`,
-      sub: `~${fmt(resort.flightsOne[state.city])} ₽ за человека туда-обратно`,
+      sub: flightSub,
       val: calc.flightsTotal
     });
     rows.push({
@@ -485,6 +508,9 @@ function renderCalculator() {
   if (calc.effectiveMode === "package") {
     linkBtn.href = `https://level.travel/search/${city.levelSlug}-to-Any-VN`;
     linkBtn.textContent = `Смотреть туры из ${city.name} →`;
+  } else if (bestFlight && bestFlight.url) {
+    linkBtn.href = bestFlight.url;
+    linkBtn.textContent = `Билеты ${city.name} → ${resort.name} (${fmtDateRu(bestFlight.depart_date)}) →`;
   } else {
     linkBtn.href = `https://www.aviasales.ru/routes/${city.code}/${resort.code}`;
     linkBtn.textContent = `Билеты ${city.name} → ${resort.name} →`;
@@ -643,6 +669,15 @@ function initEvents() {
     renderCalculator();
   });
 
+  // Overnight checkbox
+  const overnightCb = document.getElementById("overnight-checkbox");
+  if (overnightCb) {
+    overnightCb.addEventListener("change", (e) => {
+      state.overnight = e.target.checked;
+      renderCalculator();
+    });
+  }
+
   // District filter
   document.querySelectorAll("[data-district-resort]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -714,10 +749,88 @@ function initEvents() {
   });
 }
 
+function renderLiveDeals() {
+  const card = document.getElementById("live-deals-card");
+  const grid = document.getElementById("live-deals-grid");
+  const upd = document.getElementById("live-deals-updated");
+  if (!card || !grid || !LIVE_PRICES || !Array.isArray(LIVE_PRICES.highlights) || LIVE_PRICES.highlights.length === 0) {
+    return;
+  }
+  card.classList.remove("hidden");
+  if (upd) upd.textContent = LIVE_PRICES.updated_label || "Обновлено";
+
+  grid.innerHTML = LIVE_PRICES.highlights.map((h) => {
+    const chLabel = h.changes === 0 ? "Прямой рейс" : `${h.changes} перес.`;
+    const directCls = h.changes === 0 ? "is-direct" : "";
+    return `
+      <a class="deal-item ${directCls}" href="${h.url}" target="_blank" rel="noopener noreferrer">
+        <div class="deal-top">
+          <span class="deal-route">${h.city_name} → ${h.resort_name}</span>
+          <span class="deal-tag ${directCls}">${h.tag}</span>
+        </div>
+        <div class="deal-price">${fmt(h.price * 2)} ₽ <small>за двоих (${fmt(h.price)} ₽/чел)</small></div>
+        <div class="deal-meta">${fmtDateRu(h.depart_date)} – ${fmtDateRu(h.return_date)} · ${h.nights} н. · ${chLabel} ↗</div>
+      </a>
+    `;
+  }).join("");
+}
+
+async function loadLivePrices() {
+  const badge = document.getElementById("live-prices-badge");
+  try {
+    const resp = await fetch(`./prices.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const data = await resp.json();
+    if (!data || !data.flightsOne) throw new Error("empty");
+    LIVE_PRICES = data;
+
+    // Обновляем цены перелётов в RESORTS (только там, где есть реальная цифра)
+    Object.entries(data.flightsOne).forEach(([resortKey, cityMap]) => {
+      if (!RESORTS[resortKey] || !cityMap) return;
+      Object.entries(cityMap).forEach(([cityKey, price]) => {
+        if (typeof price === "number" && price > 0) {
+          RESORTS[resortKey].flightsOne[cityKey] = price;
+        }
+      });
+    });
+
+    // Пересчитываем базу diyBase в COMPARE_SCENARIOS на актуальных билетах
+    COMPARE_SCENARIOS.forEach((sc) => {
+      const r = RESORTS[sc.resort];
+      const f = r && r.flightsOne[sc.city];
+      if (!f) return;
+      const roadExtra = sc.city === "ekb" ? 11200 : 0;
+      const transferExtra = sc.resort === "phuquoc" ? 3000 : 3500;
+      sc.diyBase = f * 2 + roadExtra + r.nightPrice[sc.housing] * 14 + 8000 + transferExtra;
+      const diff = sc.diyBase - sc.pkgBase;
+      if (diff > 0) {
+        sc.winner = "pkg";
+        sc.winnerText = `Пакет выгоднее на ~${fmt(diff)} ₽`;
+      } else {
+        sc.winner = "diy";
+        sc.winnerText = `Самостоятельно выгоднее на ~${fmt(Math.abs(diff))} ₽`;
+      }
+    });
+
+    if (badge) {
+      badge.textContent = `Живые цены: ${data.updated_label || "обновлено"}`;
+      badge.classList.add("loaded");
+    }
+    renderCalculator();
+    renderCompareCards();
+    renderLiveDeals();
+  } catch (_) {
+    if (badge) {
+      badge.textContent = "Базовые оценки цен";
+    }
+  }
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initEvents();
   renderCalculator();
   renderCompareCards();
   renderDistricts();
   renderChecklist();
+  loadLivePrices();
 });

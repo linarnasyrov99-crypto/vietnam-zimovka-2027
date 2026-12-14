@@ -15,6 +15,7 @@
       <div class="hero-top">
         <span class="eyebrow">Январь 2027 · 2 взрослых · 6 ч × 4 дн/нед</span>
         <span class="badge-window">Окно без Тета: 11 янв – 3 фев</span>
+        <span class="badge-live" id="live-prices-badge">Загружаю цены Aviasales…</span>
       </div>
       <h1>Зимовка во Вьетнаме</h1>
       <p class="hero-sub">
@@ -83,6 +84,10 @@
                   <button type="button" class="seg-btn active" data-value="car">На машине + парковка</button>
                   <button type="button" class="seg-btn" data-value="plane">Самолётом (×2)</button>
                 </div>
+                <label class="overnight-toggle">
+                  <input type="checkbox" id="overnight-checkbox" />
+                  <span>+ Ночёвка в городе вылета перед рейсом (+5 000 ₽)</span>
+                </label>
               </div>
 
               <div class="control-group" id="days-group">
@@ -163,6 +168,17 @@
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="card live-deals-card hidden" id="live-deals-card">
+          <div class="live-deals-head">
+            <div>
+              <h3>Живые билеты на Aviasales (14–21 н.)</h3>
+              <p class="live-deals-sub" id="live-deals-sub">Обновляется автоматически каждый час до 10 января 2027</p>
+            </div>
+            <span class="mono-pill" id="live-deals-updated">—</span>
+          </div>
+          <div class="live-deals-grid" id="live-deals-grid"></div>
         </div>
       </section>
 
