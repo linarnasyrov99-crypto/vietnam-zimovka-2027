@@ -762,14 +762,20 @@ function renderLiveDeals() {
   grid.innerHTML = LIVE_PRICES.highlights.map((h) => {
     const chLabel = h.changes === 0 ? "Прямой рейс" : `${h.changes} перес.`;
     const directCls = h.changes === 0 ? "is-direct" : "";
+    const priceHtml = h.one_way
+      ? `${fmt(h.price)} ₽ <small>/ чел в одну сторону (${fmt(h.price * 2)} ₽ ×2)</small>`
+      : `${fmt(h.price * 2)} ₽ <small>за двоих (${fmt(h.price)} ₽/чел)</small>`;
+    const metaHtml = h.one_way
+      ? `Вылет ${fmtDateRu(h.depart_date)} · ${chLabel} ↗`
+      : `${fmtDateRu(h.depart_date)} – ${fmtDateRu(h.return_date)} · ${h.nights} н. · ${chLabel} ↗`;
     return `
       <a class="deal-item ${directCls}" href="${h.url}" target="_blank" rel="noopener noreferrer">
         <div class="deal-top">
           <span class="deal-route">${h.city_name} → ${h.resort_name}</span>
           <span class="deal-tag ${directCls}">${h.tag}</span>
         </div>
-        <div class="deal-price">${fmt(h.price * 2)} ₽ <small>за двоих (${fmt(h.price)} ₽/чел)</small></div>
-        <div class="deal-meta">${fmtDateRu(h.depart_date)} – ${fmtDateRu(h.return_date)} · ${h.nights} н. · ${chLabel} ↗</div>
+        <div class="deal-price">${priceHtml}</div>
+        <div class="deal-meta">${metaHtml}</div>
       </a>
     `;
   }).join("");
