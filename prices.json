@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T21:25:04+05:00",
-  "updated_label": "14.12.2026 21:25 Екб",
+  "updated_at": "2026-12-14T21:35:14+05:00",
+  "updated_label": "14.12.2026 21:35 Екб",
   "window": "2027-01-04..2027-02-28",
   "nights_range": [
     13,
@@ -153,7 +153,7 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 34681,
+        "price": 34671,
         "depart_date": "2027-01-23",
         "return_date": null,
         "nights": null,
@@ -163,7 +163,7 @@
       "best_one_way_return": {
         "one_way": true,
         "open_jaw": false,
-        "price": 38942,
+        "price": 38932,
         "depart_date": "2027-01-22",
         "return_date": null,
         "nights": null,
