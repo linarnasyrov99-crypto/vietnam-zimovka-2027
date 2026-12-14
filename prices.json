@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T03:35:11+05:00",
-  "updated_label": "15.12.2026 03:35 Екб",
+  "updated_at": "2026-12-15T04:35:14+05:00",
+  "updated_label": "15.12.2026 04:35 Екб",
   "window": "2027-01-04..2027-02-28",
   "nights_range": [
     13,
@@ -12,17 +12,17 @@
     "nhatrang": {
       "ufa": 74867,
       "ekb": 75628,
-      "kzn": 70263,
+      "kzn": 70264,
       "ren": 83445
     },
     "phuquoc": {
       "ufa": 77101,
       "ekb": 75107,
-      "kzn": 68729,
+      "kzn": 68730,
       "ren": 98664
     },
     "danang": {
-      "ufa": 78128,
+      "ufa": 78129,
       "ekb": 78540,
       "kzn": 72659,
       "ren": 99927
@@ -30,7 +30,7 @@
     "krabi": {
       "ufa": 78531,
       "ekb": 76788,
-      "kzn": 73549,
+      "kzn": 73550,
       "ren": null
     }
   },
@@ -55,7 +55,7 @@
       "best_direct": {
         "one_way": false,
         "open_jaw": false,
-        "price": 177081,
+        "price": 177082,
         "depart_date": "2027-02-22",
         "return_date": "2027-03-08",
         "nights": 14,
@@ -75,7 +75,7 @@
       "best_feb": {
         "one_way": false,
         "open_jaw": false,
-        "price": 77544,
+        "price": 77545,
         "depart_date": "2027-02-24",
         "return_date": "2027-03-10",
         "nights": 14,
@@ -123,7 +123,7 @@
       "best_direct": {
         "one_way": false,
         "open_jaw": false,
-        "price": 78978,
+        "price": 78979,
         "depart_date": "2027-01-25",
         "return_date": "2027-02-11",
         "nights": 17,
@@ -181,7 +181,7 @@
       "best_any": {
         "one_way": false,
         "open_jaw": false,
-        "price": 70263,
+        "price": 70264,
         "depart_date": "2027-01-18",
         "return_date": "2027-02-07",
         "nights": 20,
@@ -201,7 +201,7 @@
       "best_jan": {
         "one_way": false,
         "open_jaw": false,
-        "price": 70263,
+        "price": 70264,
         "depart_date": "2027-01-18",
         "return_date": "2027-02-07",
         "nights": 20,
@@ -358,12 +358,12 @@
       "best_one_way_return": {
         "one_way": true,
         "open_jaw": false,
-        "price": 39571,
-        "depart_date": "2027-01-22",
+        "price": 40296,
+        "depart_date": "2027-01-23",
         "return_date": null,
         "nights": null,
         "changes": 3,
-        "url": "https://www.aviasales.ru/search/PQC2201UFA2"
+        "url": "https://www.aviasales.ru/search/PQC2301UFA2"
       }
     },
     "ekb_phuquoc": {
@@ -396,7 +396,7 @@
       "best_jan": {
         "one_way": false,
         "open_jaw": false,
-        "price": 78018,
+        "price": 78019,
         "depart_date": "2027-01-14",
         "return_date": "2027-01-27",
         "nights": 13,
@@ -444,7 +444,7 @@
       "best_any": {
         "one_way": false,
         "open_jaw": false,
-        "price": 68729,
+        "price": 68730,
         "depart_date": "2027-02-03",
         "return_date": "2027-02-17",
         "nights": 14,
@@ -464,17 +464,17 @@
       "best_jan": {
         "one_way": false,
         "open_jaw": false,
-        "price": 76088,
-        "depart_date": "2027-01-11",
+        "price": 74958,
+        "depart_date": "2027-01-12",
         "return_date": "2027-01-26",
-        "nights": 15,
+        "nights": 14,
         "changes": 3,
-        "url": "https://www.aviasales.ru/search/KZN1101PQC26012"
+        "url": "https://www.aviasales.ru/search/KZN1201PQC26012"
       },
       "best_feb": {
         "one_way": false,
         "open_jaw": false,
-        "price": 68729,
+        "price": 68730,
         "depart_date": "2027-02-03",
         "return_date": "2027-02-17",
         "nights": 14,
@@ -562,7 +562,7 @@
       "best_any": {
         "one_way": false,
         "open_jaw": false,
-        "price": 78128,
+        "price": 78129,
         "depart_date": "2027-01-21",
         "return_date": "2027-02-04",
         "nights": 14,
@@ -573,7 +573,7 @@
       "best_jan": {
         "one_way": false,
         "open_jaw": false,
-        "price": 78128,
+        "price": 78129,
         "depart_date": "2027-01-21",
         "return_date": "2027-02-04",
         "nights": 14,
@@ -603,7 +603,7 @@
       "best_one_way_return": {
         "one_way": true,
         "open_jaw": false,
-        "price": 30631,
+        "price": 30632,
         "depart_date": "2027-03-06",
         "return_date": null,
         "nights": null,
@@ -802,7 +802,7 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 34653,
+        "price": 34654,
         "depart_date": "2027-01-25",
         "return_date": null,
         "nights": null,
@@ -889,7 +889,7 @@
       "best_any": {
         "one_way": false,
         "open_jaw": false,
-        "price": 73549,
+        "price": 73550,
         "depart_date": "2027-02-15",
         "return_date": "2027-02-28",
         "nights": 13,
@@ -910,7 +910,7 @@
       "best_feb": {
         "one_way": false,
         "open_jaw": false,
-        "price": 73549,
+        "price": 73550,
         "depart_date": "2027-02-15",
         "return_date": "2027-02-28",
         "nights": 13,
@@ -1134,7 +1134,7 @@
       "resort_name": "Нячанг",
       "one_way": false,
       "open_jaw": false,
-      "price": 78978,
+      "price": 78979,
       "depart_date": "2027-01-25",
       "return_date": "2027-02-11",
       "nights": 17,
@@ -1194,7 +1194,7 @@
       "resort_name": "Краби",
       "one_way": false,
       "open_jaw": false,
-      "price": 73549,
+      "price": 73550,
       "depart_date": "2027-02-15",
       "return_date": "2027-02-28",
       "nights": 13,
