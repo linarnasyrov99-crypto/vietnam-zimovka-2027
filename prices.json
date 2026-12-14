@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T22:35:04+05:00",
-  "updated_label": "14.12.2026 22:35 Екб",
+  "updated_at": "2026-12-14T23:35:01+05:00",
+  "updated_label": "14.12.2026 23:35 Екб",
   "window": "2027-01-04..2027-02-28",
   "nights_range": [
     13,
@@ -85,12 +85,12 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 34759,
-        "depart_date": "2027-01-23",
+        "price": 34765,
+        "depart_date": "2027-01-27",
         "return_date": null,
         "nights": null,
         "changes": 3,
-        "url": "https://www.aviasales.ru/search/UFA2301CXR2"
+        "url": "https://www.aviasales.ru/search/UFA2701CXR2"
       },
       "best_one_way_return": {
         "one_way": true,
@@ -153,12 +153,12 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 34670,
-        "depart_date": "2027-01-23",
+        "price": 34649,
+        "depart_date": "2027-01-20",
         "return_date": null,
         "nights": null,
         "changes": 3,
-        "url": "https://www.aviasales.ru/search/SVX2301CXR2"
+        "url": "https://www.aviasales.ru/search/SVX2001CXR2"
       },
       "best_one_way_return": {
         "one_way": true,
@@ -271,7 +271,7 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 37562,
+        "price": 37591,
         "depart_date": "2027-01-19",
         "return_date": null,
         "nights": null,
@@ -377,7 +377,7 @@
       "best_direct": {
         "one_way": false,
         "open_jaw": false,
-        "price": 145574,
+        "price": 145575,
         "depart_date": "2027-01-25",
         "return_date": "2027-02-07",
         "nights": 13,
@@ -455,12 +455,12 @@
       "best_jan": {
         "one_way": false,
         "open_jaw": false,
-        "price": 75313,
-        "depart_date": "2027-01-19",
-        "return_date": "2027-02-05",
-        "nights": 17,
-        "changes": 2,
-        "url": "https://www.aviasales.ru/search/KZN1901PQC05022"
+        "price": 76089,
+        "depart_date": "2027-01-11",
+        "return_date": "2027-01-26",
+        "nights": 15,
+        "changes": 3,
+        "url": "https://www.aviasales.ru/search/KZN1101PQC26012"
       },
       "best_feb": {
         "one_way": false,
@@ -1049,8 +1049,8 @@
       "return_city_name": "Екатеринбург",
       "resort": "nhatrang",
       "resort_name": "Нячанг",
-      "price": 74018,
-      "out_price": 34759,
+      "price": 74071,
+      "out_price": 34812,
       "in_price": 39259,
       "depart_date": "2027-01-23",
       "return_date": "2027-02-05",
@@ -1087,8 +1087,8 @@
       "return_city_name": "Казань",
       "resort": "phuquoc",
       "resort_name": "Фукуок",
-      "price": 75092,
-      "out_price": 35601,
+      "price": 74830,
+      "out_price": 35339,
       "in_price": 39491,
       "depart_date": "2027-01-13",
       "return_date": "2027-01-27",
@@ -1170,7 +1170,7 @@
       "resort_name": "Фукуок",
       "one_way": false,
       "open_jaw": false,
-      "price": 145574,
+      "price": 145575,
       "depart_date": "2027-01-25",
       "return_date": "2027-02-07",
       "nights": 13,
@@ -1236,8 +1236,8 @@
       "return_city_name": "Казань",
       "resort": "phuquoc",
       "resort_name": "Фукуок",
-      "price": 75092,
-      "out_price": 35601,
+      "price": 74830,
+      "out_price": 35339,
       "in_price": 39491,
       "depart_date": "2027-01-13",
       "return_date": "2027-01-27",
