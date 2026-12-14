@@ -762,6 +762,9 @@ function renderLiveDeals() {
   grid.innerHTML = LIVE_PRICES.highlights.map((h) => {
     const chLabel = h.changes === 0 ? "Прямой рейс" : `${h.changes} перес.`;
     const directCls = h.changes === 0 ? "is-direct" : "";
+    const routeTitle = h.open_jaw
+      ? `${h.city_name} → ${h.resort_name} → ${h.return_city_name}`
+      : `${h.city_name} → ${h.resort_name}`;
     const priceHtml = h.one_way
       ? `${fmt(h.price)} ₽ <small>/ чел в одну сторону (${fmt(h.price * 2)} ₽ ×2)</small>`
       : `${fmt(h.price * 2)} ₽ <small>за двоих (${fmt(h.price)} ₽/чел)</small>`;
@@ -771,7 +774,7 @@ function renderLiveDeals() {
     return `
       <a class="deal-item ${directCls}" href="${h.url}" target="_blank" rel="noopener noreferrer">
         <div class="deal-top">
-          <span class="deal-route">${h.city_name} → ${h.resort_name}</span>
+          <span class="deal-route">${routeTitle}</span>
           <span class="deal-tag ${directCls}">${h.tag}</span>
         </div>
         <div class="deal-price">${priceHtml}</div>
