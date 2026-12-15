@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T06:35:18+05:00",
-  "updated_label": "15.12.2026 06:35 Екб",
+  "updated_at": "2026-12-15T07:35:07+05:00",
+  "updated_label": "15.12.2026 07:35 Екб",
   "window": "2027-01-04..2027-02-28",
   "nights_range": [
     13,
@@ -123,7 +123,7 @@
       "best_direct": {
         "one_way": false,
         "open_jaw": false,
-        "price": 78990,
+        "price": 78980,
         "depart_date": "2027-01-25",
         "return_date": "2027-02-11",
         "nights": 17,
@@ -163,12 +163,12 @@
       "best_one_way_return": {
         "one_way": true,
         "open_jaw": false,
-        "price": 39177,
-        "depart_date": "2027-01-21",
+        "price": 38924,
+        "depart_date": "2027-01-22",
         "return_date": null,
         "nights": null,
-        "changes": 2,
-        "url": "https://www.aviasales.ru/search/CXR2101SVX2"
+        "changes": 3,
+        "url": "https://www.aviasales.ru/search/CXR2201SVX2"
       }
     },
     "kzn_nhatrang": {
@@ -426,12 +426,12 @@
       "best_one_way_return": {
         "one_way": true,
         "open_jaw": false,
-        "price": 38271,
-        "depart_date": "2027-01-22",
+        "price": 38704,
+        "depart_date": "2027-01-25",
         "return_date": null,
         "nights": null,
-        "changes": 3,
-        "url": "https://www.aviasales.ru/search/PQC2201SVX2"
+        "changes": 2,
+        "url": "https://www.aviasales.ru/search/PQC2501SVX2"
       }
     },
     "kzn_phuquoc": {
@@ -1134,7 +1134,7 @@
       "resort_name": "Нячанг",
       "one_way": false,
       "open_jaw": false,
-      "price": 78990,
+      "price": 78980,
       "depart_date": "2027-01-25",
       "return_date": "2027-02-11",
       "nights": 17,
