@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T05:35:12+05:00",
-  "updated_label": "16.12.2026 05:35 Екб",
+  "updated_at": "2026-12-16T06:35:03+05:00",
+  "updated_label": "16.12.2026 06:35 Екб",
   "window": "2027-01-04..2027-02-28",
   "nights_range": [
     13,
@@ -123,7 +123,7 @@
       "best_direct": {
         "one_way": false,
         "open_jaw": false,
-        "price": 82773,
+        "price": 82789,
         "depart_date": "2027-01-19",
         "return_date": "2027-02-09",
         "nights": 21,
@@ -484,7 +484,7 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 36802,
+        "price": 36809,
         "depart_date": "2027-02-03",
         "return_date": null,
         "nights": null,
@@ -711,12 +711,12 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 36621,
-        "depart_date": "2027-02-05",
+        "price": 36243,
+        "depart_date": "2027-01-15",
         "return_date": null,
         "nights": null,
-        "changes": 2,
-        "url": "https://www.aviasales.ru/search/KZN0502DAD2"
+        "changes": 3,
+        "url": "https://www.aviasales.ru/search/KZN1501DAD2"
       },
       "best_one_way_return": {
         "one_way": true,
@@ -1081,6 +1081,25 @@
       "tag": "Разные города",
       "open_jaw": true,
       "one_way": false,
+      "city": "ufa",
+      "city_name": "Уфа",
+      "return_city": "kzn",
+      "return_city_name": "Казань",
+      "resort": "nhatrang",
+      "resort_name": "Нячанг",
+      "price": 73875,
+      "out_price": 34876,
+      "in_price": 38999,
+      "depart_date": "2027-01-18",
+      "return_date": "2027-02-03",
+      "nights": 16,
+      "changes": 3,
+      "url": "https://www.aviasales.ru/search/UFA1801CXRCXR0302KZN2"
+    },
+    {
+      "tag": "Разные города",
+      "open_jaw": true,
+      "one_way": false,
       "city": "ekb",
       "city_name": "Екатеринбург",
       "return_city": "kzn",
@@ -1095,25 +1114,6 @@
       "nights": 20,
       "changes": 3,
       "url": "https://www.aviasales.ru/search/SVX2501PQCPQC1402KZN2"
-    },
-    {
-      "tag": "Разные города",
-      "open_jaw": true,
-      "one_way": false,
-      "city": "ufa",
-      "city_name": "Уфа",
-      "return_city": "kzn",
-      "return_city_name": "Казань",
-      "resort": "nhatrang",
-      "resort_name": "Нячанг",
-      "price": 74173,
-      "out_price": 35921,
-      "in_price": 38252,
-      "depart_date": "2027-02-24",
-      "return_date": "2027-03-17",
-      "nights": 21,
-      "changes": 3,
-      "url": "https://www.aviasales.ru/search/UFA2402CXRCXR1703KZN2"
     }
   ],
   "highlights": [
@@ -1125,7 +1125,7 @@
       "resort_name": "Нячанг",
       "one_way": false,
       "open_jaw": false,
-      "price": 82773,
+      "price": 82789,
       "depart_date": "2027-01-19",
       "return_date": "2027-02-09",
       "nights": 21,
