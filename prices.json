@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T04:35:12+05:00",
-  "updated_label": "16.12.2026 04:35 Екб",
+  "updated_at": "2026-12-16T05:35:12+05:00",
+  "updated_label": "16.12.2026 05:35 Екб",
   "window": "2027-01-04..2027-02-28",
   "nights_range": [
     13,
@@ -123,7 +123,7 @@
       "best_direct": {
         "one_way": false,
         "open_jaw": false,
-        "price": 82785,
+        "price": 82773,
         "depart_date": "2027-01-19",
         "return_date": "2027-02-09",
         "nights": 21,
@@ -221,12 +221,12 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 32032,
-        "depart_date": "2027-01-24",
+        "price": 32795,
+        "depart_date": "2027-01-18",
         "return_date": null,
         "nights": null,
         "changes": 2,
-        "url": "https://www.aviasales.ru/search/KZN2401CXR2"
+        "url": "https://www.aviasales.ru/search/KZN1801CXR2"
       },
       "best_one_way_return": {
         "one_way": true,
@@ -484,12 +484,12 @@
       "best_one_way": {
         "one_way": true,
         "open_jaw": false,
-        "price": 37169,
-        "depart_date": "2027-01-11",
+        "price": 36802,
+        "depart_date": "2027-02-03",
         "return_date": null,
         "nights": null,
-        "changes": 3,
-        "url": "https://www.aviasales.ru/search/KZN1101PQC2"
+        "changes": 2,
+        "url": "https://www.aviasales.ru/search/KZN0302PQC2"
       },
       "best_one_way_return": {
         "one_way": true,
@@ -1125,7 +1125,7 @@
       "resort_name": "Нячанг",
       "one_way": false,
       "open_jaw": false,
-      "price": 82785,
+      "price": 82773,
       "depart_date": "2027-01-19",
       "return_date": "2027-02-09",
       "nights": 21,
@@ -1272,12 +1272,12 @@
       "resort_name": "Нячанг",
       "one_way": true,
       "open_jaw": false,
-      "price": 32032,
-      "depart_date": "2027-01-24",
+      "price": 32795,
+      "depart_date": "2027-01-18",
       "return_date": null,
       "nights": null,
       "changes": 2,
-      "url": "https://www.aviasales.ru/search/KZN2401CXR2"
+      "url": "https://www.aviasales.ru/search/KZN1801CXR2"
     },
     {
       "tag": "В одну сторону",
