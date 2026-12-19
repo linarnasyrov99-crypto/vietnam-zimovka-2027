@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T04:35:19+05:00",
-  "updated_label": "19.12.2026 04:35 Екб",
+  "updated_at": "2026-12-19T17:35:14+05:00",
+  "updated_label": "19.12.2026 17:35 Екб",
   "window": "2027-01-27 (Фукуок → Екб / Уфа)",
   "target_date": "2027-01-27",
   "source": "Aviasales (explore-api.aviasales.ru)",
-  "fetched_pairs": 1,
+  "fetched_pairs": 2,
   "flightsOne": {
     "nhatrang": {
       "ufa": 74867,
@@ -999,9 +999,29 @@
       "destination_name": "Уфа",
       "city": "ufa",
       "date": "2027-01-27",
-      "best_any": null,
+      "best_any": {
+        "one_way": true,
+        "open_jaw": false,
+        "price": 38887,
+        "depart_date": "2027-01-27",
+        "return_date": null,
+        "nights": null,
+        "changes": 3,
+        "url": "https://www.aviasales.ru/search/PQC2701UFA2"
+      },
       "best_direct": null,
-      "options": [],
+      "options": [
+        {
+          "one_way": true,
+          "open_jaw": false,
+          "price": 38887,
+          "depart_date": "2027-01-27",
+          "return_date": null,
+          "nights": null,
+          "changes": 3,
+          "url": "https://www.aviasales.ru/search/PQC2701UFA2"
+        }
+      ],
       "url": "https://www.aviasales.ru/search/PQC2701UFA2"
     }
   },
@@ -1020,6 +1040,21 @@
       "nights": null,
       "changes": 3,
       "url": "https://www.aviasales.ru/search/PQC2701SVX2"
+    },
+    {
+      "tag": "Обратно · 27 янв",
+      "city": "phuquoc",
+      "city_name": "Фукуок",
+      "resort": "ufa",
+      "resort_name": "Уфа",
+      "one_way": true,
+      "open_jaw": false,
+      "price": 38887,
+      "depart_date": "2027-01-27",
+      "return_date": null,
+      "nights": null,
+      "changes": 3,
+      "url": "https://www.aviasales.ru/search/PQC2701UFA2"
     }
   ]
 }
