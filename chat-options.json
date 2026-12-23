@@ -1,0 +1,433 @@
+{
+  "updated_date": "2026-12-23",
+  "summary": "В Нячанге у Nagar до пляжа около пяти минут, у Gold Coast два рынка и детский бассейн. На Фукуоке у Harry пять спален, но нет детской кроватки. Цены на даты поездки требуют проверки.",
+  "options": [
+    {
+      "id": "nagar",
+      "name": "Nagar Hotel Nha Trang",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Ориентир по городу 3–4 тыс. ₽ в сутки. Если за номер, то 21–28 тыс. ₽ за неделю на семью. Тариф отеля уточнить по ссылке.",
+      "rating": null,
+      "location_summary": "1I Quân Trấn, Lộc Thọ",
+      "distance_beach": "≈5 минут пешком",
+      "distance_airport": "Уточнить маршрут из Камрани",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Ночной рынок Нячанга ≈8 минут пешком",
+      "attractions_nearby": "Башня Trầm Hương и площадь 2 Апреля",
+      "amenities": [
+        "Открытый бассейн",
+        "терраса на крыше",
+        "ресторан",
+        "Wi-Fi"
+      ],
+      "pros": [
+        "Пешком и к морю, и за ужином"
+      ],
+      "cons": [
+        "Тишина вечером не подтверждена"
+      ],
+      "verdict": "Первым запросить три тихих номера и кроватку.",
+      "is_top_pick": true,
+      "source_url": "https://www.trip.com/w/JZaEZYa9fX2",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Nagar%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "gold",
+      "name": "The Gold Coast Hotel Nha Trang",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Ориентир по городу 3–4 тыс. ₽ в сутки. Если за номер, то 21–28 тыс. ₽ за неделю на семью. Тариф отеля уточнить по ссылке.",
+      "rating": null,
+      "location_summary": "Центр, район Xóm Mới",
+      "distance_beach": "≈12 минут пешком",
+      "distance_airport": "≈35 км",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Xóm Mới за фруктами и ночной рынок в пределах 10 минут пешком",
+      "attractions_nearby": "Башня Trầm Hương и площадь 2 Апреля",
+      "amenities": [
+        "Бассейн на крыше",
+        "детский бассейн",
+        "Wi-Fi",
+        "фитнес",
+        "семейные номера"
+      ],
+      "pros": [
+        "Рынки и детский бассейн"
+      ],
+      "cons": [
+        "До пляжа идти дольше, чем от Nagar"
+      ],
+      "verdict": "Подойдёт, если важнее покупки и отдых у бассейна.",
+      "is_top_pick": false,
+      "source_url": "https://www.trip.com/w/4l3sjzN9fX2",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=The%20Gold%20Coast%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "amora",
+      "name": "Amora Hotel Nha Trang",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Ориентир по городу 3–4 тыс. ₽ в сутки. Если за номер, то 21–28 тыс. ₽ за неделю на семью. Тариф отеля уточнить по ссылке.",
+      "rating": "9,4/10 · Trip.com",
+      "location_summary": "186/12 Hùng Vương",
+      "distance_beach": "≈6 минут пешком",
+      "distance_airport": "≈35 км",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Vincom Trần Phú, ночной рынок ≈10 минут пешком",
+      "attractions_nearby": "La Villa Art Gallery, Big Fun Vincom",
+      "amenities": [
+        "Wi-Fi",
+        "лифт",
+        "уборка",
+        "хранение багажа"
+      ],
+      "pros": [
+        "Рядом ТЦ и пляж"
+      ],
+      "cons": [
+        "Бассейн и кроватку уточнить"
+      ],
+      "verdict": "Сравнить с Nagar по цене и шуму в номере.",
+      "is_top_pick": false,
+      "source_url": "https://www.trip.com/w/36L6TMW9fX2",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Amora%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "seana",
+      "name": "Seana Nha Trang Hotel",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "В подборке пакет с перелётом 4–15 января. Запросить отдельно проживание на 7 ночей.",
+      "rating": null,
+      "location_summary": "Центр Нячанга",
+      "distance_beach": "≈250 м",
+      "distance_airport": "Уточнить маршрут из Камрани",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Ночной рынок Нячанга ≈750 м",
+      "attractions_nearby": "Башня Trầm Hương и площадь 2 Апреля",
+      "amenities": [
+        "Wi-Fi",
+        "бассейн",
+        "завтрак в составе тура",
+        "фитнес"
+      ],
+      "pros": [
+        "Пляж и рынок пешком"
+      ],
+      "cons": [
+        "Пляж общественный"
+      ],
+      "verdict": "Проверить переход к пляжу с коляской.",
+      "is_top_pick": false,
+      "source_url": "https://www.booking.com/searchresults.ru.html?ss=Seana%20Nha%20Trang%20Hotel",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Seana%20Nha%20Trang%20Hotel%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "gosia",
+      "name": "Gosia Hotel Nha Trang",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "В подборке пакет с перелётом 4–15 января. Запросить отдельно проживание на 7 ночей.",
+      "rating": null,
+      "location_summary": "Оживлённый квартал с кафе",
+      "distance_beach": "≈200 м",
+      "distance_airport": "Уточнить маршрут из Камрани",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Ночной рынок Нячанга ≈5 минут пешком, Circle K",
+      "attractions_nearby": "Башня Trầm Hương и площадь 2 Апреля",
+      "amenities": [
+        "Wi-Fi",
+        "бассейн",
+        "завтрак в составе тура",
+        "пляжные полотенца"
+      ],
+      "pros": [
+        "Короткий путь к морю"
+      ],
+      "cons": [
+        "Возможен шум от кафе"
+      ],
+      "verdict": "Запросить номер во двор.",
+      "is_top_pick": false,
+      "source_url": "https://www.booking.com/searchresults.ru.html?ss=Gosia%20Hotel%20Nha%20Trang",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Gosia%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "art",
+      "name": "The Art Nest Hotel Nha Trang",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "В подборке пакет с перелётом 4–15 января. Запросить отдельно проживание на 7 ночей.",
+      "rating": null,
+      "location_summary": "Hùng Vương",
+      "distance_beach": "≈250 м",
+      "distance_airport": "Уточнить маршрут из Камрани",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Ночной рынок Нячанга и магазины на Hùng Vương",
+      "attractions_nearby": "Кафе и бары туристического квартала",
+      "amenities": [
+        "Wi-Fi",
+        "бассейн",
+        "завтрак в составе тура",
+        "фитнес"
+      ],
+      "pros": [
+        "Бассейн на крыше"
+      ],
+      "cons": [
+        "Вечером рядом живая музыка"
+      ],
+      "verdict": "Проверить звукоизоляцию.",
+      "is_top_pick": false,
+      "source_url": "https://artnesthotel.com/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=The%20Art%20Nest%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "gonsala",
+      "name": "Gonsala Hotel Nha Trang",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "В подборке пакет с перелётом 4–15 января. Запросить отдельно проживание на 7 ночей.",
+      "rating": null,
+      "location_summary": "Центр, рядом кафе и магазины",
+      "distance_beach": "≈300 м",
+      "distance_airport": "Уточнить маршрут из Камрани",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Ночной рынок Нячанга",
+      "attractions_nearby": "Башня Trầm Hương и площадь 2 Апреля",
+      "amenities": [
+        "Wi-Fi",
+        "бассейн",
+        "завтрак в составе тура",
+        "детская площадка",
+        "фитнес"
+      ],
+      "pros": [
+        "Есть игровая зона"
+      ],
+      "cons": [
+        "Возраст для площадки уточнить"
+      ],
+      "verdict": "Проверить условия для малышей.",
+      "is_top_pick": false,
+      "source_url": "https://www.booking.com/searchresults.ru.html?ss=Gonsala%20Hotel%20Nha%20Trang",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Gonsala%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "panama",
+      "name": "Panama Nha Trang Hotel",
+      "city": "nhatrang",
+      "city_name": "Нячанг",
+      "dates": "6–13 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "В подборке пакет с перелётом 4–15 января. Запросить отдельно проживание на 7 ночей.",
+      "rating": null,
+      "location_summary": "Центр у башни Лотос",
+      "distance_beach": "≈400 м",
+      "distance_airport": "Уточнить маршрут из Камрани",
+      "distance_center": "Центральный район",
+      "markets_nearby": "Ночной рынок Нячанга",
+      "attractions_nearby": "Башня Trầm Hương и площадь 2 Апреля, спа",
+      "amenities": [
+        "Wi-Fi",
+        "бассейн",
+        "завтрак в составе тура",
+        "ресторан"
+      ],
+      "pros": [
+        "Бассейн на крыше"
+      ],
+      "cons": [
+        "Пляж дальше, чем у Gosia"
+      ],
+      "verdict": "Сравнить тариф с завтраком.",
+      "is_top_pick": false,
+      "source_url": "https://panamanhatrang.com/en/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Panama%20Nha%20Trang%20Hotel%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "harry",
+      "name": "Harry Beach Villa",
+      "city": "phuquoc",
+      "city_name": "Фукуок",
+      "dates": "13–27 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": 247500,
+      "price_per_family_rub": 82500,
+      "price_note": "Ориентир из обсуждения за 14 ночей. Общая сумма рассчитана на три семьи. Проверить тариф с ребёнком.",
+      "rating": null,
+      "location_summary": "Sonasea 14, Dương Tơ",
+      "distance_beach": "Long Beach менее 1 км",
+      "distance_airport": "≈7 км",
+      "distance_center": "До Dương Đông уточнить",
+      "markets_nearby": "Sonasea Night Market в том же районе",
+      "attractions_nearby": "Закаты на Bãi Trường",
+      "amenities": [
+        "5 спален",
+        "7 кроватей",
+        "5 ванных",
+        "бассейн",
+        "стиральная машина",
+        "звукоизоляция"
+      ],
+      "pros": [
+        "Отдельные спальни и запас места для работы"
+      ],
+      "cons": [
+        "Booking указывает, что кроваток нет"
+      ],
+      "verdict": "Уточнить ограждение бассейна и скорость Wi-Fi. Решить вопрос со спальным местом малыша.",
+      "is_top_pick": true,
+      "source_url": "https://www.booking.com/hotel/vn/harry-beach-villa.ru.html?checkin=2027-01-13&checkout=2027-01-27&group_adults=6&no_rooms=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Harry%20Beach%20Villa%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "nhung",
+      "name": "Nhung Villa",
+      "city": "phuquoc",
+      "city_name": "Фукуок",
+      "dates": "13–27 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Уточнить по ссылке с учётом ребёнка и сборов.",
+      "rating": "9,3/10 · внешние отзывы на Booking",
+      "location_summary": "7XHC+QG, Ong Lang",
+      "distance_beach": "Уточнить выход к морю",
+      "distance_airport": "≈23 км",
+      "distance_center": "≈7 км по Booking",
+      "markets_nearby": "До района ночного рынка ≈10 км, проверить работающие точки",
+      "attractions_nearby": "Пагода Sùng Hưng ≈10 км, Vinpearl Land ≈18 км",
+      "amenities": [
+        "Кухня",
+        "Wi-Fi",
+        "бассейн",
+        "3 кровати"
+      ],
+      "pros": [
+        "Вилла целиком с кухней"
+      ],
+      "cons": [
+        "В описании 2 спальни, в тарифе 3. Кроваток нет"
+      ],
+      "verdict": "Сначала запросить план комнат.",
+      "is_top_pick": false,
+      "source_url": "https://www.booking.com/hotel/vn/nhung-villa.ru.html?checkin=2027-01-13&checkout=2027-01-27&group_adults=6&no_rooms=1",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Nhung%20Villa%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "air4",
+      "name": "Airbnb · 4 спальни у Mercury Resort",
+      "city": "phuquoc",
+      "city_name": "Фукуок",
+      "dates": "13–27 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Уточнить по ссылке с учётом ребёнка и сборов.",
+      "rating": null,
+      "location_summary": "Mercury Resort",
+      "distance_beach": "Есть доступ к пляжу",
+      "distance_airport": "Рядом по описанию владельца",
+      "distance_center": "Уточнить",
+      "markets_nearby": "Уточнить ближайший магазин и дорогу до Sonasea",
+      "attractions_nearby": "Пляж у Mercury Resort",
+      "amenities": [
+        "4 кровати",
+        "кухня",
+        "Wi-Fi",
+        "бассейн",
+        "стиральная машина"
+      ],
+      "pros": [
+        "Четвёртая спальня для работы"
+      ],
+      "cons": [
+        "Возможен шум самолётов"
+      ],
+      "verdict": "Уточнить шум и ограждение у воды.",
+      "is_top_pick": false,
+      "source_url": "https://ru.airbnb.com/rooms/1840450538493214287?check_in=2027-01-13&check_out=2027-01-27&adults=6",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Mercury%20Resort%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA",
+      "added_date": "2026-12-23"
+    },
+    {
+      "id": "air3",
+      "name": "Airbnb · 3 спальни с рабочим местом",
+      "city": "phuquoc",
+      "city_name": "Фукуок",
+      "dates": "13–27 января 2027",
+      "status": "проверить по ссылке",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Уточнить по ссылке с учётом ребёнка и сборов.",
+      "rating": null,
+      "location_summary": "Остров",
+      "distance_beach": "Заявлен доступ к пляжу",
+      "distance_airport": "Уточнить",
+      "distance_center": "Уточнить",
+      "markets_nearby": "Точный адрес скрыт, уточнить рынок у хозяина",
+      "attractions_nearby": "Озеро, пляж и терраса",
+      "amenities": [
+        "3 кровати",
+        "кухня",
+        "стиральная машина",
+        "Wi-Fi",
+        "рабочее место",
+        "бассейн"
+      ],
+      "pros": [
+        "Выделено место для работы"
+      ],
+      "cons": [
+        "Лимит 6 гостей, согласовать ребёнка"
+      ],
+      "verdict": "Попросить тест скорости и фото рабочего стола.",
+      "is_top_pick": false,
+      "source_url": "https://ru.airbnb.com/rooms/1593301595470004263?check_in=2027-01-13&check_out=2027-01-27&adults=6",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA",
+      "added_date": "2026-12-23"
+    }
+  ]
+}

@@ -669,6 +669,10 @@ function switchTab(tabName) {
   });
   const stickyBar = document.getElementById("mobile-sticky-bar");
   stickyBar.style.display = tabName === "calc" ? "" : "none";
+  if (tabName === "chat" || location.hash === "#chat") {
+    history.replaceState(null, "", tabName === "chat" ? "#chat" : location.pathname + location.search);
+  }
+  if (tabName === "chat") loadChat();
 }
 
 function showToast(msg) {
@@ -876,3 +880,90 @@ document.addEventListener("DOMContentLoaded", () => {
   renderChecklist();
   loadLivePrices();
 });
+
+function followChatHash() {
+  if (location.hash === "#chat") switchTab("chat");
+  else if (document.querySelector("#tab-chat.active")) switchTab("calc");
+}
+window.addEventListener("hashchange", followChatHash);
+document.addEventListener("DOMContentLoaded", followChatHash);
+
+async function loadChat() {
+  const filter = document.querySelector("#chat-filter");
+  if (filter.dataset.started) return;
+  filter.dataset.started = "1";
+  const summary = document.querySelector("#chat-summary");
+  try {
+    const response = await fetch("./chat-options.json", {cache: "no-store"});
+    if (!response.ok) throw Error();
+    const data = await response.json();
+    document.querySelector("#chat-date").textContent = "Обновлено " + data.updated_date.split("-").reverse().join(".");
+    summary.textContent = data.summary;
+    const result = document.querySelector("#chat-results");
+    const add = (parent, tag, value) => {
+      const node = document.createElement(tag);
+      if (value != null) node.textContent = Array.isArray(value) ? value.join(" · ") : value;
+      parent.append(node);
+      return node;
+    };
+    const rub = amount => amount == null ? "Уточнить" : amount.toLocaleString("ru-RU") + " ₽";
+    function show(city) {
+      for (const btn of filter.children) btn.setAttribute("aria-pressed", btn.value === city);
+      result.replaceChildren();
+      const items = data.options.filter(o => !city || o.city === city);
+      if (!items.length) return add(result, "p", "Пока нет вариантов.");
+      const table = add(result, "table");
+      const labels = ["Жильё", "Город и даты", "Всего", "На семью", "Рынки и магазины", "Главный плюс"];
+      const header = table.createTHead().insertRow();
+      labels.forEach(label => add(header, "th", label));
+      const body = table.createTBody();
+      const cards = add(result, "div");
+      cards.className = "chat-cards";
+      for (const o of items) {
+        const card = add(cards, "article");
+        const row = body.insertRow();
+        const button = add(row.insertCell(), "button", o.name);
+        button.onclick = () => card.scrollIntoView({block: "start"});
+        [o.city_name + " · " + o.dates, rub(o.price_total_rub), rub(o.price_per_family_rub),
+          o.markets_nearby, o.pros[0]].forEach((value,i) => {
+          const cell = row.insertCell();
+          cell.dataset.label = labels[i+1];
+          cell.textContent = value;
+        });
+        if (o.is_top_pick) add(card, "mark", "★ Лучший выбор");
+        add(card, "small", o.city_name + " · " + o.dates);
+        add(card, "h3", o.name);
+        add(card, "strong", o.price_total_rub == null ? "Цена не подтверждена" :
+          rub(o.price_total_rub) + " всего · " + rub(o.price_per_family_rub) + " на семью");
+        add(card, "p", o.price_note);
+        const dl = add(card, "dl");
+        for (const [label, value] of Object.entries({
+          Статус:o.status, Рейтинг:o.rating || "Нет данных", Район:o.location_summary,
+          Пляж:o.distance_beach, Аэропорт:o.distance_airport, Центр:o.distance_center,
+          Покупки:o.markets_nearby, Досуг:o.attractions_nearby, Удобства:o.amenities,
+          Плюсы:o.pros, Минусы:o.cons
+        })) {
+          add(dl, "dt", label);
+          add(dl, "dd", value);
+        }
+        add(card, "p", o.verdict);
+        const links = add(card, "footer");
+        for (const [label,url] of [["Открыть вариант",o.source_url],["Карта",o.map_url]]) {
+          if (!/^https:\/\//.test(url)) continue;
+          const link = add(links, "a", label);
+          Object.assign(link,{href:url,target:"_blank",rel:"noopener noreferrer"});
+        }
+      }
+    }
+    for (const [city,label] of [["","Все"],["nhatrang","Нячанг"],["phuquoc","Фукуок"]]) {
+      const btn = add(filter,"button",label);
+      btn.value = city;
+      btn.onclick = () => show(city);
+    }
+    show("");
+  } catch {
+    delete filter.dataset.started;
+    filter.replaceChildren();
+    summary.textContent = "Не удалось загрузить варианты. Открой вкладку ещё раз.";
+  }
+}

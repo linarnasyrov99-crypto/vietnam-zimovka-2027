@@ -1123,3 +1123,36 @@ input[type="range"] {
   font-size: 12.5px;
   color: var(--ink-muted);
 }
+
+#tab-chat {overflow-wrap:anywhere; color:var(--ink)}
+.chat-header {padding:24px 0}
+.chat-header h2, .chat-cards h3 {font-family:Fraunces,Georgia,serif; color:var(--primary); margin:6px 0; font-size:clamp(23px,3vw,32px)}
+.chat-header p {max-width:76ch; margin:10px 0 20px}
+#chat-filter,.chat-cards footer {display:flex;flex-wrap:wrap;gap:8px}
+#chat-filter button,.chat-cards a {border:1px solid var(--primary);color:var(--primary);background:white;border-radius:28px;font:600 14px Inter,sans-serif;padding:13px 17px;cursor:pointer;text-decoration:none}
+#chat-filter [aria-pressed=true],.chat-cards a:first-child {background:var(--primary);color:white}
+#chat-results table,.chat-cards article {background:white;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+#chat-results table {width:100%;border-spacing:0;border-collapse:separate;font-size:14px;table-layout:fixed}
+#chat-results th {background:var(--primary);color:white;text-align:left}
+#chat-results td,#chat-results th {padding:14px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+#chat-results tr:nth-child(even) {background:var(--surface-soft)}
+#chat-results button {border:none;background:none;color:var(--primary);text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font:inherit;font-weight:bold;padding:0}
+.chat-cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.chat-cards article {padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;align-items:flex-start;scroll-margin-top:12px}
+.chat-cards mark {background:var(--primary-soft);color:var(--primary);padding:5px 12px;border-radius:20px;margin-bottom:12px;font-weight:600}
+.chat-cards dl {display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:14px;margin:0;border-block:1px solid var(--border);padding:16px 0;width:100%}
+.chat-cards dt,#tab-chat small {color:var(--ink-muted)}
+.chat-cards dd {margin:0}
+.chat-cards footer {margin-top:auto}
+@media(max-width:800px){
+ .main-tabs {flex-wrap:wrap}
+ .main-tabs .tab-btn {font-size:12px;padding:8px 11px}
+ .chat-cards {grid-template-columns:minmax(0,1fr)}
+ #chat-results :is(table,tbody,tr,td) {display:block}
+ #chat-results thead {display:none}
+ #chat-results tr {padding:12px 16px}
+ #chat-results tr td {padding:4px 0;border:none}
+ #chat-results td[data-label] {display:grid;grid-template-columns:34% 1fr;gap:8px}
+ #chat-results td[data-label]::before {content:attr(data-label);color:var(--ink-muted)}
+ #chat-results button {font-size:16px;min-height:36px}
+}

@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Зимовка в Азии · Январь–февраль 2027 — Фукуок, Нячанг, Краби</title>
+  <link rel="icon" href="data:," />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
@@ -24,6 +25,7 @@
 
       <nav class="main-tabs" role="tablist" aria-label="Разделы планировщика">
         <button class="tab-btn active" role="tab" aria-selected="true" data-tab="calc">Калькулятор</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="chat">Варианты из чата</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="compare">Вьетнам: пакет vs сам</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="districts">Районы и жильё</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="links">Ссылки и чек-лист</button>
@@ -31,6 +33,13 @@
     </header>
 
     <main class="main-content">
+      <section id="tab-chat" class="tab-panel" role="tabpanel">
+        <div class="chat-header"><small id="chat-date"></small><h2>Варианты из чата</h2>
+          <p id="chat-summary" aria-live="polite">Загружаю варианты…</p>
+          <div id="chat-filter" role="group" aria-label="Город"></div>
+        </div>
+        <div id="chat-results"></div>
+      </section>
       <!-- TAB 1: CALCULATOR -->
       <section id="tab-calc" class="tab-panel active" role="tabpanel">
         <div class="calc-grid">
