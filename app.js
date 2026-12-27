@@ -8,15 +8,6 @@ const RESORTS = {
     nightPrice: { comfort: 4200, hotel4: 8300 },
     foodDay: { normal: 3200, plus: 4600 },
     grabDay: 1400,
-    flightsOne: { ufa: 80000, ekb: 74000, kzn: 76000, ren: 90000 },
-    // Пакет на 14 ночей на двоих (перелёт + багаж + отель с завтраками + трансфер + страховка)
-    package14: {
-      ufa: { comfort: 215000, hotel4: 285000 },
-      ekb: { comfort: 205000, hotel4: 270000 },
-      kzn: { comfort: 212000, hotel4: 280000 },
-      ren: { comfort: 245000, hotel4: 315000 }
-    },
-    hasPackage: true
   },
   nhatrang: {
     name: "Нячанг",
@@ -25,14 +16,6 @@ const RESORTS = {
     nightPrice: { comfort: 2500, hotel4: 4800 },
     foodDay: { normal: 2500, plus: 3600 },
     grabDay: 1100,
-    flightsOne: { ufa: 75000, ekb: 70000, kzn: 73000, ren: 86000 },
-    package14: {
-      ufa: { comfort: 205000, hotel4: 248000 },
-      ekb: { comfort: 192000, hotel4: 235000 },
-      kzn: { comfort: 202000, hotel4: 245000 },
-      ren: { comfort: 232000, hotel4: 278000 }
-    },
-    hasPackage: true
   },
   danang: {
     name: "Дананг",
@@ -41,9 +24,6 @@ const RESORTS = {
     nightPrice: { comfort: 2500, hotel4: 4500 },
     foodDay: { normal: 2400, plus: 3500 },
     grabDay: 1050,
-    flightsOne: { ufa: 78000, ekb: 75000, kzn: 76000, ren: 88000 },
-    package14: null,
-    hasPackage: false
   },
   krabi: {
     name: "Краби",
@@ -52,81 +32,8 @@ const RESORTS = {
     nightPrice: { comfort: 4800, hotel4: 9500 },
     foodDay: { normal: 3400, plus: 5000 },
     grabDay: 1500,
-    flightsOne: { ufa: 82000, ekb: 78000, kzn: 79000, ren: 92000 },
-    package14: null,
-    hasPackage: false
   }
 };
-
-const CITIES = {
-  ufa: { name: "Уфа", code: "ufa", levelSlug: "Ufa-RU", hint: "Вылет из дома (такси ~1 500 ₽)", carFuel: 0, parkPerDay: 0, planeRT2: 0 },
-  ekb: { name: "Екатеринбург", code: "svx", levelSlug: "Yekaterinburg-RU", hint: "530 км (~7 ч) · парковка P2 300 ₽/сут", carFuel: 7000, parkPerDay: 300, planeRT2: 18000 },
-  kzn: { name: "Казань", code: "kzn", levelSlug: "Kazan-RU", hint: "530 км (~7 ч) · парковка P6/P7 400 ₽/сут", carFuel: 7000, parkPerDay: 400, planeRT2: 20000 },
-  ren: { name: "Оренбург", code: "ren", levelSlug: "Orenburg-RU", hint: "370 км (~5 ч) · почти все рейсы через Москву", carFuel: 5000, parkPerDay: 200, planeRT2: 16000 }
-};
-
-const COMPARE_SCENARIOS = [
-  {
-    id: "pq-3",
-    title: "Фукуок · 14 ночей · 3* / Апарты",
-    resort: "phuquoc",
-    housing: "comfort",
-    city: "ufa",
-    pkgBase: 215000,
-    diyBase: 160000 + 4200 * 14 + 8000 + 3000, // билеты + жильё + страховка + трансфер
-    winner: "pkg",
-    winnerText: "Пакет выгоднее на ~15 000 ₽",
-    notes: [
-      "Прямой чартер без 2 пересадок + завтраки и трансфер уже включены.",
-      "Минус пакета: стандартный номер — до оплаты проверь стол и Wi-Fi по отзывам."
-    ]
-  },
-  {
-    id: "pq-4",
-    title: "Фукуок · 14 ночей · Отель 4*",
-    resort: "phuquoc",
-    housing: "hotel4",
-    city: "ekb",
-    pkgBase: 270000 + 11200, // тур из Екб + авто и парковка
-    diyBase: 148000 + 11200 + 8300 * 14 + 8000 + 3000,
-    winner: "pkg",
-    winnerText: "Пакет выгоднее на ~16 000 ₽",
-    notes: [
-      "На Фукуоке 4* отели в январе дорогие в розницу — туроператорский блок сильно экономит.",
-      "Из Екб выгодно, если разница в туре с Уфой больше 20–25 тыс. ₽."
-    ]
-  },
-  {
-    id: "nt-3",
-    title: "Нячанг · 14 ночей · Кондо / 3*",
-    resort: "nhatrang",
-    housing: "comfort",
-    city: "ufa",
-    pkgBase: 205000,
-    diyBase: 150000 + 2500 * 14 + 8000 + 3500,
-    winner: "diy",
-    winnerText: "Самостоятельно выгоднее на ~8 500 ₽",
-    notes: [
-      "В Нячанге кондо (Panorama, Gold Coast, Scenia Bay) стоят недорого и идеально подходят под работу 6 ч/день.",
-      "На 18–21 день самостоятельный формат выигрывает безоговорочно."
-    ]
-  },
-  {
-    id: "nt-4",
-    title: "Нячанг · 14 ночей · Отель 4*",
-    resort: "nhatrang",
-    housing: "hotel4",
-    city: "ufa",
-    pkgBase: 248000,
-    diyBase: 150000 + 4800 * 14 + 8000 + 3500,
-    winner: "diy",
-    winnerText: "Самостоятельно дешевле на ~19 000 ₽",
-    notes: [
-      "Городские 4* в Нячанге стоят 4 000–5 500 ₽/ночь — переплачивать за пакет смысла меньше.",
-      "Пакет стоит брать, только если поймаешь горящий прямой чартер в Камрань."
-    ]
-  }
-];
 
 const DISTRICTS = [
   {
@@ -221,7 +128,7 @@ const DISTRICTS = [
 
 const CHECKLIST_DATA = [
   { id: "pass", text: "Загранпаспорта действуют минимум 6 месяцев на дату въезда (безвиз РФ — 45 дней)" },
-  { id: "dates", text: "Вылет после 10–12 января, возврат до 4 февраля (окно без новогодних цен и без Тета)" },
+  { id: "dates", text: "Проверить вылет 5 января и обратный билет с Фукуока на 27 января" },
   { id: "wifi", text: "Уточнить у хоста/отеля наличие письменного стола и замер Speedtest (от 50 Мбит/с)" },
   { id: "esim", text: "Оформить 2 eSIM Viettel как резервный интернет для рабочих созвонов" },
   { id: "cash", text: "Взять наличные доллары нового образца (синие купюры $100 без печатей и надрывов)" },
@@ -230,9 +137,7 @@ const CHECKLIST_DATA = [
 ];
 
 const state = {
-  mode: "diy",       // diy | package
   resort: "nhatrang", // phuquoc | nhatrang | danang
-  city: "ufa",       // ufa | ekb | kzn | ren
   transfer: "car",   // car | plane
   overnight: false,  // +5 000 ₽ ночёвка перед вылетом из другого города
   days: 18,
@@ -251,21 +156,10 @@ function fmtDateRu(iso) {
   return `${Number(d)} ${months[Number(m)] || m}`;
 }
 
-function getLiveRoute(cityKey, resortKey) {
-  if (!LIVE_PRICES || !LIVE_PRICES.routes) return null;
-  return LIVE_PRICES.routes[`${cityKey}_${resortKey}`] || null;
-}
-
-function getRoadCost(cityKey, transfer, days, overnight = false) {
-  if (cityKey === "ufa") return 1500;
-  const c = CITIES[cityKey];
-  const hotelExtra = overnight ? 5000 : 0;
-  if (transfer === "plane") return c.planeRT2 + hotelExtra;
-  if (cityKey === "ren") {
-    const park = days <= 10 ? 2100 : 2100 + (days - 10) * 200;
-    return c.carFuel + park + hotelExtra;
-  }
-  return c.carFuel + c.parkPerDay * days + hotelExtra;
+function returnFlight() {
+  const flights = LIVE_PRICES?.highlights || [];
+  return flights.find(h=>h.city==="phuquoc" && h.resort==="ekb" && h.one_way &&
+    h.depart_date==="2027-01-27" && Number.isFinite(h.price) && h.price>0);
 }
 
 function fmt(num) {
@@ -274,151 +168,31 @@ function fmt(num) {
 
 function calculate(s) {
   const resort = RESORTS[s.resort];
-  const effectiveMode = (s.mode === "package" && resort.hasPackage) ? "package" : "diy";
-  const days = effectiveMode === "package" ? 14 : s.days;
-  const roadCost = getRoadCost(s.city, s.transfer, days, s.overnight);
-
-  const workDays = Math.round((days / 7) * 4);
-  const freeDays = days - workDays;
-
-  // Питание: в пакете завтраки включены, экономим ~20% на еде
-  const baseFoodDay = resort.foodDay[s.food];
-  const foodDay = effectiveMode === "package" ? Math.round(baseFoodDay * 0.8) : baseFoodDay;
-  const foodTotal = foodDay * days;
-
-  // Транспорт на месте (в пакете трансфер из аэропорта уже включён)
-  const moveDay = s.transport === "bike" ? 650 : resort.grabDay;
-  const airportTransfer = effectiveMode === "package" ? 0 : 3500;
-  const moveTotal = moveDay * days + airportTransfer;
-
-  // Экскурсии и поездки в выходные
-  const tripsTotal = freeDays * 3500;
-
-  // Работа и безопасность: в пакете базовая страховка включена (8000 ₽ экономии)
-  const insurance = effectiveMode === "package" ? 0 : 8000;
-  const esim = 2500;
-  const cafes = workDays * 500;
-  const workAndSafety = insurance + esim + cafes;
-
-  let flightsTotal = 0;
-  let housingTotal = 0;
-  let packageTotal = 0;
-
-  if (effectiveMode === "package") {
-    packageTotal = resort.package14[s.city][s.housing];
-  } else {
-    flightsTotal = resort.flightsOne[s.city] * 2;
-    housingTotal = resort.nightPrice[s.housing] * days;
-  }
-
-  const grandTotal = packageTotal + flightsTotal + housingTotal + roadCost + foodTotal + moveTotal + tripsTotal + workAndSafety;
-
-  // Считаем альтернативу на 14 ночей для подсказки выгоды
-  let comparisonNote = null;
-  if (resort.hasPackage) {
-    const pkg14Total = resort.package14[s.city][s.housing]
-      + getRoadCost(s.city, s.transfer, 14)
-      + Math.round(baseFoodDay * 0.8) * 14
-      + moveDay * 14
-      + 6 * 3500
-      + 2500 + 8 * 500;
-
-    const diy14Total = resort.flightsOne[s.city] * 2
-      + resort.nightPrice[s.housing] * 14
-      + getRoadCost(s.city, s.transfer, 14)
-      + baseFoodDay * 14
-      + (moveDay * 14 + 3500)
-      + 6 * 3500
-      + 8000 + 2500 + 8 * 500;
-
-    const diff = diy14Total - pkg14Total;
-    if (effectiveMode === "package") {
-      if (diff > 0) {
-        comparisonNote = {
-          tone: "good",
-          text: `На 14 ночей пакет экономит ~${fmt(diff)} ₽ по сравнению с самостоятельной поездкой (плюс прямой чартер и завтраки).`
-        };
-      } else {
-        comparisonNote = {
-          tone: "warn",
-          text: `На 14 ночей самостоятельная поездка выходит дешевле на ~${fmt(Math.abs(diff))} ₽ и даёт свободный выбор апартов.`
-        };
-      }
-    } else if (days === 14) {
-      if (diff > 0) {
-        comparisonNote = {
-          tone: "warn",
-          text: `Подсказка: ровно на 14 ночей пакетный тур на ${resort.name} дешевле на ~${fmt(diff)} ₽. Переключи формат на «Пакетный тур», чтобы сравнить.`
-        };
-      } else {
-        comparisonNote = {
-          tone: "good",
-          text: `Отличный выбор: даже на 14 ночей самостоятельная поездка дешевле пакета на ~${fmt(Math.abs(diff))} ₽.`
-        };
-      }
-    } else {
-      comparisonNote = {
-        tone: "info",
-        text: `На ${days} дней самостоятельный формат оптимален: стандартные чартерные пакеты идут на 10–14 ночей.`
-      };
-    }
-  } else {
-    comparisonNote = {
-      tone: "info",
-      text: `В ${resort.name} прямых чартерных туров из регионов почти нет — оптимально лететь самостоятельно (можно с разными городами вылета и возврата).`
-    };
-  }
-
-  return {
-    effectiveMode,
-    days,
-    workDays,
-    freeDays,
-    roadCost,
-    flightsTotal,
-    housingTotal,
-    packageTotal,
-    foodTotal,
-    foodDay,
-    moveTotal,
-    tripsTotal,
-    workAndSafety,
-    grandTotal,
-    perDay: Math.round(grandTotal / days),
-    comparisonNote
-  };
+  const days=s.days;
+  const workDays=Math.round(days*4/7);
+  const freeDays=days-workDays;
+  const roadCost=(s.transfer==="car"?7000+300*days:18000)+(s.overnight?5000:0);
+  const out=125000;
+  const back=returnFlight()?.price*2 || 81000;
+  const flightsTotal=out+back;
+  const housingTotal=resort.nightPrice[s.housing]*days;
+  const foodDay=resort.foodDay[s.food];
+  const foodTotal=foodDay*days;
+  const moveTotal=(s.transport==="bike"?650:resort.grabDay)*days+3500;
+  const tripsTotal=freeDays*3500;
+  const workAndSafety=8000+2500+workDays*500;
+  const grandTotal=flightsTotal+housingTotal+roadCost+foodTotal+moveTotal+tripsTotal+workAndSafety;
+  return {days,workDays,freeDays,roadCost,out,back,flightsTotal,housingTotal,foodTotal,foodDay,
+    moveTotal,tripsTotal,workAndSafety,grandTotal,perDay:Math.round(grandTotal/days)};
 }
 
 function renderCalculator() {
-  const resort = RESORTS[state.resort];
-  const city = CITIES[state.city];
-  const calc = calculate(state);
-
-  // Hints & visibility
-  document.getElementById("resort-weather-hint").textContent = resort.weather;
-  document.getElementById("city-hint").textContent = city.hint;
-  document.getElementById("mode-hint").textContent = calc.effectiveMode === "package"
-    ? "Перелёт + отель (завтраки) + трансфер + страховка"
-    : "Свободный выбор дат, апартов и маршрута";
-
-  const danangNote = document.getElementById("danang-package-note");
-  danangNote.classList.toggle("hidden", !(state.mode === "package" && !resort.hasPackage));
-
-  const transferGroup = document.getElementById("transfer-group");
-  transferGroup.classList.toggle("hidden", state.city === "ufa");
-
-  const daysSlider = document.getElementById("days-slider");
-  const daysGroup = document.getElementById("days-group");
-  if (calc.effectiveMode === "package") {
-    daysSlider.disabled = true;
-    daysGroup.style.opacity = "0.55";
-    document.getElementById("days-value").textContent = "14 ночей (пакет)";
-  } else {
-    daysSlider.disabled = false;
-    daysGroup.style.opacity = "1";
-    daysSlider.value = state.days;
-    document.getElementById("days-value").textContent = `${state.days} дней`;
-  }
+  const resort=RESORTS[state.resort];
+  const calc=calculate(state);
+  document.getElementById("resort-weather-hint").textContent=resort.weather;
+  document.getElementById("transfer-hint").textContent=state.transfer==="car"?"Бензин + парковка в аэропорту":"Уфа ↔ Екб на двоих";
+  document.getElementById("days-slider").value=state.days;
+  document.getElementById("days-value").textContent=state.days+" дней";
   document.getElementById("work-split-label").textContent = `${calc.workDays} раб. / ${calc.freeDays} вых.`;
 
   document.getElementById("housing-hint").textContent = state.housing === "comfort"
@@ -438,29 +212,19 @@ function renderCalculator() {
   });
 
   // Summary header
-  const modeLabel = calc.effectiveMode === "package" ? "Пакетный тур" : "Самостоятельно";
-  document.getElementById("summary-kicker").textContent = `${resort.name} · ${city.name} · ${modeLabel} · ${calc.days} дн.`;
+  document.getElementById("summary-kicker").textContent = resort.name+" · на двоих · "+calc.days+" дн.";
   document.getElementById("total-rub").textContent = `${fmt(calc.grandTotal)} ₽`;
   document.getElementById("total-usd").textContent = `≈ $${fmt(Math.round(calc.grandTotal / USD_RATE))} · ${fmt(calc.perDay)} ₽/день на двоих`;
 
   // Mobile sticky bar
-  document.getElementById("mobile-sticky-label").textContent = `${resort.name} · ${calc.days} дн. · ${modeLabel}`;
+  document.getElementById("mobile-sticky-label").textContent = `${resort.name} · ${calc.days} дн. · на двоих`;
   document.getElementById("mobile-sticky-total").textContent = `${fmt(calc.grandTotal)} ₽`;
 
   // Delta banner
   const banner = document.getElementById("delta-banner");
-  banner.className = `delta-banner ${calc.comparisonNote.tone}`;
-  banner.textContent = calc.comparisonNote.text;
-
-  // Stacked bar segments
-  const segments = calc.effectiveMode === "package"
-    ? [
-        { label: "Пакет + дорога", val: calc.packageTotal + calc.roadCost, color: "#0E4D45" },
-        { label: "Питание", val: calc.foodTotal, color: "#D96B27" },
-        { label: "Экскурсии", val: calc.tripsTotal, color: "#1B7A8A" },
-        { label: "Транспорт и работа", val: calc.moveTotal + calc.workAndSafety, color: "#8C9B95" }
-      ]
-    : [
+  banner.className="delta-banner info";
+  banner.textContent="Билет туда включён в бюджет. Осталось заложить "+fmt(calc.grandTotal-calc.out)+" ₽. Внутренние перелёты между курортами не учтены.";
+  const segments = [
         { label: "Перелёт + дорога", val: calc.flightsTotal + calc.roadCost, color: "#0E4D45" },
         { label: "Жильё", val: calc.housingTotal, color: "#2D8A68" },
         { label: "Питание", val: calc.foodTotal, color: "#D96B27" },
@@ -481,47 +245,21 @@ function renderCalculator() {
   }).join("");
 
   // Breakdown rows
-  const overnightSuffix = (state.city !== "ufa" && state.overnight) ? " + ночёвка" : "";
-  const roadSub = state.city === "ufa"
-    ? "Такси до аэропорта Уфы"
-    : state.transfer === "car"
-      ? `Авто Уфа ↔ ${city.name} + парковка (${calc.days} дн.)${overnightSuffix}`
-      : `Перелёт Уфа ↔ ${city.name} (×2)${overnightSuffix}`;
-
-  const liveRoute = getLiveRoute(state.city, state.resort);
-  const bestFlight = liveRoute ? liveRoute.best_any : null;
-  const flightSub = bestFlight
-    ? `Aviasales: ${fmt(bestFlight.price)} ₽/чел · ${fmtDateRu(bestFlight.depart_date)}–${fmtDateRu(bestFlight.return_date)} (${bestFlight.changes === 0 ? "прямой" : `${bestFlight.changes} перес.`})`
-    : `~${fmt(resort.flightsOne[state.city])} ₽ за человека туда-обратно (базовая оценка)`;
-
-  const rows = [];
-  if (calc.effectiveMode === "package") {
-    rows.push({
-      label: "Пакетный тур (14 ночей, ×2)",
-      sub: "Перелёт, багаж, отель с завтраками, трансфер, страховка",
-      val: calc.packageTotal
-    });
-  } else {
-    rows.push({
-      label: `Авиабилеты ${city.name} ↔ ${resort.name} (×2)`,
-      sub: flightSub,
-      val: calc.flightsTotal
-    });
-    rows.push({
-      label: `Жильё (${calc.days} ночей)`,
-      sub: `${state.housing === "comfort" ? "Апарты / 3*" : "Отель 4*"} · ${fmt(resort.nightPrice[state.housing])} ₽/ночь`,
-      val: calc.housingTotal
-    });
-  }
-
+  const roadSub=(state.transfer==="car"?"Авто Уфа ↔ Екб + парковка на "+calc.days+" дн.":"Перелёт Уфа ↔ Екб на двоих")+(state.overnight?" + ночёвка":"");
+  const bestFlight=returnFlight();
+  const rows=[
+    {label:"Билет туда куплен: прямой Екб → Нячанг",sub:"5 янв, багаж · на двоих",val:calc.out},
+    {label:"Обратно Фукуок → Екб",sub:"27 янв · "+(bestFlight?"Aviasales, на двоих":"ориентир на двоих"),val:calc.back},
+    {label:"Жильё ("+calc.days+" ночей)",sub:(state.housing==="comfort"?"Апарты / 3*":"Отель 4*")+" · "+fmt(resort.nightPrice[state.housing])+" ₽/ночь",val:calc.housingTotal}
+  ];
   rows.push(
     { label: "Дорога до аэропорта", sub: roadSub, val: calc.roadCost },
-    { label: "Питание на двоих", sub: `${calc.days} дн. × ${fmt(calc.foodDay)} ₽${calc.effectiveMode === "package" ? " (минус завтраки)" : ""}`, val: calc.foodTotal },
+    { label: "Питание на двоих", sub: `${calc.days} дн. × ${fmt(calc.foodDay)} ₽`, val: calc.foodTotal },
     { label: "Передвижение на месте", sub: state.transport === "grab" ? "Такси Grab + трансферы" : "Аренда байка + бензин", val: calc.moveTotal },
     { label: `Экскурсии и поездки (${calc.freeDays} вых.)`, sub: "3 свободных дня в неделю на двоих", val: calc.tripsTotal },
     {
       label: `Работа и связь (${calc.workDays} раб. дн.)`,
-      sub: calc.effectiveMode === "package" ? "2 eSIM Viettel + кофейни/коворкинги" : "Страховка (×2) + 2 eSIM Viettel + кофейни",
+      sub: "Страховка (×2) + 2 eSIM Viettel + кофейни",
       val: calc.workAndSafety
     }
   );
@@ -538,64 +276,12 @@ function renderCalculator() {
 
   // Dynamic CTA link
   const linkBtn = document.getElementById("dynamic-flight-link");
-  if (calc.effectiveMode === "package") {
-    linkBtn.href = `https://level.travel/search/${city.levelSlug}-to-Any-VN`;
-    linkBtn.textContent = `Смотреть туры из ${city.name} →`;
-  } else if (bestFlight && bestFlight.url) {
-    linkBtn.href = bestFlight.url;
-    linkBtn.textContent = `Билеты ${city.name} → ${resort.name} (${fmtDateRu(bestFlight.depart_date)}) →`;
-  } else {
-    linkBtn.href = `https://www.aviasales.ru/routes/${city.code}/${resort.code}`;
-    linkBtn.textContent = `Билеты ${city.name} → ${resort.name} →`;
-  }
-}
-
-function renderCompareCards() {
-  const container = document.getElementById("compare-cards");
-  container.innerHTML = COMPARE_SCENARIOS.map((sc) => `
-    <article class="compare-card">
-      <div class="compare-head">
-        <h3>${sc.title}</h3>
-        <span class="winner-tag ${sc.winner}">${sc.winnerText}</span>
-      </div>
-      <div class="compare-bars">
-        <div class="compare-box ${sc.winner === "pkg" ? "highlight" : ""}">
-          <span>Пакет (база: перелёт+отель)</span>
-          <strong>${fmt(sc.pkgBase)} ₽</strong>
-          <small>Вкл. завтраки, трансфер, страховку</small>
-        </div>
-        <div class="compare-box ${sc.winner === "diy" ? "highlight" : ""}">
-          <span>Самостоятельно (база)</span>
-          <strong>${fmt(sc.diyBase)} ₽</strong>
-          <small>Билеты + жильё + трансфер + страховка</small>
-        </div>
-      </div>
-      <ul class="compare-notes">
-        ${sc.notes.map((n) => `<li>${n}</li>`).join("")}
-      </ul>
-      <button type="button" class="apply-btn" data-apply-scenario="${sc.id}">
-        Подставить в калькулятор →
-      </button>
-    </article>
-  `).join("");
-
-  container.querySelectorAll("[data-apply-scenario]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const sc = COMPARE_SCENARIOS.find((x) => x.id === btn.dataset.applyScenario);
-      if (!sc) return;
-      state.resort = sc.resort;
-      state.housing = sc.housing;
-      state.city = sc.city;
-      state.days = 14;
-      state.mode = sc.winner === "pkg" ? "package" : "diy";
-      renderCalculator();
-      switchTab("calc");
-      showToast(`Подставлено: ${sc.title}`);
-    });
-  });
+  linkBtn.href=bestFlight?.url || "https://www.aviasales.ru/search/PQC2701SVX2";
+  linkBtn.textContent="Фукуок → Екб · 27 января →";
 }
 
 function renderDistricts() {
+
   const container = document.getElementById("districts-grid");
   const filtered = state.districtFilter === "all"
     ? DISTRICTS
@@ -669,7 +355,7 @@ function switchTab(tabName) {
   });
   const stickyBar = document.getElementById("mobile-sticky-bar");
   stickyBar.style.display = tabName === "calc" ? "" : "none";
-  if (tabName === "chat" || location.hash === "#chat") {
+  if (tabName === "chat" || ["#chat","#districts"].includes(location.hash)) {
     history.replaceState(null, "", tabName === "chat" ? "#chat" : location.pathname + location.search);
   }
   if (tabName === "chat") loadChat();
@@ -715,25 +401,10 @@ function initEvents() {
     });
   }
 
-  // District filter
-  document.querySelectorAll("[data-district-resort]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.districtFilter = btn.dataset.districtResort;
-      document.querySelectorAll("[data-district-resort]").forEach((b) => {
-        b.classList.toggle("active", b === btn);
-      });
-      renderDistricts();
-    });
-  });
-
-  // Go to districts button in summary
   document.getElementById("goto-districts-btn").addEventListener("click", () => {
-    state.districtFilter = state.resort;
-    document.querySelectorAll("[data-district-resort]").forEach((b) => {
-      b.classList.toggle("active", b.dataset.districtResort === state.resort);
-    });
-    renderDistricts();
-    switchTab("districts");
+    state.districtFilter=state.resort;
+    switchTab("chat");
+    document.querySelector('#chat-filter button[value="'+state.resort+'"]')?.click();
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
@@ -745,16 +416,13 @@ function initEvents() {
   // Copy summary
   document.getElementById("copy-summary-btn").addEventListener("click", () => {
     const resort = RESORTS[state.resort];
-    const city = CITIES[state.city];
     const calc = calculate(state);
-    const modeLabel = calc.effectiveMode === "package" ? "Пакетный тур (14 ночей)" : `Самостоятельно (${calc.days} дн.)`;
     const text = [
-      `Зимовка во Вьетнаме (январь 2027, на двоих)`,
-      `${resort.name} · вылет: ${city.name} · ${modeLabel}`,
-      `Итого: ${fmt(calc.grandTotal)} ₽ (~$${fmt(Math.round(calc.grandTotal / USD_RATE))}, ${fmt(calc.perDay)} ₽/день)`,
-      calc.effectiveMode === "package"
-        ? `- Пакетный тур: ${fmt(calc.packageTotal)} ₽`
-        : `- Перелёт (×2): ${fmt(calc.flightsTotal)} ₽\n- Жильё: ${fmt(calc.housingTotal)} ₽`,
+      `Зимовка · ${resort.name} · ${calc.days} дней на двоих`,
+      `Итого ${fmt(calc.grandTotal)} ₽`,
+      `- Куплен Екб → Нячанг 5 января с багажом · ${fmt(calc.out)} ₽`,
+      `- Фукуок → Екб 27 января · ${fmt(calc.back)} ₽${returnFlight()?"":" (ориентир)"}`,
+      `- Жильё · ${fmt(calc.housingTotal)} ₽`,
       `- Дорога до аэропорта: ${fmt(calc.roadCost)} ₽`,
       `- Питание: ${fmt(calc.foodTotal)} ₽`,
       `- Передвижение: ${fmt(calc.moveTotal)} ₽`,
@@ -796,14 +464,18 @@ function renderLiveDeals() {
   card.classList.remove("hidden");
   if (upd) upd.textContent = LIVE_PRICES.updated_label || "Обновлено";
 
-  grid.innerHTML = LIVE_PRICES.highlights.map((h) => {
+  const routes=LIVE_PRICES.highlights.filter(h=>h.city==="phuquoc" && h.one_way && ["ekb","ufa"].includes(h.resort));
+  const exact=routes.filter(h=>h.depart_date==="2027-01-27");
+  card.querySelector("h3").textContent=exact.length ? "Обратные билеты · 27 января" : "Обратные билеты · другие даты";
+  if (!exact.length) document.getElementById("live-deals-sub").textContent="На 27 января свежих цен нет. В смете заложено 81 000 ₽ на двоих.";
+  grid.innerHTML = (exact.length ? exact : routes).map((h) => {
     const chLabel = h.changes === 0 ? "Прямой рейс" : `${h.changes} перес.`;
     const directCls = h.changes === 0 ? "is-direct" : "";
     const routeTitle = h.open_jaw
       ? `${h.city_name} → ${h.resort_name} → ${h.return_city_name}`
       : `${h.city_name} → ${h.resort_name}`;
     const priceHtml = h.one_way
-      ? `${fmt(h.price)} ₽ <small>/ чел в одну сторону (${fmt(h.price * 2)} ₽ ×2)</small>`
+      ? `${fmt(h.price)} ₽ <small>/ чел в одну сторону (${fmt(h.price * 2)} ₽ за двоих)</small>`
       : `${fmt(h.price * 2)} ₽ <small>за двоих (${fmt(h.price)} ₽/чел)</small>`;
     const metaHtml = h.one_way
       ? `Вылет ${fmtDateRu(h.depart_date)} · ${chLabel} ↗`
@@ -827,43 +499,14 @@ async function loadLivePrices() {
     const resp = await fetch(`./prices.json?t=${Date.now()}`, { cache: "no-store" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const data = await resp.json();
-    if (!data || !data.flightsOne) throw new Error("empty");
+    if (!Array.isArray(data.highlights)) throw new Error("Нет цен");
     LIVE_PRICES = data;
-
-    // Обновляем цены перелётов в RESORTS (только там, где есть реальная цифра)
-    Object.entries(data.flightsOne).forEach(([resortKey, cityMap]) => {
-      if (!RESORTS[resortKey] || !cityMap) return;
-      Object.entries(cityMap).forEach(([cityKey, price]) => {
-        if (typeof price === "number" && price > 0) {
-          RESORTS[resortKey].flightsOne[cityKey] = price;
-        }
-      });
-    });
-
-    // Пересчитываем базу diyBase в COMPARE_SCENARIOS на актуальных билетах
-    COMPARE_SCENARIOS.forEach((sc) => {
-      const r = RESORTS[sc.resort];
-      const f = r && r.flightsOne[sc.city];
-      if (!f) return;
-      const roadExtra = sc.city === "ekb" ? 11200 : 0;
-      const transferExtra = sc.resort === "phuquoc" ? 3000 : 3500;
-      sc.diyBase = f * 2 + roadExtra + r.nightPrice[sc.housing] * 14 + 8000 + transferExtra;
-      const diff = sc.diyBase - sc.pkgBase;
-      if (diff > 0) {
-        sc.winner = "pkg";
-        sc.winnerText = `Пакет выгоднее на ~${fmt(diff)} ₽`;
-      } else {
-        sc.winner = "diy";
-        sc.winnerText = `Самостоятельно выгоднее на ~${fmt(Math.abs(diff))} ₽`;
-      }
-    });
-
     if (badge) {
       badge.textContent = `Живые цены: ${data.updated_label || "обновлено"}`;
       badge.classList.add("loaded");
     }
     renderCalculator();
-    renderCompareCards();
+
     renderLiveDeals();
   } catch (_) {
     if (badge) {
@@ -875,14 +518,14 @@ async function loadLivePrices() {
 document.addEventListener("DOMContentLoaded", () => {
   initEvents();
   renderCalculator();
-  renderCompareCards();
+
   renderDistricts();
   renderChecklist();
   loadLivePrices();
 });
 
 function followChatHash() {
-  if (location.hash === "#chat") switchTab("chat");
+  if (["#chat","#districts"].includes(location.hash)) switchTab("chat");
   else if (document.querySelector("#tab-chat.active")) switchTab("calc");
 }
 window.addEventListener("hashchange", followChatHash);
@@ -929,8 +572,8 @@ async function loadChat() {
       const badge = add(group,"span",o.safety_badge);
       badge.className = "risk-" + o.safety_status;
       add(group,"span",o.windows_badge);
-      if (o.city==="nhatrang") {
-        const rooms = add(group,"span",o.three_rooms_available===true ? "3 номера доступны" :
+      if (o.kind==="hotel" || o.city==="nhatrang") {
+        const rooms = add(group,"span",o.three_rooms_available===true ? (o.rooms_availability_note?.includes("Комбинация") ? "3 номера · комбо" : "3 номера доступны") :
           o.three_rooms_available===false ? "Нет 3 номеров на даты" : "3 номера не подтверждены");
         rooms.className = o.three_rooms_available===true ? "risk-safe" : "risk-caution";
       }
@@ -941,6 +584,10 @@ async function loadChat() {
     }
     function show(city) {
       selected = city;
+      state.districtFilter=city || "all";
+      renderDistricts();
+      sort.hidden=city==="krabi";
+      showWeather("chat-weather",city);
       for (const btn of filter.children) btn.setAttribute("aria-pressed", btn.value === city);
       result.replaceChildren();
       const items = data.options.filter(o => !city || o.city === city);
@@ -949,7 +596,7 @@ async function loadChat() {
           Number(b.is_top_pick)-Number(a.is_top_pick) ||
           Number(!!(b.has_balcony && b.has_panoramic_windows))-Number(!!(a.has_balcony && a.has_panoramic_windows)))) ||
         (a.price_nightly_family_rub || Infinity)-(b.price_nightly_family_rub || Infinity));
-      if (!items.length) return add(result, "p", "Пока нет вариантов.");
+      if (!items.length) return add(result, "p", "Вариантов из чата пока нет. Ниже — районы и ссылки на жильё.");
       const table = add(result, "table");
       const labels = ["Жильё", "В сутки", "Итого", "Рынки и магазины", "Главный плюс"];
       const header = table.createTHead().insertRow();
@@ -1011,15 +658,79 @@ async function loadChat() {
         }
       }
     }
-    for (const [city,label] of [["","Все"],["nhatrang","Нячанг"],["phuquoc","Фукуок"]]) {
+    for (const [city,label] of [["","Все"],["nhatrang","Нячанг"],["phuquoc","Фукуок"],["danang","Дананг"],["krabi","Краби"]]) {
       const btn = add(filter,"button",label);
       btn.value = city;
       btn.onclick = () => show(city);
     }
-    show("");
+    show(state.districtFilter==="all"?"":state.districtFilter);
   } catch {
     delete filter.dataset.started;
     filter.replaceChildren();
     summary.textContent = "Не удалось загрузить варианты. Открой вкладку ещё раз.";
+  }
+}
+
+let weatherRequest;
+async function showWeather(id,city) {
+  const box=document.getElementById(id);
+  box.dataset.city=city;
+  box.hidden=true;
+  const labels={nhatrang:"Нячанг",phuquoc:"Фукуок",danang:"Дананг"};
+  if (!labels[city]) return;
+  const put=(parent,tag,text)=>{
+    const node=document.createElement(tag);
+    if(text!=null) node.textContent=text;
+    parent.append(node);
+    return node;
+  };
+  try {
+    weatherRequest ??= fetch("./weather.json",{cache:"no-cache"}).then(r=>r.json());
+    const data=await weatherRequest;
+    if (box.dataset.city!==city) return;
+    const {days,normal}=data.cities[city];
+    box.replaceChildren();
+    const header=put(box,"header");
+    put(header,"h3","Погода по дням · "+labels[city]);
+    const link=put(header,"a","Open-Meteo · "+data.updated_date.split("-").reverse().join("."));
+    link.href="https://open-meteo.com/";
+    link.target="_blank";
+    link.rel="noopener noreferrer";
+    const strip=put(box,"div");
+    strip.className="weather-days";
+    strip.tabIndex=0;
+    strip.setAttribute("aria-label","Погода по датам поездки");
+    const number=x=>x==null?"—":x.toLocaleString("ru-RU",{maximumFractionDigits:1});
+    for (const day of days) {
+      const tile=put(strip,"div");
+      const date=new Date(day.date+"T12:00:00Z");
+      put(tile,"b",date.toLocaleDateString("ru-RU",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"}));
+      if (day.max==null) {
+        tile.className="weather-later";
+        put(tile,"span","Прогноз откроется за 16 дней");
+        put(tile,"small","Норма января");
+        put(tile,"strong",number(normal.max)+"° / "+number(normal.min)+"°");
+        continue;
+      }
+      const code=day.code;
+      const [symbol,alt]=code==null?["—","Нет данных"]:code===0?["☀️","Ясно"]:code<=2?["🌤️","Переменная облачность"]:
+        code===3?["☁️","Облачно"]:code<=48?["🌫️","Туман"]:code>=95?["⛈️","Гроза"]:code<=57?["🌦️","Морось"]:["🌧️","Дождь"];
+      const icon=put(tile,"span",symbol);
+      icon.setAttribute("role","img");
+      icon.setAttribute("aria-label",alt);
+      icon.title=alt;
+      put(tile,"strong",number(day.max)+"° / "+number(day.min)+"°");
+      put(tile,"small",number(day.rain)+" мм · "+number(day.chance)+"%");
+    }
+    const note="День / ночь · осадки и вероятность. Норма января по ERA5 за 1991–2020 годы, осадки за месяц "+number(normal.rain)+" мм.";
+    put(box,"small",note);
+    box.hidden=false;
+    strip.scrollLeft=0;
+  } catch {
+    weatherRequest=undefined;
+    if (box.dataset.city===city) {
+      box.textContent="Прогноз сейчас недоступен.";
+      box.hidden=false;
+    }
   }
 }

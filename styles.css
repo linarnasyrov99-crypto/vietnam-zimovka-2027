@@ -498,154 +498,6 @@ input[type="range"] {
   font-size: 14.5px;
 }
 
-/* COMPARE TAB */
-.compare-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-bottom: 18px;
-}
-
-.compare-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 20px;
-  box-shadow: var(--shadow);
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.compare-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 10px;
-}
-
-.compare-head h3 {
-  margin: 0;
-  font-size: 18px;
-  color: var(--ink);
-}
-
-.winner-tag {
-  font-size: 11.5px;
-  font-weight: 700;
-  padding: 4px 10px;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-.winner-tag.pkg {
-  background: var(--good-soft);
-  color: var(--good);
-}
-
-.winner-tag.diy {
-  background: var(--primary-soft);
-  color: var(--primary);
-}
-
-.compare-bars {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-
-.compare-box {
-  background: var(--surface-soft);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 12px;
-}
-
-.compare-box.highlight {
-  border-color: var(--primary);
-  background: var(--primary-soft);
-}
-
-.compare-box span {
-  display: block;
-  font-size: 12px;
-  color: var(--ink-muted);
-}
-
-.compare-box strong {
-  display: block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 18px;
-  color: var(--ink);
-  margin-top: 2px;
-}
-
-.compare-box small {
-  display: block;
-  font-size: 11.5px;
-  color: var(--ink-muted);
-  margin-top: 4px;
-}
-
-.compare-notes {
-  margin: 0;
-  padding-left: 18px;
-  font-size: 13.5px;
-  color: var(--ink-muted);
-}
-
-.compare-notes li {
-  margin-bottom: 4px;
-}
-
-.apply-btn {
-  margin-top: auto;
-  border: 1px solid var(--primary);
-  background: transparent;
-  color: var(--primary);
-  font: inherit;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 10px 14px;
-  min-height: 44px;
-  border-radius: 11px;
-  cursor: pointer;
-}
-
-.apply-btn:hover {
-  background: var(--primary);
-  color: #FFF;
-}
-
-.verdict-card h3 {
-  margin: 0 0 12px;
-  font-family: 'Fraunces', Georgia, serif;
-}
-
-.verdict-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-}
-
-.verdict-item {
-  padding: 14px 16px;
-  border-radius: 12px;
-  font-size: 13.5px;
-}
-
-.verdict-item.good {
-  background: var(--good-soft);
-}
-
-.verdict-item.info {
-  background: var(--primary-soft);
-}
-
-.verdict-item p {
-  margin: 6px 0 0;
-}
-
 /* DISTRICTS TAB */
 .district-filter {
   display: flex;
@@ -905,10 +757,8 @@ input[type="range"] {
 /* RESPONSIVE */
 @media (max-width: 860px) {
   .calc-grid,
-  .compare-grid,
   .districts-grid,
-  .links-grid,
-  .verdict-grid {
+  .links-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1184,3 +1034,31 @@ input[type="range"] {
 .chat-audit div {display:flex;flex-wrap:wrap;gap:6px 14px}
 .chat-cards .chat-audit a {border:0;background:transparent;color:var(--primary);padding:5px 0;text-decoration:underline;font:500 13px/1.4 Inter,sans-serif}
 .chat-cards article > .chat-badges {order:0}
+
+.weather {min-width:0;max-width:100%;margin:0 0 22px;padding:18px;border-radius:var(--radius);background:linear-gradient(115deg,#e1f1f0,#eaf2f8);color:var(--primary)}
+.weather header {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px}
+.weather h3 {font:700 21px Fraunces,Georgia,serif;margin:0}
+.weather a,.weather small {font-size:12px;color:#405f62}
+.weather-days {display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x proximity;padding:12px 0;scrollbar-width:thin;scrollbar-color:#97babc transparent;overscroll-behavior-x:contain}
+.weather-days > div {flex:0 0 135px;display:grid;grid-template-rows:20px 46px 24px 23px;align-items:center;text-align:center;padding:11px 6px;border-radius:13px;background:#fff;scroll-snap-align:start}
+.weather-days b {font-size:13px;text-transform:capitalize}
+.weather-days [role=img] {font-size:27px}
+.weather-days strong {font-variant-numeric:tabular-nums;font-size:16px}
+.weather-days .weather-later {background:#ffffffa8;color:#405f62;font-size:13px;line-height:1.35}
+@media(max-width:600px){
+ .weather {padding:14px}
+ .weather h3 {font-size:19px}
+ #chat-filter {gap:5px}
+ #chat-filter button {font-size:13px;padding:12px 10px}
+}
+.ticket-paid {background:var(--good-soft);color:var(--primary);padding:16px;border-radius:14px;font-weight:650;line-height:1.55}
+.chat-controls h3 {margin:3px 0;font:700 23px Fraunces,Georgia,serif;color:var(--primary)}
+#chat-results {margin-bottom:32px}
+#chat-filter {flex-wrap:wrap}
+#chat-summary {font-size:14px;color:var(--ink-muted);max-width:92ch}
+#chat-sort[hidden] {display:none}
+@media(max-width:600px){
+ .main-tabs .tab-btn {padding:8px;font-size:12px}
+ .main-tabs {gap:5px}
+ #chat-filter button {flex-grow:1;padding:11px 8px;font-size:12px}
+}
