@@ -36,7 +36,13 @@
       <section id="tab-chat" class="tab-panel" role="tabpanel">
         <div class="chat-header"><small id="chat-date"></small><h2>Варианты из чата</h2>
           <p id="chat-summary" aria-live="polite">Загружаю варианты…</p>
-          <div id="chat-filter" role="group" aria-label="Город"></div>
+          <div class="chat-controls">
+            <div id="chat-filter" role="group" aria-label="Город"></div>
+            <select id="chat-sort" aria-label="Порядок вариантов">
+              <option value="top">Сначала рекомендованные</option>
+              <option value="price">Сначала дешевле в сутки</option>
+            </select>
+          </div>
         </div>
         <div id="chat-results"></div>
       </section>

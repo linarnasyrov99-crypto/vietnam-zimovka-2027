@@ -906,14 +906,38 @@ async function loadChat() {
       parent.append(node);
       return node;
     };
-    const rub = amount => amount == null ? "Уточнить" : amount.toLocaleString("ru-RU") + " ₽";
+    const rub = amount => amount.toLocaleString("ru-RU") + " ₽";
+    const sort = document.querySelector("#chat-sort");
+    let selected = "";
+    sort.onchange = () => show(selected);
+    function rate(parent,o) {
+      const box = add(parent,"div");
+      box.className = "chat-rate";
+      if (o.price_nightly_family_rub) {
+        add(box,"strong",rub(o.price_nightly_family_rub));
+        add(box,"span"," / сутки с семьи");
+        add(box,"div",rub(o.price_nightly_total_rub)+" / сутки на всех");
+        if (o.status !== "Доступно") add(box,"b","Последняя цена · "+o.status);
+      } else {
+        add(box,"b",o.status);
+      }
+      add(box,"small",o.price_source+" · "+o.price_checked.split("-").reverse().slice(0,2).join("."));
+    }
+    function total(o) {
+      return o.price_total_rub ? "За "+o.nights+" ночей на всех "+rub(o.price_total_rub)+
+        " · с семьи "+rub(o.price_per_family_rub) : o.price_note;
+    }
     function show(city) {
+      selected = city;
       for (const btn of filter.children) btn.setAttribute("aria-pressed", btn.value === city);
       result.replaceChildren();
       const items = data.options.filter(o => !city || o.city === city);
+      items.sort((a,b) => Number(b.status==="Доступно")-Number(a.status==="Доступно") ||
+        (sort.value==="top" && Number(b.is_top_pick)-Number(a.is_top_pick)) ||
+        (a.price_nightly_family_rub || Infinity)-(b.price_nightly_family_rub || Infinity));
       if (!items.length) return add(result, "p", "Пока нет вариантов.");
       const table = add(result, "table");
-      const labels = ["Жильё", "Город и даты", "Всего", "На семью", "Рынки и магазины", "Главный плюс"];
+      const labels = ["Жильё", "В сутки", "Итого", "Рынки и магазины", "Главный плюс"];
       const header = table.createTHead().insertRow();
       labels.forEach(label => add(header, "th", label));
       const body = table.createTBody();
@@ -924,17 +948,18 @@ async function loadChat() {
         const row = body.insertRow();
         const button = add(row.insertCell(), "button", o.name);
         button.onclick = () => card.scrollIntoView({block: "start"});
-        [o.city_name + " · " + o.dates, rub(o.price_total_rub), rub(o.price_per_family_rub),
-          o.markets_nearby, o.pros[0]].forEach((value,i) => {
+        add(button.parentElement,"small",o.city_name+" · "+o.dates);
+        rate(row.insertCell(),o);
+        [total(o),o.markets_nearby,o.pros[0]].forEach((value,i) => {
           const cell = row.insertCell();
-          cell.dataset.label = labels[i+1];
+          cell.dataset.label = labels[i+2];
           cell.textContent = value;
         });
-        if (o.is_top_pick) add(card, "mark", "★ Лучший выбор");
+        if (o.is_top_pick && o.status==="Доступно") add(card, "mark", "★ Лучший выбор");
         add(card, "small", o.city_name + " · " + o.dates);
         add(card, "h3", o.name);
-        add(card, "strong", o.price_total_rub == null ? "Цена не подтверждена" :
-          rub(o.price_total_rub) + " всего · " + rub(o.price_per_family_rub) + " на семью");
+        rate(card,o);
+        if (o.price_total_rub) add(card,"strong",total(o));
         add(card, "p", o.price_note);
         const dl = add(card, "dl");
         for (const [label, value] of Object.entries({
@@ -948,7 +973,7 @@ async function loadChat() {
         }
         add(card, "p", o.verdict);
         const links = add(card, "footer");
-        for (const [label,url] of [["Открыть вариант",o.source_url],["Карта",o.map_url]]) {
+        for (const [label,url] of [["Цена на "+o.price_source,o.price_url],["Карта",o.map_url],["Исходная ссылка",o.source_url]]) {
           if (!/^https:\/\//.test(url)) continue;
           const link = add(links, "a", label);
           Object.assign(link,{href:url,target:"_blank",rel:"noopener noreferrer"});
