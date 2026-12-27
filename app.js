@@ -560,7 +560,8 @@ async function loadChat() {
         add(box,"strong",rub(o.price_nightly_family_rub));
         add(box,"span"," / сутки с семьи");
         add(box,"div",rub(o.price_nightly_total_rub)+" / сутки на всех");
-        if (o.status !== "Доступно") add(box,"b","Последняя цена · "+o.status);
+        if (o.status === "Другие даты") add(box,"b","Только "+o.dates);
+        else if (o.status !== "Доступно") add(box,"b","Последняя цена · "+o.status);
       } else {
         add(box,"b",o.status);
       }
@@ -574,7 +575,7 @@ async function loadChat() {
       badge.className = "risk-" + o.safety_status;
       add(group,"span",o.windows_badge);
       if (o.kind==="hotel") {
-        const rooms = add(group,"span",o.three_rooms_available===true ? (o.rooms_availability_note?.includes("Комбинация") ? "3 номера · комбо" : "3 номера доступны") :
+        const rooms = add(group,"span",o.three_rooms_available===true ? (o.status==="Другие даты" ? "3 номера · комбо 5–12 янв" : o.rooms_availability_note?.includes("Комбинация") ? "3 номера · комбо" : "3 номера доступны") :
           o.three_rooms_available===false ? "Нет 3 номеров на даты" : "3 номера не подтверждены");
         rooms.className = o.three_rooms_available===true ? "risk-safe" : "risk-caution";
       }
@@ -599,7 +600,7 @@ async function loadChat() {
         (a.price_nightly_family_rub || Infinity)-(b.price_nightly_family_rub || Infinity));
       if (!items.length) return add(result, "p", "Вариантов из чата пока нет. Ниже — районы и ссылки на жильё.");
       const table = add(result, "table");
-      const labels = ["Жильё", "В сутки", "Итого", "Рынки и магазины", "Главный плюс"];
+      const labels = ["Жильё", "В сутки", "Итого", "Рынки и магазины", "Главный плюс", "Фото"];
       const header = table.createTHead().insertRow();
       labels.forEach(label => add(header, "th", label));
       const body = table.createTBody();
@@ -618,6 +619,24 @@ async function loadChat() {
           cell.dataset.label = labels[i+2];
           cell.textContent = value;
         });
+        const photoCell = row.insertCell();
+        const pictures = o.photos || [];
+        if (pictures.length) {
+          const strip = add(photoCell,"div");
+          strip.className="photo-strip";
+          pictures.forEach((photo,i)=>{
+            const thumb=add(strip,"button");
+            thumb.type="button";
+            thumb.title=o.name+" · "+photo.label;
+            thumb.setAttribute("aria-label",thumb.title);
+            const img=add(thumb,"img");
+            img.loading="lazy";
+            img.alt="";
+            img.src=photo.src;
+            add(thumb,"span",photo.label);
+            thumb.onclick=()=>openGallery(o,i);
+          });
+        } else add(photoCell,"small","Фото пока нет");
         if (o.is_top_pick && o.status==="Доступно") add(card, "mark", "★ Лучший выбор");
         add(card, "small", o.city_name + " · " + o.dates);
         add(card, "h3", o.name);
@@ -734,4 +753,44 @@ async function showWeather(id,city) {
       box.hidden=false;
     }
   }
+}
+
+function openGallery(option, index) {
+  const dialog = document.getElementById("photo-viewer");
+  const img = dialog.querySelector("img");
+  const [close, prev, next] = dialog.querySelectorAll("button");
+  const photos = option.photos;
+  const move = step => {
+    index = (index + step + photos.length) % photos.length;
+    const photo = photos[index];
+    img.alt = option.name + " · " + photo.label;
+    img.src = photo.src;
+    dialog.querySelector("span").textContent = photo.label + " · " + (index + 1) + " / " + photos.length;
+  };
+  dialog.querySelector("strong").textContent = option.name;
+  close.onclick = () => dialog.close();
+  prev.onclick = () => move(-1);
+  next.onclick = () => move(1);
+  dialog.onkeydown = event => {
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      move(event.key === "ArrowLeft" ? -1 : 1);
+    }
+  };
+  dialog.onclick = event => {
+    const r = dialog.getBoundingClientRect();
+    if (event.target === dialog && (event.clientX < r.left || event.clientX > r.right ||
+        event.clientY < r.top || event.clientY > r.bottom)) dialog.close();
+  };
+  let touch;
+  img.ontouchstart = event => { touch = event.touches.length === 1 ? event.touches[0] : null; };
+  img.ontouchend = event => {
+    if (!touch) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - touch.clientX;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(end.clientY - touch.clientY)) move(dx < 0 ? 1 : -1);
+    touch = null;
+  };
+  move(0);
+  dialog.showModal();
 }

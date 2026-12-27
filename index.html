@@ -319,6 +319,18 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <dialog id="photo-viewer" aria-labelledby="photo-title">
+    <div class="viewer-head"><strong id="photo-title"></strong>
+      <button type="button" aria-label="Закрыть" autofocus>×</button>
+    </div>
+    <img alt="" draggable="false">
+    <div class="viewer-nav">
+      <button type="button" aria-label="Предыдущее фото">‹</button>
+      <span aria-live="polite"></span>
+      <button type="button" aria-label="Следующее фото">›</button>
+    </div>
+    <small>Фото из галереи объекта. Вид и обстановка зависят от категории номера.</small>
+  </dialog>
   <script src="app.js"></script>
 </body>
 </html>

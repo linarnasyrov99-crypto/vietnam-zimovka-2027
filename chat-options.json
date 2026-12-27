@@ -58,7 +58,29 @@
       "three_rooms_available": null,
       "rooms_availability_note": "Booking не показывает свободных номеров на весь срок. Островок — предложение 3 × Deluxe за 71 577 ₽, но указано меньше трёх оставшихся номеров. Agoda — мест нет.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/nagar/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/nagar/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/nagar/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/nagar/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/nagar/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "gold",
@@ -117,18 +139,40 @@
       "three_rooms_available": true,
       "rooms_availability_note": "Комбинация · 1 × Superior + 2 × Deluxe. Booking, 6 взрослых. Налоги и сборы включены.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/gold/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/gold/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/gold/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/gold/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/gold/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "amora",
       "name": "Amora Hotel Nha Trang",
       "city": "nhatrang",
       "city_name": "Нячанг",
-      "dates": "6–13 января 2027",
-      "status": "Нет 3 номеров на даты",
-      "price_total_rub": null,
-      "price_per_family_rub": null,
-      "price_note": "Нет 3 номеров на даты",
+      "dates": "5–12 января 2027",
+      "status": "Другие даты",
+      "price_total_rub": 50743,
+      "price_per_family_rub": 16914,
+      "price_note": "Только 5–12 января · по снимку Trip.com. Бесплатная отмена до 2 января 2027.",
       "rating": "9,4/10 · Trip.com",
       "location_summary": "186/12 Hùng Vương",
       "distance_beach": "≈6 минут пешком",
@@ -153,12 +197,12 @@
       "source_url": "https://www.trip.com/w/36L6TMW9fX2",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Amora%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
       "added_date": "2026-12-23",
-      "price_nightly_family_rub": null,
-      "price_nightly_total_rub": null,
+      "price_nightly_family_rub": 2416,
+      "price_nightly_total_rub": 7249,
       "nights": 7,
-      "price_source": "Booking",
+      "price_source": "Trip.com",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/amora-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "price_url": "https://www.trip.com/w/36L6TMW9fX2",
       "reviews_summary": "Хвалят чистоту и короткую дорогу к морю. В отдельных отзывах упоминают запах из слива и утренний шум соседней стройки.",
       "safety_status": "safe",
       "safety_badge": "Жалоб на кражи не найдено",
@@ -169,14 +213,49 @@
         "https://www.trip.com/hotels/nha-trang-hotel-detail-135166739/amora-hotel-nha-trang/"
       ],
       "review_checked": "2026-12-27",
-      "rooms_overview": "По отзыву есть светлые номера с панорамными окнами и очень узким балконом. Double с видом — 18 м², Deluxe Double No Balcony — 28 м² без балкона. Минимальный тариф не гарантирует вид.",
+      "rooms_overview": "Стандартный двухместный — 18 м², с окном. Семейный — 28 м², две двуспальные кровати шириной 1,4 м, окна и балкон. Панорамное остекление для этого тарифа не подтверждено.",
       "has_balcony": true,
-      "has_panoramic_windows": true,
-      "windows_badge": "Панорама + маленький балкон",
-      "three_rooms_available": false,
-      "rooms_availability_note": "На Booking доступно номеров на весь срок — 2. Agoda — мест нет. На Островке точное совпадение не найдено.",
+      "has_panoramic_windows": null,
+      "windows_badge": "Балкон в двух семейных номерах",
+      "three_rooms_available": true,
+      "rooms_availability_note": "Комбинация · Trip.com, 5–12 января: 1 стандарт за 1 763 ₽/сут и 2 семейных с балконом по 2 743 ₽/сут, всего 50 743 ₽ за 7 ночей. Бесплатная отмена до 2 января. На 6–13 января: На Booking доступны 2 номера на весь срок.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/amora/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/amora/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/amora/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/amora/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/amora/05-lobby.jpg",
+          "label": "Лобби"
+        }
+      ],
+      "trip_offer": {
+        "dates": "5–12 января 2027",
+        "checked": "2026-12-27",
+        "total": 50743,
+        "url": "https://www.trip.com/w/36L6TMW9fX2",
+        "note": "Trip.com, 5–12 января: 1 стандарт за 1 763 ₽/сут и 2 семейных с балконом по 2 743 ₽/сут, всего 50 743 ₽ за 7 ночей. Бесплатная отмена до 2 января."
+      },
+      "planned_stay": {
+        "dates": "6–13 января 2027",
+        "available": false,
+        "note": "На Booking доступны 2 номера на весь срок.",
+        "checked": "2026-12-27"
+      }
     },
     {
       "id": "seana",
@@ -235,7 +314,29 @@
       "three_rooms_available": true,
       "rooms_availability_note": "Комбинация · 1 × Deluxe + 1 × Deluxe + 1 × Трехместный номер с балконом. Booking, 6 взрослых. Налоги и сборы включены.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/seana/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/seana/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/seana/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/seana/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/seana/05-gym.jpg",
+          "label": "Фитнес"
+        }
+      ]
     },
     {
       "id": "gosia",
@@ -294,7 +395,29 @@
       "three_rooms_available": true,
       "rooms_availability_note": "3 × Superior. Booking, 6 взрослых. Налоги и сборы включены.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/gosia/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/gosia/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/gosia/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/gosia/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/gosia/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "art",
@@ -353,7 +476,29 @@
       "three_rooms_available": true,
       "rooms_availability_note": "3 × Deluxe на 7 ночей для шести взрослых. Островок. Балкон у этого тарифа не подтверждён.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/art/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/art/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/art/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/art/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/art/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "gonsala",
@@ -413,7 +558,29 @@
       "three_rooms_available": true,
       "rooms_availability_note": "3 × Premier. Booking, 6 взрослых. Налоги и сборы включены.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/gonsala/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/gonsala/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/gonsala/03-balcony.jpg",
+          "label": "Балкон"
+        },
+        {
+          "src": "./photos/gonsala/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/gonsala/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "panama",
@@ -472,7 +639,29 @@
       "three_rooms_available": false,
       "rooms_availability_note": "Booking не показывает свободных номеров на весь срок. Островок — нет предложения на 3 номера. Agoda — мест нет.",
       "kind": "hotel",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/panama/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/panama/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/panama/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/panama/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/panama/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "harry",
@@ -530,7 +719,29 @@
       "three_rooms_available": null,
       "rooms_availability_note": null,
       "housing_type": "Вилла в отеле",
-      "kind": "villa"
+      "kind": "villa",
+      "photos": [
+        {
+          "src": "./photos/harry/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/harry/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/harry/03-balcony.jpg",
+          "label": "Балкон"
+        },
+        {
+          "src": "./photos/harry/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/harry/05-beach.jpg",
+          "label": "Пляж"
+        }
+      ]
     },
     {
       "id": "nhung",
@@ -587,7 +798,29 @@
       "three_rooms_available": null,
       "rooms_availability_note": null,
       "housing_type": "Отдельная вилла",
-      "kind": "villa"
+      "kind": "villa",
+      "photos": [
+        {
+          "src": "./photos/nhung/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/nhung/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/nhung/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/nhung/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/nhung/05-living.jpg",
+          "label": "Гостиная"
+        }
+      ]
     },
     {
       "id": "air4",
@@ -645,7 +878,29 @@
       "three_rooms_available": null,
       "rooms_availability_note": null,
       "housing_type": "Отдельная вилла",
-      "kind": "villa"
+      "kind": "villa",
+      "photos": [
+        {
+          "src": "./photos/air4/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/air4/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/air4/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/air4/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/air4/05-living.jpg",
+          "label": "Гостиная"
+        }
+      ]
     },
     {
       "id": "air3",
@@ -705,7 +960,29 @@
       "three_rooms_available": null,
       "rooms_availability_note": null,
       "housing_type": "Отдельная вилла",
-      "kind": "villa"
+      "kind": "villa",
+      "photos": [
+        {
+          "src": "./photos/air3/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/air3/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/air3/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/air3/04-villa.jpg",
+          "label": "Вилла"
+        },
+        {
+          "src": "./photos/air3/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "fourpoints",
@@ -762,7 +1039,29 @@
       "has_balcony": true,
       "has_panoramic_windows": true,
       "windows_badge": "Панорамные окна + балкон",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/fourpoints/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/fourpoints/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/fourpoints/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/fourpoints/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/fourpoints/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "stella",
@@ -819,7 +1118,29 @@
       "has_balcony": null,
       "has_panoramic_windows": true,
       "windows_badge": "Панорамные окна · высокий этаж",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/stella/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/stella/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/stella/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/stella/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/stella/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "radisson",
@@ -876,7 +1197,29 @@
       "has_balcony": null,
       "has_panoramic_windows": true,
       "windows_badge": "Окна в пол · французский балкон",
-      "housing_type": "Номера в отеле"
+      "housing_type": "Номера в отеле",
+      "photos": [
+        {
+          "src": "./photos/radisson/01-room.jpg",
+          "label": "Номер"
+        },
+        {
+          "src": "./photos/radisson/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/radisson/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/radisson/04-hotel.jpg",
+          "label": "Отель"
+        },
+        {
+          "src": "./photos/radisson/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "dn0",
@@ -931,7 +1274,29 @@
       "has_balcony": null,
       "has_panoramic_windows": null,
       "windows_badge": "Окна и балкон неизвестны",
-      "housing_type": "Отдельная вилла"
+      "housing_type": "Отдельная вилла",
+      "photos": [
+        {
+          "src": "./photos/dn0/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn0/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn0/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn0/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/dn0/05-grounds.jpg",
+          "label": "Территория"
+        }
+      ]
     },
     {
       "id": "dn1",
@@ -988,7 +1353,29 @@
       "has_balcony": true,
       "has_panoramic_windows": null,
       "windows_badge": "Балкон + дворик",
-      "housing_type": "Отдельная вилла"
+      "housing_type": "Отдельная вилла",
+      "photos": [
+        {
+          "src": "./photos/dn1/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn1/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn1/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn1/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/dn1/05-living.jpg",
+          "label": "Гостиная"
+        }
+      ]
     },
     {
       "id": "dn2",
@@ -1045,7 +1432,29 @@
       "has_balcony": true,
       "has_panoramic_windows": null,
       "windows_badge": "Балкон на сад",
-      "housing_type": "Вилла в отеле"
+      "housing_type": "Вилла в отеле",
+      "photos": [
+        {
+          "src": "./photos/dn2/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn2/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn2/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn2/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/dn2/05-living.jpg",
+          "label": "Гостиная"
+        }
+      ]
     },
     {
       "id": "dn3",
@@ -1100,7 +1509,29 @@
       "has_balcony": null,
       "has_panoramic_windows": null,
       "windows_badge": "Окна и балкон неизвестны",
-      "housing_type": "Отдельная вилла"
+      "housing_type": "Отдельная вилла",
+      "photos": [
+        {
+          "src": "./photos/dn3/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn3/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn3/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn3/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/dn3/05-living.jpg",
+          "label": "Гостиная"
+        }
+      ]
     },
     {
       "id": "dn4",
@@ -1155,7 +1586,29 @@
       "has_balcony": null,
       "has_panoramic_windows": null,
       "windows_badge": "Окна и балкон неизвестны",
-      "housing_type": "Вилла в отеле"
+      "housing_type": "Вилла в отеле",
+      "photos": [
+        {
+          "src": "./photos/dn4/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn4/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn4/03-balcony.jpg",
+          "label": "Балкон"
+        },
+        {
+          "src": "./photos/dn4/04-villa.jpg",
+          "label": "Вилла"
+        },
+        {
+          "src": "./photos/dn4/05-terrace.jpg",
+          "label": "Терраса"
+        }
+      ]
     },
     {
       "id": "dn5",
@@ -1211,7 +1664,29 @@
       "has_balcony": null,
       "has_panoramic_windows": null,
       "windows_badge": "Панорамный вид · 110 м²",
-      "housing_type": "Апартаменты"
+      "housing_type": "Апартаменты",
+      "photos": [
+        {
+          "src": "./photos/dn5/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn5/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn5/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn5/04-building.jpg",
+          "label": "Здание"
+        },
+        {
+          "src": "./photos/dn5/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "dn14-0",
@@ -1273,7 +1748,29 @@
         "https://www.airbnb.com/rooms/1652510747136540025"
       ],
       "map_url": "https://www.google.com/maps/search/?api=1&query=Cong%20Vien%20K20%20Da%20Nang",
-      "is_top_pick": false
+      "is_top_pick": false,
+      "photos": [
+        {
+          "src": "./photos/dn14-0/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn14-0/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn14-0/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn14-0/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/dn14-0/05-living.jpg",
+          "label": "Гостиная"
+        }
+      ]
     },
     {
       "id": "dn14-1",
@@ -1334,7 +1831,29 @@
         "https://www.airbnb.com/rooms/1410213197823352668"
       ],
       "map_url": "https://www.google.com/maps/search/?api=1&query=An%20Bang%20Beach%20Hoi%20An",
-      "is_top_pick": false
+      "is_top_pick": false,
+      "photos": [
+        {
+          "src": "./photos/dn14-1/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn14-1/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn14-1/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn14-1/04-villa.jpg",
+          "label": "Вилла"
+        },
+        {
+          "src": "./photos/dn14-1/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     },
     {
       "id": "dn14-2",
@@ -1394,7 +1913,29 @@
         "https://www.airbnb.com/rooms/1103292225702776581"
       ],
       "map_url": "https://www.google.com/maps/search/?api=1&query=My%20Khe%20Son%20Tra%20Da%20Nang",
-      "is_top_pick": false
+      "is_top_pick": false,
+      "photos": [
+        {
+          "src": "./photos/dn14-2/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn14-2/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn14-2/03-balcony.jpg",
+          "label": "Балкон"
+        },
+        {
+          "src": "./photos/dn14-2/04-villa.jpg",
+          "label": "Вилла"
+        },
+        {
+          "src": "./photos/dn14-2/05-beach.jpg",
+          "label": "Пляж"
+        }
+      ]
     },
     {
       "id": "dn14-3",
@@ -1454,7 +1995,29 @@
         "https://www.airbnb.com/rooms/1739060026002298270"
       ],
       "map_url": "https://www.google.com/maps/search/?api=1&query=An%20Bang%20Beach%20Hoi%20An",
-      "is_top_pick": false
+      "is_top_pick": false,
+      "photos": [
+        {
+          "src": "./photos/dn14-3/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn14-3/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn14-3/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn14-3/04-pool.jpg",
+          "label": "Бассейн"
+        },
+        {
+          "src": "./photos/dn14-3/05-villa.jpg",
+          "label": "Вилла"
+        }
+      ]
     },
     {
       "id": "dn14-4",
@@ -1515,7 +2078,29 @@
         "https://www.airbnb.com/rooms/1673171334336695335"
       ],
       "map_url": "https://www.google.com/maps/search/?api=1&query=Son%20Tra%20Han%20River%20Da%20Nang",
-      "is_top_pick": false
+      "is_top_pick": false,
+      "photos": [
+        {
+          "src": "./photos/dn14-4/01-bed.jpg",
+          "label": "Спальня"
+        },
+        {
+          "src": "./photos/dn14-4/02-bath.jpg",
+          "label": "Санузел"
+        },
+        {
+          "src": "./photos/dn14-4/03-window.jpg",
+          "label": "Окно"
+        },
+        {
+          "src": "./photos/dn14-4/04-villa.jpg",
+          "label": "Вилла"
+        },
+        {
+          "src": "./photos/dn14-4/05-pool.jpg",
+          "label": "Бассейн"
+        }
+      ]
     }
   ]
 }
