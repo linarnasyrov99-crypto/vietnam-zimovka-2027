@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T13:35:01+05:00",
-  "updated_label": "27.12.2026 13:35 Екб",
-  "window": "2027-01-27 (Фукуок → Екб / Уфа)",
-  "target_date": "2027-01-27",
+  "updated_at": "2026-12-27T16:53:27+05:00",
+  "updated_label": "27.12.2026 16:53 Екб",
+  "window": "2027-02-02..2027-02-04 (Фукуок → Екб / Уфа)",
+  "target_date": "2027-02-02..2027-02-04",
   "source": "Aviasales (explore-api.aviasales.ru)",
   "fetched_pairs": 2,
   "flightsOne": {
@@ -966,31 +966,70 @@
       "destination": "SVX",
       "destination_name": "Екатеринбург",
       "city": "ekb",
-      "date": "2027-01-27",
+      "date": "2027-02-02..2027-02-04",
       "best_any": {
         "one_way": true,
         "open_jaw": false,
-        "price": 37768,
-        "depart_date": "2027-01-27",
+        "price": 41677,
+        "depart_date": "2027-02-04",
         "return_date": null,
         "nights": null,
-        "changes": 3,
-        "url": "https://www.aviasales.ru/search/PQC2701SVX2"
+        "changes": 4,
+        "url": "https://www.aviasales.ru/search/PQC0402SVX2"
       },
-      "best_direct": null,
+      "best_direct": {
+        "one_way": true,
+        "open_jaw": false,
+        "price": 123610,
+        "depart_date": "2027-02-02",
+        "return_date": null,
+        "nights": null,
+        "changes": 0,
+        "url": "https://www.aviasales.ru/search/PQC0202SVX2"
+      },
       "options": [
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 37768,
-          "depart_date": "2027-01-27",
+          "price": 41677,
+          "depart_date": "2027-02-04",
+          "return_date": null,
+          "nights": null,
+          "changes": 4,
+          "url": "https://www.aviasales.ru/search/PQC0402SVX2"
+        },
+        {
+          "one_way": true,
+          "open_jaw": false,
+          "price": 42256,
+          "depart_date": "2027-02-03",
           "return_date": null,
           "nights": null,
           "changes": 3,
-          "url": "https://www.aviasales.ru/search/PQC2701SVX2"
+          "url": "https://www.aviasales.ru/search/PQC0302SVX2"
+        },
+        {
+          "one_way": true,
+          "open_jaw": false,
+          "price": 44805,
+          "depart_date": "2027-02-02",
+          "return_date": null,
+          "nights": null,
+          "changes": 3,
+          "url": "https://www.aviasales.ru/search/PQC0202SVX2"
+        },
+        {
+          "one_way": true,
+          "open_jaw": false,
+          "price": 123610,
+          "depart_date": "2027-02-02",
+          "return_date": null,
+          "nights": null,
+          "changes": 0,
+          "url": "https://www.aviasales.ru/search/PQC0202SVX2"
         }
       ],
-      "url": "https://www.aviasales.ru/search/PQC2701SVX2"
+      "url": "https://www.aviasales.ru/search/PQC0402SVX2"
     },
     "phuquoc_ufa": {
       "origin": "PQC",
@@ -998,63 +1037,78 @@
       "destination": "UFA",
       "destination_name": "Уфа",
       "city": "ufa",
-      "date": "2027-01-27",
+      "date": "2027-02-02..2027-02-04",
       "best_any": {
         "one_way": true,
         "open_jaw": false,
-        "price": 43982,
-        "depart_date": "2027-01-27",
+        "price": 46040,
+        "depart_date": "2027-02-02",
         "return_date": null,
         "nights": null,
         "changes": 3,
-        "url": "https://www.aviasales.ru/search/PQC2701UFA2"
+        "url": "https://www.aviasales.ru/search/PQC0202UFA2"
       },
       "best_direct": null,
       "options": [
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 43982,
-          "depart_date": "2027-01-27",
+          "price": 46040,
+          "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
           "changes": 3,
-          "url": "https://www.aviasales.ru/search/PQC2701UFA2"
+          "url": "https://www.aviasales.ru/search/PQC0202UFA2"
         }
       ],
-      "url": "https://www.aviasales.ru/search/PQC2701UFA2"
+      "url": "https://www.aviasales.ru/search/PQC0202UFA2"
     }
   },
   "highlights": [
     {
-      "tag": "Обратно · 27 янв",
+      "tag": "Прямой · 2–4 фев 2027",
       "city": "phuquoc",
       "city_name": "Фукуок",
       "resort": "ekb",
       "resort_name": "Екатеринбург",
       "one_way": true,
       "open_jaw": false,
-      "price": 37768,
-      "depart_date": "2027-01-27",
+      "price": 123610,
+      "depart_date": "2027-02-02",
       "return_date": null,
       "nights": null,
-      "changes": 3,
-      "url": "https://www.aviasales.ru/search/PQC2701SVX2"
+      "changes": 0,
+      "url": "https://www.aviasales.ru/search/PQC0202SVX2"
     },
     {
-      "tag": "Обратно · 27 янв",
+      "tag": "Обратно · 2–4 фев 2027",
+      "city": "phuquoc",
+      "city_name": "Фукуок",
+      "resort": "ekb",
+      "resort_name": "Екатеринбург",
+      "one_way": true,
+      "open_jaw": false,
+      "price": 41677,
+      "depart_date": "2027-02-04",
+      "return_date": null,
+      "nights": null,
+      "changes": 4,
+      "url": "https://www.aviasales.ru/search/PQC0402SVX2"
+    },
+    {
+      "tag": "Обратно · 2–4 фев 2027",
       "city": "phuquoc",
       "city_name": "Фукуок",
       "resort": "ufa",
       "resort_name": "Уфа",
       "one_way": true,
       "open_jaw": false,
-      "price": 43982,
-      "depart_date": "2027-01-27",
+      "price": 46040,
+      "depart_date": "2027-02-02",
       "return_date": null,
       "nights": null,
       "changes": 3,
-      "url": "https://www.aviasales.ru/search/PQC2701UFA2"
+      "url": "https://www.aviasales.ru/search/PQC0202UFA2"
     }
   ]
 }
