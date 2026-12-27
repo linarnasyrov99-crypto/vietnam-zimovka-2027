@@ -57,7 +57,8 @@
       "windows_badge": "Панорамные окна и балконы",
       "three_rooms_available": null,
       "rooms_availability_note": "Booking не показывает свободных номеров на весь срок. Островок — предложение 3 × Deluxe за 71 577 ₽, но указано меньше трёх оставшихся номеров. Agoda — мест нет.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "gold",
@@ -115,7 +116,8 @@
       "windows_badge": "Балкон с видом на город",
       "three_rooms_available": true,
       "rooms_availability_note": "Комбинация · 1 × Superior + 2 × Deluxe. Booking, 6 взрослых. Налоги и сборы включены.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "amora",
@@ -173,7 +175,8 @@
       "windows_badge": "Панорама + маленький балкон",
       "three_rooms_available": false,
       "rooms_availability_note": "На Booking доступно номеров на весь срок — 2. Agoda — мест нет. На Островке точное совпадение не найдено.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "seana",
@@ -231,7 +234,8 @@
       "windows_badge": "Балкон в Deluxe и Senior",
       "three_rooms_available": true,
       "rooms_availability_note": "Комбинация · 1 × Deluxe + 1 × Deluxe + 1 × Трехместный номер с балконом. Booking, 6 взрослых. Налоги и сборы включены.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "gosia",
@@ -289,7 +293,8 @@
       "windows_badge": "Premier · окна в пол + балкон",
       "three_rooms_available": true,
       "rooms_availability_note": "3 × Superior. Booking, 6 взрослых. Налоги и сборы включены.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "art",
@@ -347,7 +352,8 @@
       "windows_badge": "Балкон в части категорий",
       "three_rooms_available": true,
       "rooms_availability_note": "3 × Deluxe на 7 ночей для шести взрослых. Островок. Балкон у этого тарифа не подтверждён.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "gonsala",
@@ -406,7 +412,8 @@
       "windows_badge": "Premier · балкон",
       "three_rooms_available": true,
       "rooms_availability_note": "3 × Premier. Booking, 6 взрослых. Налоги и сборы включены.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "panama",
@@ -464,7 +471,8 @@
       "windows_badge": "Панорамные окна и балконы",
       "three_rooms_available": false,
       "rooms_availability_note": "Booking не показывает свободных номеров на весь срок. Островок — нет предложения на 3 номера. Agoda — мест нет.",
-      "kind": "hotel"
+      "kind": "hotel",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "harry",
@@ -520,7 +528,9 @@
       "has_panoramic_windows": null,
       "windows_badge": "Балкон или патио",
       "three_rooms_available": null,
-      "rooms_availability_note": null
+      "rooms_availability_note": null,
+      "housing_type": "Вилла в отеле",
+      "kind": "villa"
     },
     {
       "id": "nhung",
@@ -575,7 +585,9 @@
       "has_panoramic_windows": null,
       "windows_badge": "Балкон с видом на сад",
       "three_rooms_available": null,
-      "rooms_availability_note": null
+      "rooms_availability_note": null,
+      "housing_type": "Отдельная вилла",
+      "kind": "villa"
     },
     {
       "id": "air4",
@@ -631,7 +643,9 @@
       "has_panoramic_windows": null,
       "windows_badge": "Окна и балкон неизвестны",
       "three_rooms_available": null,
-      "rooms_availability_note": null
+      "rooms_availability_note": null,
+      "housing_type": "Отдельная вилла",
+      "kind": "villa"
     },
     {
       "id": "air3",
@@ -689,7 +703,9 @@
       "has_panoramic_windows": null,
       "windows_badge": "Патио · балкон и окна неизвестны",
       "three_rooms_available": null,
-      "rooms_availability_note": null
+      "rooms_availability_note": null,
+      "housing_type": "Отдельная вилла",
+      "kind": "villa"
     },
     {
       "id": "fourpoints",
@@ -745,7 +761,8 @@
       "rooms_overview": "На 27.12 доступны один Superior Twin на город и два Corner Suite на океан. Есть панорамные окна и балконы, отель предупреждает, что стульев на балконах нет.",
       "has_balcony": true,
       "has_panoramic_windows": true,
-      "windows_badge": "Панорамные окна + балкон"
+      "windows_badge": "Панорамные окна + балкон",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "stella",
@@ -801,7 +818,8 @@
       "rooms_overview": "Premier Double и Premier Twin на высоком этаже, панорамное остекление. Балкон в найденном комплекте не подтверждён.",
       "has_balcony": null,
       "has_panoramic_windows": true,
-      "windows_badge": "Панорамные окна · высокий этаж"
+      "windows_badge": "Панорамные окна · высокий этаж",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "radisson",
@@ -857,7 +875,8 @@
       "rooms_overview": "Один Deluxe и два Premium Ocean View. Окна в пол. По отзывам вместо полноценного балкона бывает французский, со стеклянным ограждением.",
       "has_balcony": null,
       "has_panoramic_windows": true,
-      "windows_badge": "Окна в пол · французский балкон"
+      "windows_badge": "Окна в пол · французский балкон",
+      "housing_type": "Номера в отеле"
     },
     {
       "id": "dn0",
@@ -911,7 +930,8 @@
       "rooms_overview": "3 спальни, 4 кровати, 3 ванные. Вид, площадь, балкон и размер окон не подтверждены.",
       "has_balcony": null,
       "has_panoramic_windows": null,
-      "windows_badge": "Окна и балкон неизвестны"
+      "windows_badge": "Окна и балкон неизвестны",
+      "housing_type": "Отдельная вилла"
     },
     {
       "id": "dn1",
@@ -967,7 +987,8 @@
       "rooms_overview": "3 спальни, 5 кроватей, 3,5 ванные, внутренний двор и балкон. Панорамные окна не подтверждены.",
       "has_balcony": true,
       "has_panoramic_windows": null,
-      "windows_badge": "Балкон + дворик"
+      "windows_badge": "Балкон + дворик",
+      "housing_type": "Отдельная вилла"
     },
     {
       "id": "dn2",
@@ -1023,7 +1044,8 @@
       "rooms_overview": "3 спальни, 5 кроватей, 4 ванные. В описании есть балкон с видом на сад. Размер окон не указан.",
       "has_balcony": true,
       "has_panoramic_windows": null,
-      "windows_badge": "Балкон на сад"
+      "windows_badge": "Балкон на сад",
+      "housing_type": "Вилла в отеле"
     },
     {
       "id": "dn3",
@@ -1077,7 +1099,8 @@
       "rooms_overview": "5 спален, 6 кроватей, 5 ванных. Балкон, вид и панорамные окна не подтверждены.",
       "has_balcony": null,
       "has_panoramic_windows": null,
-      "windows_badge": "Окна и балкон неизвестны"
+      "windows_badge": "Окна и балкон неизвестны",
+      "housing_type": "Отдельная вилла"
     },
     {
       "id": "dn4",
@@ -1131,7 +1154,8 @@
       "rooms_overview": "3 спальни с ванными, 5 кроватей, 4 ванные. Размер окон и балкон не подтверждены.",
       "has_balcony": null,
       "has_panoramic_windows": null,
-      "windows_badge": "Окна и балкон неизвестны"
+      "windows_badge": "Окна и балкон неизвестны",
+      "housing_type": "Вилла в отеле"
     },
     {
       "id": "dn5",
@@ -1186,7 +1210,8 @@
       "rooms_overview": "Квартира 110 м², 3 спальни, 3 кровати, 2 ванные. Панорамный вид на город, море и озеро. Окна в пол и балкон не подтверждены.",
       "has_balcony": null,
       "has_panoramic_windows": null,
-      "windows_badge": "Панорамный вид · 110 м²"
+      "windows_badge": "Панорамный вид · 110 м²",
+      "housing_type": "Апартаменты"
     }
   ]
 }

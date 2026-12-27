@@ -569,10 +569,11 @@ async function loadChat() {
     function badges(parent,o) {
       const group = add(parent,"div");
       group.className = "chat-badges";
+      if (o.housing_type) add(group,"span",o.housing_type).className="housing-type";
       const badge = add(group,"span",o.safety_badge);
       badge.className = "risk-" + o.safety_status;
       add(group,"span",o.windows_badge);
-      if (o.kind==="hotel" || o.city==="nhatrang") {
+      if (o.kind==="hotel") {
         const rooms = add(group,"span",o.three_rooms_available===true ? (o.rooms_availability_note?.includes("Комбинация") ? "3 номера · комбо" : "3 номера доступны") :
           o.three_rooms_available===false ? "Нет 3 номеров на даты" : "3 номера не подтверждены");
         rooms.className = o.three_rooms_available===true ? "risk-safe" : "risk-caution";

@@ -1033,7 +1033,8 @@ input[type="range"] {
 .chat-audit p[class] {padding:12px;border-radius:12px}
 .chat-audit div {display:flex;flex-wrap:wrap;gap:6px 14px}
 .chat-cards .chat-audit a {border:0;background:transparent;color:var(--primary);padding:5px 0;text-decoration:underline;font:500 13px/1.4 Inter,sans-serif}
-.chat-cards article > .chat-badges {order:0}
+.chat-badges .housing-type {background:#155552;color:white;font-weight:700}
+.chat-cards article > .chat-badges {order:-1}
 
 .weather {min-width:0;max-width:100%;margin:0 0 22px;padding:18px;border-radius:var(--radius);background:linear-gradient(115deg,#e1f1f0,#eaf2f8);color:var(--primary)}
 .weather header {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px}
