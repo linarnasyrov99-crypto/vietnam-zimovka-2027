@@ -923,6 +923,18 @@ async function loadChat() {
       }
       add(box,"small",o.price_source+" · "+o.price_checked.split("-").reverse().slice(0,2).join("."));
     }
+    function badges(parent,o) {
+      const group = add(parent,"div");
+      group.className = "chat-badges";
+      const badge = add(group,"span",o.safety_badge);
+      badge.className = "risk-" + o.safety_status;
+      add(group,"span",o.windows_badge);
+      if (o.city==="nhatrang") {
+        const rooms = add(group,"span",o.three_rooms_available===true ? "3 номера доступны" :
+          o.three_rooms_available===false ? "Нет 3 номеров на даты" : "3 номера не подтверждены");
+        rooms.className = o.three_rooms_available===true ? "risk-safe" : "risk-caution";
+      }
+    }
     function total(o) {
       return o.price_total_rub ? "За "+o.nights+" ночей на всех "+rub(o.price_total_rub)+
         " · с семьи "+rub(o.price_per_family_rub) : o.price_note;
@@ -933,7 +945,9 @@ async function loadChat() {
       result.replaceChildren();
       const items = data.options.filter(o => !city || o.city === city);
       items.sort((a,b) => Number(b.status==="Доступно")-Number(a.status==="Доступно") ||
-        (sort.value==="top" && Number(b.is_top_pick)-Number(a.is_top_pick)) ||
+        (sort.value==="top" && (Number(a.safety_status==="danger")-Number(b.safety_status==="danger") ||
+          Number(b.is_top_pick)-Number(a.is_top_pick) ||
+          Number(!!(b.has_balcony && b.has_panoramic_windows))-Number(!!(a.has_balcony && a.has_panoramic_windows)))) ||
         (a.price_nightly_family_rub || Infinity)-(b.price_nightly_family_rub || Infinity));
       if (!items.length) return add(result, "p", "Пока нет вариантов.");
       const table = add(result, "table");
@@ -949,6 +963,7 @@ async function loadChat() {
         const button = add(row.insertCell(), "button", o.name);
         button.onclick = () => card.scrollIntoView({block: "start"});
         add(button.parentElement,"small",o.city_name+" · "+o.dates);
+        badges(button.parentElement,o);
         rate(row.insertCell(),o);
         [total(o),o.markets_nearby,o.pros[0]].forEach((value,i) => {
           const cell = row.insertCell();
@@ -961,6 +976,22 @@ async function loadChat() {
         rate(card,o);
         if (o.price_total_rub) add(card,"strong",total(o));
         add(card, "p", o.price_note);
+        badges(card,o);
+        if (o.rooms_availability_note) add(card,"p",o.rooms_availability_note);
+        const box = add(card,"section");
+        box.className = "chat-audit";
+        add(box,"h4","Номера и окна");
+        add(box,"p",o.rooms_overview);
+        add(box,"h4","Отзывы и безопасность (сейф)");
+        add(box,"p",o.reviews_summary);
+        add(box,"p",o.safety_note).className = "risk-"+o.safety_status;
+        if (o.review_checked) add(box,"small","Отзывы проверены "+o.review_checked.split("-").reverse().join("."));
+        const refs = add(box,"div");
+        for (const url of o.review_sources || []) {
+          if (!/^https:\/\//.test(url)) continue;
+          const link = add(refs,"a",new URL(url).hostname.replace(/^www\./,""));
+          Object.assign(link,{href:url,target:"_blank",rel:"noopener noreferrer"});
+        }
         const dl = add(card, "dl");
         for (const [label, value] of Object.entries({
           Статус:o.status, Рейтинг:o.rating || "Нет данных", Район:o.location_summary,

@@ -1171,3 +1171,16 @@ input[type="range"] {
  #chat-results td:nth-child(2) {padding:10px 12px;border-radius:12px;margin:8px 0}
  #chat-results .chat-rate strong {display:inline}
 }
+
+.chat-badges {display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;max-width:100%}
+.chat-badges span {font:600 12px/1.35 Inter,sans-serif;background:#e4edf7;color:#244566;padding:6px 9px;border-radius:10px;max-width:100%}
+#tab-chat .risk-safe {background:#ddf3e5;color:#125830}
+#tab-chat .risk-caution {background:#fff1c4;color:#744808}
+#tab-chat .risk-danger {background:#ffe3df;color:#932520}
+.chat-audit {width:100%;margin-bottom:16px;font-size:14px}
+.chat-audit h4 {font-size:16px;color:var(--primary);margin:8px 0}
+.chat-audit p {margin:6px 0 12px}
+.chat-audit p[class] {padding:12px;border-radius:12px}
+.chat-audit div {display:flex;flex-wrap:wrap;gap:6px 14px}
+.chat-cards .chat-audit a {border:0;background:transparent;color:var(--primary);padding:5px 0;text-decoration:underline;font:500 13px/1.4 Inter,sans-serif}
+.chat-cards article > .chat-badges {order:0}

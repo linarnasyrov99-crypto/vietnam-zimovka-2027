@@ -1,6 +1,6 @@
 {
   "updated_date": "2026-12-27",
-  "summary": "На весь срок есть цены у 8 из 12 вариантов. Нячанг — один номер на двоих × 3, Фукуок — вилла на шестерых. Ребёнок в расчёт не включён.",
+  "summary": "На 6–13 января три номера есть у 4 отелей. На Фукуоке за 14 ночей есть цены у 3 вилл. Расчёт на шестерых без ребёнка. Жалобы гостей не проверены независимо. Отсутствие жалоб не гарантирует сохранность вещей.",
   "options": [
     {
       "id": "nagar",
@@ -8,10 +8,10 @@
       "city": "nhatrang",
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
-      "status": "Нет мест на даты",
+      "status": "Нет 3 номеров на даты",
       "price_total_rub": null,
       "price_per_family_rub": null,
-      "price_note": "На Booking нет мест на весь срок. На 7–11 января от 5 684 ₽/сут с семьи.",
+      "price_note": "Нет 3 номеров на даты",
       "rating": null,
       "location_summary": "1I Quân Trấn, Lộc Thọ",
       "distance_beach": "≈5 минут пешком",
@@ -31,7 +31,7 @@
       "cons": [
         "Тишина вечером не подтверждена"
       ],
-      "verdict": "Первым запросить три тихих номера и кроватку.",
+      "verdict": "При заселении проверить дверь и замок, до брони запросить фото вида.",
       "is_top_pick": false,
       "source_url": "https://www.trip.com/w/JZaEZYa9fX2",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Nagar%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
@@ -41,7 +41,22 @@
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/nagar-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/nagar-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Хвалят близость пляжа, кафе и бассейн с видом. Встречаются претензии к уборке и реакции персонала на просьбу сменить номер.",
+      "safety_status": "caution",
+      "safety_badge": "Жалоба на дверь",
+      "safety_note": "Жалоб на кражи из сейфа или номера в проверенных отзывах не найдено. На Tripadvisor гость упоминает сломанную дверь, без подробностей о замке.",
+      "review_sources": [
+        "https://www.tripadvisor.com/Hotel_Review-g293928-d14008315-Reviews-Nagar_Hotel_Nha_Trang-Nha_Trang_Khanh_Hoa_Province.html",
+        "https://tohotel.com/hotel/nagarnhatrang"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "В Senior Deluxe есть балкон с видом на город, в Premium и семейном люксе — на море. Гости описывают окна в пол, иногда напротив соседнего здания.",
+      "has_balcony": true,
+      "has_panoramic_windows": true,
+      "windows_badge": "Панорамные окна и балконы",
+      "three_rooms_available": false,
+      "rooms_availability_note": "Booking не показывает свободных номеров на весь срок."
     },
     {
       "id": "gold",
@@ -50,9 +65,9 @@
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
       "status": "Доступно",
-      "price_total_rub": 63222,
-      "price_per_family_rub": 21074,
-      "price_note": "Цена одного номера на двоих × 3. Три номера по этой цене не подтверждены. Налоги и сборы включены.",
+      "price_total_rub": 63820,
+      "price_per_family_rub": 21273,
+      "price_note": "6 взрослых · 7 ночей · средняя цена на семью.",
       "rating": null,
       "location_summary": "Центр, район Xóm Mới",
       "distance_beach": "≈12 минут пешком",
@@ -73,17 +88,32 @@
       "cons": [
         "До пляжа идти дольше, чем от Nagar"
       ],
-      "verdict": "Подойдёт, если важнее покупки и отдых у бассейна.",
-      "is_top_pick": false,
+      "verdict": "Запросить фото вида и подтверждение наличия рабочего сейфа в каждом номере.",
+      "is_top_pick": true,
       "source_url": "https://www.trip.com/w/4l3sjzN9fX2",
       "map_url": "https://www.google.com/maps/search/?api=1&query=The%20Gold%20Coast%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
       "added_date": "2026-12-23",
-      "price_nightly_family_rub": 3011,
-      "price_nightly_total_rub": 9032,
+      "price_nightly_family_rub": 3039,
+      "price_nightly_total_rub": 9117,
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/khach-san-gold-coast.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/khach-san-gold-coast.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Нравятся виды с балкона и удобные кровати. Жалуются на слышимость соседей и лифта, выбор завтраков и чистоту бассейна.",
+      "safety_status": "caution",
+      "safety_badge": "Есть отзыв об отсутствии сейфа",
+      "safety_note": "Жалоб на кражи из сейфа или номера в проверенных отзывах не найдено. В отзыве на MyHotelOffers гость пишет, что в его номере сейфа не было.",
+      "review_sources": [
+        "https://myhoteloffers.com/en-gb/hotels/the-gold-coast-hotel-nha-trang-nha-trang",
+        "https://in.trip.com/hotels/nha-trang-hotel-detail-109636140/the-gold-coast-hotel-nha-trang/review.html"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "По проверке 27.12. В найденном комплекте один Superior 22 м² и два Deluxe по 25 м². Есть балконы с видом на город, панорамное остекление не подтверждено.",
+      "has_balcony": true,
+      "has_panoramic_windows": null,
+      "windows_badge": "Балкон с видом на город",
+      "three_rooms_available": true,
+      "rooms_availability_note": "Пакет Booking на 3 номера, по двое в каждом. Налоги и сборы включены."
     },
     {
       "id": "amora",
@@ -91,10 +121,10 @@
       "city": "nhatrang",
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
-      "status": "Доступно",
-      "price_total_rub": 54591,
-      "price_per_family_rub": 18197,
-      "price_note": "Цена одного номера на двоих × 3. Три номера по этой цене не подтверждены. Налоги и сборы включены.",
+      "status": "Нет 3 номеров на даты",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Нет 3 номеров на даты",
       "rating": "9,4/10 · Trip.com",
       "location_summary": "186/12 Hùng Vương",
       "distance_beach": "≈6 минут пешком",
@@ -114,17 +144,33 @@
       "cons": [
         "Бассейн и кроватку проверить"
       ],
-      "verdict": "Сравнить с Nagar по цене и шуму в номере.",
+      "verdict": "Перед оплатой проверить категорию и фото балкона.",
       "is_top_pick": false,
       "source_url": "https://www.trip.com/w/36L6TMW9fX2",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Amora%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
       "added_date": "2026-12-23",
-      "price_nightly_family_rub": 2600,
-      "price_nightly_total_rub": 7799,
+      "price_nightly_family_rub": null,
+      "price_nightly_total_rub": null,
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/amora-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/amora-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Хвалят чистоту и короткую дорогу к морю. В отдельных отзывах упоминают запах из слива и утренний шум соседней стройки.",
+      "safety_status": "safe",
+      "safety_badge": "Жалоб на кражи не найдено",
+      "safety_note": "Жалоб на кражи из сейфа или номера в проверенных отзывах не найдено. Наличие сейфа в выбранной категории стоит подтвердить до оплаты.",
+      "review_sources": [
+        "https://nz.trip.com/hotels/nha-trang-hotel-detail-135166739/amora-hotel-nha-trang/review.html",
+        "https://www.vacationrenter.com/en-ca/p/416057491",
+        "https://www.trip.com/hotels/nha-trang-hotel-detail-135166739/amora-hotel-nha-trang/"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "По отзыву есть светлые номера с панорамными окнами и очень узким балконом. Double с видом — 18 м², Deluxe Double No Balcony — 28 м² без балкона. Минимальный тариф не гарантирует вид.",
+      "has_balcony": true,
+      "has_panoramic_windows": true,
+      "windows_badge": "Панорама + маленький балкон",
+      "three_rooms_available": false,
+      "rooms_availability_note": "По данным Booking доступно номеров на весь срок — 1."
     },
     {
       "id": "seana",
@@ -133,9 +179,9 @@
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
       "status": "Доступно",
-      "price_total_rub": 56103,
-      "price_per_family_rub": 18701,
-      "price_note": "Цена одного номера на двоих × 3. Три номера по этой цене не подтверждены. Налоги и сборы включены.",
+      "price_total_rub": 66847,
+      "price_per_family_rub": 22282,
+      "price_note": "6 взрослых · 7 ночей · средняя цена на семью.",
       "rating": null,
       "location_summary": "Центр Нячанга",
       "distance_beach": "≈250 м",
@@ -155,17 +201,33 @@
       "cons": [
         "Пляж общественный"
       ],
-      "verdict": "Проверить переход к пляжу с коляской.",
+      "verdict": "Из-за сообщений о пропажах исключён из рекомендаций. Жалобы гостей не проверены независимо.",
       "is_top_pick": false,
       "source_url": "https://www.booking.com/searchresults.ru.html?ss=Seana%20Nha%20Trang%20Hotel",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Seana%20Nha%20Trang%20Hotel%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
       "added_date": "2026-12-23",
-      "price_nightly_family_rub": 2672,
-      "price_nightly_total_rub": 8015,
+      "price_nightly_family_rub": 3183,
+      "price_nightly_total_rub": 9550,
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/seana.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/seana.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Гостям удобно ходить на пляж и за едой. Мнения о завтраках расходятся, встречаются жалобы на грязные поверхности и плохой слив.",
+      "safety_status": "danger",
+      "safety_badge": "⚠️ Жалобы на кражи",
+      "safety_note": "На TopHotels гость сообщает о пропаже купюр из сейфа. В отзывах на Яндекс Картах есть также жалобы на пропажу личных вещей.",
+      "review_sources": [
+        "https://tophotels.ru/hotel/al322675/reviews?type=12",
+        "https://yandex.com/maps/org/seana/25986345896/reviews/",
+        "https://www.booking.com/hotel/vn/seana.html"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "По проверке 27.12. В комплекте номера по 26 м². В Deluxe есть балкон с видом на город или частичным видом на море, у Senior бывает балкон. Окна в пол не подтверждены.",
+      "has_balcony": true,
+      "has_panoramic_windows": null,
+      "windows_badge": "Балкон в Deluxe и Senior",
+      "three_rooms_available": true,
+      "rooms_availability_note": "Пакет Booking на 3 номера, по двое в каждом. Налоги и сборы включены."
     },
     {
       "id": "gosia",
@@ -174,9 +236,9 @@
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
       "status": "Доступно",
-      "price_total_rub": 48279,
+      "price_total_rub": 48278,
       "price_per_family_rub": 16093,
-      "price_note": "Цена одного номера на двоих × 3. Налоги и сборы включены.",
+      "price_note": "6 взрослых · 7 ночей · средняя цена на семью.",
       "rating": null,
       "location_summary": "Оживлённый квартал с кафе",
       "distance_beach": "≈200 м",
@@ -196,8 +258,8 @@
       "cons": [
         "Возможен шум от кафе"
       ],
-      "verdict": "Запросить номер во двор.",
-      "is_top_pick": true,
+      "verdict": "Из-за сообщений о пропажах исключён из рекомендаций. Жалобы гостей не проверены независимо.",
+      "is_top_pick": false,
       "source_url": "https://www.booking.com/searchresults.ru.html?ss=Gosia%20Hotel%20Nha%20Trang",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Gosia%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
       "added_date": "2026-12-23",
@@ -206,7 +268,23 @@
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/gosia.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/gosia.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Хвалят близкий пляж, виды с верхних этажей и чистоту. Есть замечания к остывшим блюдам и пополнению завтрака к девяти утра.",
+      "safety_status": "danger",
+      "safety_badge": "⚠️ Жалобы на кражи",
+      "safety_note": "В отзыве о Gosia Hotel 3★ на Турскидки гость сообщает, что перед выездом из сейфа номера пропали 100 $. Сведения о Grand Gosia сюда не включены.",
+      "review_sources": [
+        "https://turskidki.ru/hotels/vetnam/nyachang/105924-gosia-hotel/FT-Mjl8OTAwfDEwNTkyNHw4MzJ8MTYuMDEuMjAyN3wyfDB8MTEyfERCTHxTdXBlcmlvcnwyMzQ2MjR8MTg3NzB8MjE1ODU0fDE5fDEy/",
+        "https://www.booking.com/reviews/vn/hotel/gosia.html",
+        "https://www.tripadvisor.com.au/Hotel_Review-g293928-d12868519-Reviews-or10-Gosia_Hotel-Nha_Trang_Khanh_Hoa_Province.html"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "По проверке 27.12. В Premier гости описывают панорамное окно и балкон. Есть Deluxe с балконом. У Superior 28 м² с видом на город в найденном тарифе балкон не указан.",
+      "has_balcony": true,
+      "has_panoramic_windows": true,
+      "windows_badge": "Premier · окна в пол + балкон",
+      "three_rooms_available": true,
+      "rooms_availability_note": "Пакет Booking на 3 номера, по двое в каждом. Налоги и сборы включены."
     },
     {
       "id": "art",
@@ -214,10 +292,10 @@
       "city": "nhatrang",
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
-      "status": "Нет мест на даты",
+      "status": "Нет 3 номеров на даты",
       "price_total_rub": null,
       "price_per_family_rub": null,
-      "price_note": "На Booking нет мест на весь срок. На 6–10 января от 6 316 ₽/сут с семьи.",
+      "price_note": "Нет 3 номеров на даты",
       "rating": null,
       "location_summary": "Hùng Vương",
       "distance_beach": "≈250 м",
@@ -247,7 +325,23 @@
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/artnest-amp-apartment.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/artnest-amp-apartment.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Хвалят расположение и виды с верхних этажей. Отмечают медленные лифты, отдельные недочёты уборки и слышимость музыки из баров.",
+      "safety_status": "safe",
+      "safety_badge": "Жалоб на кражи не найдено",
+      "safety_note": "Жалоб на кражи из сейфа или номера в проверенных отзывах не найдено. В отзыве на Pegas рассказали о сейфе в шкафу и возврате денежного залога при выезде.",
+      "review_sources": [
+        "https://www.tripadvisor.com/Hotel_Review-g293928-d17181296-Reviews-The_Art_Nest_Hotel_Nha_Trang-Nha_Trang_Khanh_Hoa_Province.html",
+        "https://pegast.ru/hotel/vietnam/nha-trang/nha-trang/the-art-nest-hotel-nha-trang-355038546",
+        "https://kr.trip.com/hotels/nha-trang-hotel-detail-108703429/the-art-nest-hotel-nha-trang/review.html"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "Deluxe с видом на город — 32 м², Premium — 38 м². Есть двухместные и семейные номера с балконом, встречается боковой вид на море. Окна в пол не подтверждены.",
+      "has_balcony": true,
+      "has_panoramic_windows": null,
+      "windows_badge": "Балкон в части категорий",
+      "three_rooms_available": false,
+      "rooms_availability_note": "Booking не показывает свободных номеров на весь срок."
     },
     {
       "id": "gonsala",
@@ -256,9 +350,9 @@
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
       "status": "Доступно",
-      "price_total_rub": 125337,
+      "price_total_rub": 125338,
       "price_per_family_rub": 41779,
-      "price_note": "Цена одного номера на двоих × 3. Налоги и сборы включены.",
+      "price_note": "6 взрослых · 7 ночей · средняя цена на семью.",
       "rating": null,
       "location_summary": "Центр, рядом кафе и магазины",
       "distance_beach": "≈300 м",
@@ -279,7 +373,7 @@
       "cons": [
         "Возраст для площадки проверить"
       ],
-      "verdict": "Проверить условия для малышей.",
+      "verdict": "Из-за сообщений о пропажах исключён из рекомендаций. Жалобы гостей не проверены независимо.",
       "is_top_pick": false,
       "source_url": "https://www.booking.com/searchresults.ru.html?ss=Gonsala%20Hotel%20Nha%20Trang",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Gonsala%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
@@ -289,7 +383,23 @@
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/gonsala-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/gonsala-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Хвалят удобное расположение и выбор на завтраке. Встречаются жалобы на шум в столовой, слышимость и поверхностную уборку.",
+      "safety_status": "danger",
+      "safety_badge": "⚠️ Жалобы на кражи",
+      "safety_note": "В отзыве на Wanderlog гость сообщает о недостаче 100 $ после сбоя кода сейфа. На TopHotels есть и сообщение о пропажах денег из сейфов других постояльцев.",
+      "review_sources": [
+        "https://tophotels.ru/en/review/2704899",
+        "https://wanderlog.com/place/details/11797573/gonsala-hotel-nha-trang",
+        "https://www.trip.com/hotels/nha-trang-hotel-detail-53119679/gonsala-hotel-nha-trang/"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "По проверке 27.12. Найдены три Premier Double с балконами по 38 м². У Premier вид на город или море, панорамные окна не подтверждены. Deluxe — 28–34 м².",
+      "has_balcony": true,
+      "has_panoramic_windows": null,
+      "windows_badge": "Premier · балкон",
+      "three_rooms_available": true,
+      "rooms_availability_note": "Пакет Booking на 3 номера, по двое в каждом. Налоги и сборы включены."
     },
     {
       "id": "panama",
@@ -297,10 +407,10 @@
       "city": "nhatrang",
       "city_name": "Нячанг",
       "dates": "6–13 января 2027",
-      "status": "Нет мест на даты",
+      "status": "Нет 3 номеров на даты",
       "price_total_rub": null,
       "price_per_family_rub": null,
-      "price_note": "На Booking нет мест на весь срок. На 8–13 января от 12 755 ₽/сут с семьи.",
+      "price_note": "Нет 3 номеров на даты",
       "rating": null,
       "location_summary": "Центр у башни Лотос",
       "distance_beach": "≈400 м",
@@ -330,7 +440,23 @@
       "nights": 7,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/panama-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=2&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/panama-nha-trang.ru.html?checkin=2027-01-06&checkout=2027-01-13&group_adults=6&no_rooms=3&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Гостям нравятся завтраки, виды и удобные номера. Есть претензии к качеству уборки и мокрому полу в лифтах у бассейна.",
+      "safety_status": "safe",
+      "safety_badge": "Жалоб на кражи не найдено",
+      "safety_note": "Жалоб на кражи из сейфа или номера в проверенных отзывах не найдено. Наличие и работу сейфа в конкретном номере стоит проверить при заселении.",
+      "review_sources": [
+        "https://www.tripadvisor.com/Hotel_Review-g293928-d27722386-Reviews-Panama_Nha_Trang_Hotel-Nha_Trang_Khanh_Hoa_Province.html",
+        "https://ht.kz/new/hotel/vietnam/nha-trang/panama-nha-trang-hotel",
+        "https://www.trip.com/hotels/cam-linh-hotel-detail-118233319/panama-nha-trang-hotel/"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "Deluxe 30 м² — балкон на город, Premier Twin 32 м² — балкон на море. В отзывах отмечают панорамные окна. Для Superior балкон не подтверждён.",
+      "has_balcony": true,
+      "has_panoramic_windows": true,
+      "windows_badge": "Панорамные окна и балконы",
+      "three_rooms_available": false,
+      "rooms_availability_note": "Booking не показывает свободных номеров на весь срок."
     },
     {
       "id": "harry",
@@ -372,7 +498,21 @@
       "nights": 14,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/harry-beach-villa.ru.html?checkin=2027-01-13&checkout=2027-01-27&group_adults=6&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/harry-beach-villa.ru.html?checkin=2027-01-13&checkout=2027-01-27&group_adults=6&no_rooms=1&selected_currency=RUB&group_children=0",
+      "reviews_summary": "На Booking всего 4 отзыва, средняя оценка 7,3/10. Выше оценены персонал (8,7) и чистота (8,1), ниже — расположение (6,9).",
+      "safety_status": "caution",
+      "safety_badge": "4 отзыва · залог",
+      "safety_note": "Жалоб на кражи из сейфа или номера не найдено, но данных мало. Booking указывает возвратный залог 5 000 000 ₫ наличными при заезде.",
+      "review_sources": [
+        "https://www.booking.com/hotel/vn/harry-beach-villa.ru.html"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "По проверке 27.12. В общем описании 5 спален, в доступном тарифе с видом на сад перечислены 4. Есть терраса и комнаты с балконом или патио. Панорамное остекление не подтверждено.",
+      "has_balcony": true,
+      "has_panoramic_windows": null,
+      "windows_badge": "Балкон или патио",
+      "three_rooms_available": null,
+      "rooms_availability_note": null
     },
     {
       "id": "nhung",
@@ -413,7 +553,21 @@
       "nights": 14,
       "price_source": "Booking",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.booking.com/hotel/vn/nhung-villa.ru.html?checkin=2027-01-13&checkout=2027-01-27&group_adults=6&no_rooms=1&selected_currency=RUB&group_children=0"
+      "price_url": "https://www.booking.com/hotel/vn/nhung-villa.ru.html?checkin=2027-01-13&checkout=2027-01-27&group_adults=6&no_rooms=1&selected_currency=RUB&group_children=0",
+      "reviews_summary": "Booking показывает оценку 9,3/10 по 92 отзывам с других сайтов. Тексты этих отзывов недоступны, поэтому выделить повторяющиеся плюсы и минусы нельзя.",
+      "safety_status": "caution",
+      "safety_badge": "Нет отзывов на Booking",
+      "safety_note": "Жалоб на кражи из сейфа или номера не найдено, но данных мало. Наличие сейфа не подтверждено.",
+      "review_sources": [
+        "https://www.booking.com/hotel/vn/nhung-villa.ru.html"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "В описании 2 спальни и 3 кровати, хотя тариф назван трёхспальным. Есть балкон на сад. Размер окон и освещённость неизвестны.",
+      "has_balcony": true,
+      "has_panoramic_windows": null,
+      "windows_badge": "Балкон с видом на сад",
+      "three_rooms_available": null,
+      "rooms_availability_note": null
     },
     {
       "id": "air4",
@@ -455,7 +609,21 @@
       "nights": 14,
       "price_source": "Airbnb",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.airbnb.com/rooms/1840450538493214287?check_in=2027-01-13&check_out=2027-01-27&adults=6&currency=USD"
+      "price_url": "https://www.airbnb.com/rooms/1840450538493214287?check_in=2027-01-13&check_out=2027-01-27&adults=6&currency=USD",
+      "reviews_summary": "Airbnb помечает объявление как новое, отзывов пока нет. Оценить шум и качество уборки по опыту гостей пока нельзя.",
+      "safety_status": "caution",
+      "safety_badge": "Нет отзывов",
+      "safety_note": "Сообщений о кражах не найдено. Отзывов нет, наличие сейфа и порядок доступа к вилле нужно спросить у хозяина.",
+      "review_sources": [
+        "https://www.airbnb.com/rooms/1840450538493214287"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "Четыре спальни, четыре кровати и 4,5 ванных. Нет надёжных данных о виде, освещении, балконах и панорамном остеклении.",
+      "has_balcony": null,
+      "has_panoramic_windows": null,
+      "windows_badge": "Окна и балкон неизвестны",
+      "three_rooms_available": null,
+      "rooms_availability_note": null
     },
     {
       "id": "air3",
@@ -499,7 +667,21 @@
       "nights": 14,
       "price_source": "Airbnb",
       "price_checked": "2026-12-27",
-      "price_url": "https://www.airbnb.com/rooms/1593301595470004263?check_in=2027-01-13&check_out=2027-01-27&adults=6&currency=USD"
+      "price_url": "https://www.airbnb.com/rooms/1593301595470004263?check_in=2027-01-13&check_out=2027-01-27&adults=6&currency=USD",
+      "reviews_summary": "У этой виллы на Airbnb пока нет отзывов. Оценить шум и качество уборки по опыту гостей пока нельзя.",
+      "safety_status": "caution",
+      "safety_badge": "Нет отзывов",
+      "safety_note": "Сообщений о кражах не найдено. Отзывов нет, наличие сейфа и порядок доступа к вилле нужно спросить у хозяина.",
+      "review_sources": [
+        "https://www.airbnb.com/rooms/1593301595470004263"
+      ],
+      "review_checked": "2026-12-27",
+      "rooms_overview": "Три спальни, три кровати, четыре ванные, рабочее место и патио у бассейна. Балкон и панорамные окна не подтверждены.",
+      "has_balcony": null,
+      "has_panoramic_windows": null,
+      "windows_badge": "Патио · балкон и окна неизвестны",
+      "three_rooms_available": null,
+      "rooms_availability_note": null
     }
   ]
 }
