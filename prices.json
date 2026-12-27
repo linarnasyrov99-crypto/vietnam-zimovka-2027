@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T19:35:18+05:00",
-  "updated_label": "27.12.2026 19:35 Екб",
+  "updated_at": "2026-12-28T01:35:03+05:00",
+  "updated_label": "28.12.2026 01:35 Екб",
   "window": "2027-02-02..2027-02-04 (Фукуок → Екб / Уфа)",
   "target_date": "2027-02-02..2027-02-04",
   "source": "Aviasales (explore-api.aviasales.ru)",
@@ -1059,6 +1059,16 @@
           "nights": null,
           "changes": 3,
           "url": "https://www.aviasales.ru/search/PQC0202UFA2"
+        },
+        {
+          "one_way": true,
+          "open_jaw": false,
+          "price": 46952,
+          "depart_date": "2027-02-04",
+          "return_date": null,
+          "nights": null,
+          "changes": 3,
+          "url": "https://www.aviasales.ru/search/PQC0402UFA2"
         }
       ],
       "url": "https://www.aviasales.ru/search/PQC0202UFA2"
