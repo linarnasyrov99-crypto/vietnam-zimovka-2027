@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T10:35:09+05:00",
-  "updated_label": "28.12.2026 10:35 Екб",
+  "updated_at": "2026-12-28T11:35:11+05:00",
+  "updated_label": "28.12.2026 11:35 Екб",
   "window": "2027-02-02..2027-02-04 (Фукуок → Екб / Уфа)",
   "target_date": "2027-02-02..2027-02-04",
   "source": "Aviasales (explore-api.aviasales.ru)",
@@ -980,7 +980,7 @@
       "best_direct": {
         "one_way": true,
         "open_jaw": false,
-        "price": 112866,
+        "price": 112898,
         "depart_date": "2027-02-02",
         "return_date": null,
         "nights": null,
@@ -1011,7 +1011,7 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 44769,
+          "price": 44782,
           "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
@@ -1021,7 +1021,7 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 112866,
+          "price": 112898,
           "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
@@ -1083,7 +1083,7 @@
       "resort_name": "Екатеринбург",
       "one_way": true,
       "open_jaw": false,
-      "price": 112866,
+      "price": 112898,
       "depart_date": "2027-02-02",
       "return_date": null,
       "nights": null,
