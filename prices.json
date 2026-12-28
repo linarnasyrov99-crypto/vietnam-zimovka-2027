@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T03:35:17+05:00",
-  "updated_label": "29.12.2026 03:35 Екб",
+  "updated_at": "2026-12-29T04:35:19+05:00",
+  "updated_label": "29.12.2026 04:35 Екб",
   "window": "2027-02-02..2027-02-04 (Фукуок → Екб / Уфа)",
   "target_date": "2027-02-02..2027-02-04",
   "source": "Aviasales (explore-api.aviasales.ru)",
@@ -980,7 +980,7 @@
       "best_direct": {
         "one_way": true,
         "open_jaw": false,
-        "price": 112159,
+        "price": 112206,
         "depart_date": "2027-02-02",
         "return_date": null,
         "nights": null,
@@ -1011,7 +1011,7 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 50019,
+          "price": 50040,
           "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
@@ -1021,7 +1021,7 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 112159,
+          "price": 112206,
           "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
@@ -1041,7 +1041,7 @@
       "best_any": {
         "one_way": true,
         "open_jaw": false,
-        "price": 46083,
+        "price": 46102,
         "depart_date": "2027-02-02",
         "return_date": null,
         "nights": null,
@@ -1053,7 +1053,7 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 46083,
+          "price": 46102,
           "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
@@ -1083,7 +1083,7 @@
       "resort_name": "Екатеринбург",
       "one_way": true,
       "open_jaw": false,
-      "price": 112159,
+      "price": 112206,
       "depart_date": "2027-02-02",
       "return_date": null,
       "nights": null,
@@ -1113,7 +1113,7 @@
       "resort_name": "Уфа",
       "one_way": true,
       "open_jaw": false,
-      "price": 46083,
+      "price": 46102,
       "depart_date": "2027-02-02",
       "return_date": null,
       "nights": null,
