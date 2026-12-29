@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T20:35:16+05:00",
-  "updated_label": "29.12.2026 20:35 Екб",
+  "updated_at": "2026-12-29T21:35:09+05:00",
+  "updated_label": "29.12.2026 21:35 Екб",
   "window": "2027-02-02..2027-02-04 (Фукуок → Екб / Уфа)",
   "target_date": "2027-02-02..2027-02-04",
   "source": "Aviasales (explore-api.aviasales.ru)",
@@ -1001,7 +1001,7 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 48000,
+          "price": 47914,
           "depart_date": "2027-02-04",
           "return_date": null,
           "nights": null,
@@ -1041,7 +1041,7 @@
       "best_any": {
         "one_way": true,
         "open_jaw": false,
-        "price": 44569,
+        "price": 44489,
         "depart_date": "2027-02-02",
         "return_date": null,
         "nights": null,
@@ -1053,7 +1053,7 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 44569,
+          "price": 44489,
           "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
@@ -1113,7 +1113,7 @@
       "resort_name": "Уфа",
       "one_way": true,
       "open_jaw": false,
-      "price": 44569,
+      "price": 44489,
       "depart_date": "2027-02-02",
       "return_date": null,
       "nights": null,
