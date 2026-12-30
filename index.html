@@ -20,7 +20,7 @@
       </div>
       <h1>Зимовка в Азии</h1>
       <p class="hero-sub">
-        Прямой рейс в Нячанг 5 января. Обратно с Фукуока 27 января. Считаем бюджет на двоих и выбираем жильё для трёх семей.
+        Прямой рейс в Нячанг 5 января. Обратно с Фукуока 27 января. С 6 по 12 января живём в Amora. Дальше выбираем между Данангом и Фукуоком.
       </p>
 
       <nav class="main-tabs" role="tablist" aria-label="Разделы планировщика">
@@ -34,6 +34,7 @@
       <section id="tab-chat" class="tab-panel" role="tabpanel">
         <div class="chat-header">
           <h2>Жильё и районы</h2>
+          <div class="stay-booked"><strong>✓ Нячанг 6–12 января — забронировано</strong>Amora Hotel Nha Trang · 6 ночей для всей компании</div>
           <div id="chat-filter" role="group" aria-label="Город"></div>
         </div>
         <section class="weather" id="chat-weather" hidden></section>
@@ -45,6 +46,7 @@
           </select>
         </div>
         <p id="chat-summary" aria-live="polite">Загружаю варианты…</p>
+        <label id="archive-control" hidden><input type="checkbox" id="show-archive"> Показать архив Нячанга</label>
         <div id="chat-results"></div>
         <div class="section-intro">
           <h2>Оптимальные районы для жилья и работы</h2>
@@ -68,14 +70,15 @@
           <div class="controls-col">
             <div class="card control-card">
               <div class="ticket-paid">Билет туда куплен: прямой Екб → Нячанг (5 янв, багаж) — 125 000 ₽ на двоих</div>
+              <div class="stay-booked"><strong>✓ Нячанг 6–12 января — забронировано</strong>Amora Hotel Nha Trang · 6 ночей для всей компании</div>
               <div class="control-group">
                 <div class="label-row">
                   <label>Курорт</label>
                   <span class="hint" id="resort-weather-hint">+26…+28°C · вода +24°C</span>
                 </div>
                 <div class="segmented four" data-control="resort">
-                  <button type="button" class="seg-btn" data-value="phuquoc">Фукуок</button>
-                  <button type="button" class="seg-btn active" data-value="nhatrang">Нячанг</button>
+                  <button type="button" class="seg-btn active" data-value="phuquoc">Фукуок</button>
+                  <button type="button" class="seg-btn" data-value="nhatrang">Нячанг</button>
                   <button type="button" class="seg-btn" data-value="danang">Дананг</button>
                   <button type="button" class="seg-btn" data-value="krabi">Краби</button>
                 </div>

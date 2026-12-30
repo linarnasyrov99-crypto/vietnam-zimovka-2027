@@ -1,6 +1,6 @@
 {
   "updated_date": "2026-12-30",
-  "summary": "На весь срок подтверждены цены у 19 из 26 вариантов. Отели — три номера, виллы и квартиры — целиком. Цены для шести взрослых без ребёнка. Жалобы гостей не проверены независимо. Отсутствие жалоб не гарантирует сохранность вещей.",
+  "summary": "После 12 января выбираем между Данангом с окрестностями и Фукуоком. Цены указаны для шести взрослых, без ребёнка.",
   "options": [
     {
       "id": "nagar",
@@ -80,7 +80,8 @@
           "src": "./photos/nagar/05-pool.jpg",
           "label": "Бассейн"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "gold",
@@ -161,18 +162,19 @@
           "src": "./photos/gold/05-pool.jpg",
           "label": "Бассейн"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "amora",
       "name": "Amora Hotel Nha Trang",
       "city": "nhatrang",
       "city_name": "Нячанг",
-      "dates": "5–12 января 2027",
-      "status": "Другие даты",
-      "price_total_rub": 50743,
-      "price_per_family_rub": 16914,
-      "price_note": "Только 5–12 января · по снимку Trip.com. Бесплатная отмена до 2 января 2027.",
+      "dates": "6–12 января 2027",
+      "status": "Забронировано · 6–12 янв",
+      "price_total_rub": null,
+      "price_per_family_rub": null,
+      "price_note": "Стоимость брони не указана.",
       "rating": "9,4/10 · Trip.com",
       "location_summary": "186/12 Hùng Vương",
       "distance_beach": "≈6 минут пешком",
@@ -192,17 +194,17 @@
       "cons": [
         "Бассейн и кроватку проверить"
       ],
-      "verdict": "Перед оплатой проверить категорию и фото балкона.",
+      "verdict": "Жильё для всей компании забронировано на шесть ночей.",
       "is_top_pick": false,
       "source_url": "https://www.trip.com/w/36L6TMW9fX2",
       "map_url": "https://www.google.com/maps/search/?api=1&query=Amora%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
       "added_date": "2026-12-23",
-      "price_nightly_family_rub": 2416,
-      "price_nightly_total_rub": 7249,
-      "nights": 7,
-      "price_source": "Trip.com",
-      "price_checked": "2026-12-27",
-      "price_url": "https://www.trip.com/w/36L6TMW9fX2",
+      "price_nightly_family_rub": null,
+      "price_nightly_total_rub": null,
+      "nights": 6,
+      "price_source": null,
+      "price_checked": null,
+      "price_url": null,
       "reviews_summary": "Хвалят чистоту и короткую дорогу к морю. В отдельных отзывах упоминают запах из слива и утренний шум соседней стройки.",
       "safety_status": "safe",
       "safety_badge": "Жалоб на кражи не найдено",
@@ -213,12 +215,12 @@
         "https://www.trip.com/hotels/nha-trang-hotel-detail-135166739/amora-hotel-nha-trang/"
       ],
       "review_checked": "2026-12-27",
-      "rooms_overview": "Стандартный двухместный — 18 м², с окном. Семейный — 28 м², две двуспальные кровати шириной 1,4 м, окна и балкон. Панорамное остекление для этого тарифа не подтверждено.",
-      "has_balcony": true,
+      "rooms_overview": "У стандарта 18 м² есть окно, у семейного номера 28 м² — балкон и две двуспальные кровати. Категории забронированных номеров не указаны.",
+      "has_balcony": null,
       "has_panoramic_windows": null,
-      "windows_badge": "Балкон в двух семейных номерах",
-      "three_rooms_available": true,
-      "rooms_availability_note": "Комбинация · Trip.com, 5–12 января: 1 стандарт за 1 763 ₽/сут и 2 семейных с балконом по 2 743 ₽/сут, всего 50 743 ₽ за 7 ночей. Бесплатная отмена до 2 января. На 6–13 января: Booking не показывает свободных номеров на весь срок. Островок — нет проверенной карточки. Agoda — мест нет.",
+      "windows_badge": "Балкон зависит от категории",
+      "three_rooms_available": null,
+      "rooms_availability_note": null,
       "kind": "hotel",
       "housing_type": "Номера в отеле",
       "photos": [
@@ -243,19 +245,7 @@
           "label": "Лобби"
         }
       ],
-      "trip_offer": {
-        "dates": "5–12 января 2027",
-        "checked": "2026-12-27",
-        "total": 50743,
-        "url": "https://www.trip.com/w/36L6TMW9fX2",
-        "note": "Trip.com, 5–12 января: 1 стандарт за 1 763 ₽/сут и 2 семейных с балконом по 2 743 ₽/сут, всего 50 743 ₽ за 7 ночей. Бесплатная отмена до 2 января."
-      },
-      "planned_stay": {
-        "dates": "6–13 января 2027",
-        "available": false,
-        "note": "Booking не показывает свободных номеров на весь срок. Островок — нет проверенной карточки. Agoda — мест нет.",
-        "checked": "2026-12-30"
-      }
+      "booked": true
     },
     {
       "id": "seana",
@@ -336,7 +326,8 @@
           "src": "./photos/seana/05-gym.jpg",
           "label": "Фитнес"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "gosia",
@@ -417,7 +408,8 @@
           "src": "./photos/gosia/05-pool.jpg",
           "label": "Бассейн"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "art",
@@ -449,7 +441,7 @@
         "Вечером рядом живая музыка"
       ],
       "verdict": "Проверить звукоизоляцию.",
-      "is_top_pick": true,
+      "is_top_pick": false,
       "source_url": "https://artnesthotel.com/",
       "map_url": "https://www.google.com/maps/search/?api=1&query=The%20Art%20Nest%20Hotel%20Nha%20Trang%20%D0%9D%D1%8F%D1%87%D0%B0%D0%BD%D0%B3",
       "added_date": "2026-12-23",
@@ -498,7 +490,8 @@
           "src": "./photos/art/05-pool.jpg",
           "label": "Бассейн"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "gonsala",
@@ -580,7 +573,8 @@
           "src": "./photos/gonsala/05-pool.jpg",
           "label": "Бассейн"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "panama",
@@ -661,7 +655,8 @@
           "src": "./photos/panama/05-pool.jpg",
           "label": "Бассейн"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "harry",
@@ -1024,7 +1019,7 @@
         "Гости отмечают очереди к лифтам"
       ],
       "verdict": "Балконы во всех трёх номерах. Гости отмечают очереди к лифтам.",
-      "is_top_pick": true,
+      "is_top_pick": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=Four%20Points%20by%20Sheraton%20Danang%20Danang%20Vietnam",
       "added_date": "2026-12-27",
       "reviews_summary": "Гостям нравится близость пляжа и вид. В часы пик приходится ждать лифт.",
@@ -1831,7 +1826,7 @@
         "https://www.airbnb.com/rooms/1410213197823352668"
       ],
       "map_url": "https://www.google.com/maps/search/?api=1&query=An%20Bang%20Beach%20Hoi%20An",
-      "is_top_pick": false,
+      "is_top_pick": true,
       "photos": [
         {
           "src": "./photos/dn14-1/01-bed.jpg",

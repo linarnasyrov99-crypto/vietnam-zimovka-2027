@@ -137,7 +137,7 @@ const CHECKLIST_DATA = [
 ];
 
 const state = {
-  resort: "nhatrang", // phuquoc | nhatrang | danang
+  resort: "phuquoc", // phuquoc | nhatrang | danang
   transfer: "car",   // car | plane
   overnight: false,  // +5 000 ₽ ночёвка перед вылетом из другого города
   days: 18,
@@ -250,7 +250,7 @@ function renderCalculator() {
   const rows=[
     {label:"Билет туда куплен: прямой Екб → Нячанг",sub:"5 янв, багаж · на двоих",val:calc.out},
     {label:"Обратно Фукуок → Екб",sub:"27 янв · "+(bestFlight?"Aviasales, на двоих":"ориентир на двоих"),val:calc.back},
-    {label:"Жильё ("+calc.days+" ночей)",sub:(state.housing==="comfort"?"Апарты / 3*":"Отель 4*")+" · "+fmt(resort.nightPrice[state.housing])+" ₽/ночь",val:calc.housingTotal}
+    {label:"Жильё · ориентир ("+calc.days+" ночей)",sub:(state.housing==="comfort"?"Апарты / 3*":"Отель 4*")+" · "+fmt(resort.nightPrice[state.housing])+" ₽/ночь",val:calc.housingTotal}
   ];
   rows.push(
     { label: "Дорога до аэропорта", sub: roadSub, val: calc.roadCost },
@@ -552,10 +552,20 @@ async function loadChat() {
     const rub = amount => amount.toLocaleString("ru-RU") + " ₽";
     const sort = document.querySelector("#chat-sort");
     let selected = "";
+    const archive=document.getElementById("show-archive");
+    archive.onchange=()=>show(selected);
     sort.onchange = () => show(selected);
     function rate(parent,o) {
       const box = add(parent,"div");
       box.className = "chat-rate";
+      if (o.booked) {
+        add(box,"strong","6 ночей");
+        return;
+      }
+      if (o.archived) {
+        add(box,"small","Архив · цены не обновляются");
+        return;
+      }
       if (o.price_nightly_family_rub) {
         add(box,"strong",rub(o.price_nightly_family_rub));
         add(box,"span"," / сутки с семьи");
@@ -570,17 +580,21 @@ async function loadChat() {
     function badges(parent,o) {
       const group = add(parent,"div");
       group.className = "chat-badges";
+      if (o.booked) add(group,"span",o.status).className="booking-badge";
+      if (o.archived) add(group,"span","Архив");
       if (o.housing_type) add(group,"span",o.housing_type).className="housing-type";
       const badge = add(group,"span",o.safety_badge);
       badge.className = "risk-" + o.safety_status;
       add(group,"span",o.windows_badge);
-      if (o.kind==="hotel") {
-        const rooms = add(group,"span",o.three_rooms_available===true ? (o.status==="Другие даты" ? "3 номера · комбо 5–12 янв" : o.rooms_availability_note?.includes("Комбинация") ? "3 номера · комбо" : "3 номера доступны") :
+      if (o.kind==="hotel" && !o.booked && !o.archived) {
+        const rooms=add(group,"span",o.three_rooms_available===true ?
+          (o.rooms_availability_note?.includes("Комбинация") ? "3 номера · комбо" : "3 номера доступны") :
           o.three_rooms_available===false ? "Нет 3 номеров на даты" : "3 номера не подтверждены");
         rooms.className = o.three_rooms_available===true ? "risk-safe" : "risk-caution";
       }
     }
     function total(o) {
+      if (o.archived) return "—";
       return o.price_total_rub ? "За "+o.nights+" ночей на всех "+rub(o.price_total_rub)+
         " · с семьи "+rub(o.price_per_family_rub) : o.price_note;
     }
@@ -592,8 +606,10 @@ async function loadChat() {
       showWeather("chat-weather",city);
       for (const btn of filter.children) btn.setAttribute("aria-pressed", btn.value === city);
       result.replaceChildren();
-      const items = data.options.filter(o => !city || o.city === city);
-      items.sort((a,b) => Number(b.status==="Доступно")-Number(a.status==="Доступно") ||
+      document.getElementById("archive-control").hidden=city!=="nhatrang";
+      const items = data.options.filter(o => (!city || o.city === city) &&
+        (!o.archived || (city==="nhatrang" && archive.checked)));
+      items.sort((a,b) => Number(!!a.archived)-Number(!!b.archived) || Number(b.status==="Доступно")-Number(a.status==="Доступно") ||
         (sort.value==="top" && (Number(a.safety_status==="danger")-Number(b.safety_status==="danger") ||
           Number(b.is_top_pick)-Number(a.is_top_pick) ||
           Number(!!(b.has_balcony && b.has_panoramic_windows))-Number(!!(a.has_balcony && a.has_panoramic_windows)))) ||
@@ -641,10 +657,10 @@ async function loadChat() {
         add(card, "small", o.city_name + " · " + o.dates);
         add(card, "h3", o.name);
         rate(card,o);
-        if (o.price_total_rub) add(card,"strong",total(o));
-        add(card, "p", o.price_note);
+        if (!o.archived && o.price_total_rub) add(card,"strong",total(o));
+        if (!o.archived) add(card, "p", o.price_note);
         badges(card,o);
-        if (o.rooms_availability_note) add(card,"p",o.rooms_availability_note);
+        if (!o.archived && o.rooms_availability_note) add(card,"p",o.rooms_availability_note);
         const box = add(card,"section");
         box.className = "chat-audit";
         add(box,"h4","Номера и окна");
@@ -661,7 +677,7 @@ async function loadChat() {
         }
         const dl = add(card, "dl");
         for (const [label, value] of Object.entries({
-          Статус:o.status, Рейтинг:o.rating || "Нет данных", Район:o.location_summary,
+          Статус:o.archived?"Архив":o.status, Рейтинг:o.rating || "Нет данных", Район:o.location_summary,
           Пляж:o.distance_beach, Аэропорт:o.distance_airport, Центр:o.distance_center,
           Покупки:o.markets_nearby, Досуг:o.attractions_nearby, Удобства:o.amenities,
           Плюсы:o.pros, Минусы:o.cons
@@ -671,7 +687,7 @@ async function loadChat() {
         }
         add(card, "p", o.verdict);
         const links = add(card, "footer");
-        for (const [label,url] of [["Цена на "+o.price_source,o.price_url],["Карта",o.map_url],["Исходная ссылка",o.source_url]]) {
+        for (const [label,url] of [["Цена на "+o.price_source,o.archived?null:o.price_url],["Карта",o.map_url],["Исходная ссылка",o.source_url]]) {
           if (!/^https:\/\//.test(url)) continue;
           const link = add(links, "a", label);
           Object.assign(link,{href:url,target:"_blank",rel:"noopener noreferrer"});
