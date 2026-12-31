@@ -1,5 +1,5 @@
 {
-  "updated_date": "2026-12-30",
+  "updated_date": "2026-12-31",
   "cities": {
     "nhatrang": {
       "normal": {
@@ -10,66 +10,66 @@
       "days": [
         {
           "date": "2027-01-06",
-          "max": 28.1,
-          "min": 23.3,
+          "max": 28.5,
+          "min": 23.5,
           "rain": 0.0,
-          "chance": 43,
-          "code": 3
+          "chance": 53,
+          "code": 2
         },
         {
           "date": "2027-01-07",
-          "max": 27.2,
+          "max": 27.0,
           "min": 23.2,
-          "rain": 1.8,
-          "chance": 61,
+          "rain": 0.6,
+          "chance": 65,
           "code": 51
         },
         {
           "date": "2027-01-08",
-          "max": 26.6,
-          "min": 21.8,
-          "rain": 0.6,
+          "max": 26.9,
+          "min": 21.5,
+          "rain": 0.0,
           "chance": 24,
-          "code": 51
+          "code": 3
         },
         {
           "date": "2027-01-09",
-          "max": 27.3,
-          "min": 21.6,
+          "max": 27.6,
+          "min": 21.8,
           "rain": 0.0,
-          "chance": 18,
+          "chance": 22,
           "code": 2
         },
         {
           "date": "2027-01-10",
-          "max": 28.2,
-          "min": 21.1,
-          "rain": 0.0,
-          "chance": 45,
-          "code": 45
+          "max": 27.9,
+          "min": 22.4,
+          "rain": 0.4,
+          "chance": 53,
+          "code": 51
         },
         {
           "date": "2027-01-11",
-          "max": 27.9,
-          "min": 23.4,
-          "rain": 0.6,
-          "chance": 70,
-          "code": 51
+          "max": 27.5,
+          "min": 23.2,
+          "rain": 8.2,
+          "chance": 78,
+          "code": 53
         },
         {
           "date": "2027-01-12",
-          "max": 28.6,
-          "min": 23.3,
-          "rain": 2.8,
-          "chance": 77,
-          "code": 51
+          "max": 27.2,
+          "min": 23.0,
+          "rain": 1.0,
+          "chance": 79,
+          "code": 53
         },
         {
           "date": "2027-01-13",
-          "max": 28.4,
-          "min": 23.1,
-          "rain": 2.4,
-          "chance": 65,
+          "max": 27.9,
+          "min": 24.0,
+          "rain": 1.6,
+          "chance": 74,
           "code": 51
         }
       ]
@@ -83,30 +83,35 @@
       "days": [
         {
           "date": "2027-01-13",
-          "max": 30.9,
-          "min": 24.5,
-          "rain": 1.6,
-          "chance": 45,
+          "max": 32.8,
+          "min": 24.2,
+          "rain": 1.0,
+          "chance": 33,
           "code": 51
         },
         {
           "date": "2027-01-14",
-          "max": 30.9,
-          "min": 24.2,
-          "rain": 1.5,
-          "chance": 48,
-          "code": 51
+          "max": 31.3,
+          "min": 23.3,
+          "rain": 5.6,
+          "chance": 37,
+          "code": 53
         },
         {
           "date": "2027-01-15",
+          "max": 30.7,
+          "min": 23.5,
+          "rain": 2.6,
+          "chance": 50,
+          "code": 53
+        },
+        {
+          "date": "2027-01-16",
           "max": null,
           "min": null,
           "rain": null,
-          "chance": 59,
+          "chance": 52,
           "code": null
-        },
-        {
-          "date": "2027-01-16"
         },
         {
           "date": "2027-01-17"
@@ -152,30 +157,35 @@
       "days": [
         {
           "date": "2027-01-13",
-          "max": 27.4,
-          "min": 21.1,
-          "rain": 2.2,
-          "chance": 47,
-          "code": 53
+          "max": 26.6,
+          "min": 20.4,
+          "rain": 4.6,
+          "chance": 44,
+          "code": 51
         },
         {
           "date": "2027-01-14",
-          "max": 24.4,
-          "min": 22.8,
-          "rain": 10.85,
-          "chance": 75,
-          "code": 53
+          "max": 26.2,
+          "min": 21.8,
+          "rain": 2.4,
+          "chance": 55,
+          "code": 51
         },
         {
           "date": "2027-01-15",
+          "max": 24.4,
+          "min": 19.7,
+          "rain": 1.1,
+          "chance": 85,
+          "code": 51
+        },
+        {
+          "date": "2027-01-16",
           "max": null,
           "min": null,
           "rain": null,
-          "chance": 61,
+          "chance": 65,
           "code": null
-        },
-        {
-          "date": "2027-01-16"
         },
         {
           "date": "2027-01-17"
