@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T10:35:16+05:00",
-  "updated_label": "02.01.2027 10:35 Екб",
+  "updated_at": "2027-01-02T12:35:24+05:00",
+  "updated_label": "02.01.2027 12:35 Екб",
   "window": "2027-02-02..2027-02-04 (Фукуок → Екб / Уфа)",
   "target_date": "2027-02-02..2027-02-04",
   "source": "Aviasales (explore-api.aviasales.ru)",
@@ -1001,22 +1001,22 @@
         {
           "one_way": true,
           "open_jaw": false,
-          "price": 42572,
-          "depart_date": "2027-02-03",
-          "return_date": null,
-          "nights": null,
-          "changes": 3,
-          "url": "https://www.aviasales.ru/search/PQC0302SVX2"
-        },
-        {
-          "one_way": true,
-          "open_jaw": false,
           "price": 42585,
           "depart_date": "2027-02-02",
           "return_date": null,
           "nights": null,
           "changes": 3,
           "url": "https://www.aviasales.ru/search/PQC0202SVX2"
+        },
+        {
+          "one_way": true,
+          "open_jaw": false,
+          "price": 43372,
+          "depart_date": "2027-02-03",
+          "return_date": null,
+          "nights": null,
+          "changes": 3,
+          "url": "https://www.aviasales.ru/search/PQC0302SVX2"
         },
         {
           "one_way": true,
@@ -1041,15 +1041,25 @@
       "best_any": {
         "one_way": true,
         "open_jaw": false,
-        "price": 40468,
-        "depart_date": "2027-02-02",
+        "price": 38868,
+        "depart_date": "2027-02-04",
         "return_date": null,
         "nights": null,
         "changes": 3,
-        "url": "https://www.aviasales.ru/search/PQC0202UFA2"
+        "url": "https://www.aviasales.ru/search/PQC0402UFA2"
       },
       "best_direct": null,
       "options": [
+        {
+          "one_way": true,
+          "open_jaw": false,
+          "price": 38868,
+          "depart_date": "2027-02-04",
+          "return_date": null,
+          "nights": null,
+          "changes": 3,
+          "url": "https://www.aviasales.ru/search/PQC0402UFA2"
+        },
         {
           "one_way": true,
           "open_jaw": false,
@@ -1059,19 +1069,9 @@
           "nights": null,
           "changes": 3,
           "url": "https://www.aviasales.ru/search/PQC0202UFA2"
-        },
-        {
-          "one_way": true,
-          "open_jaw": false,
-          "price": 47125,
-          "depart_date": "2027-02-04",
-          "return_date": null,
-          "nights": null,
-          "changes": 3,
-          "url": "https://www.aviasales.ru/search/PQC0402UFA2"
         }
       ],
-      "url": "https://www.aviasales.ru/search/PQC0202UFA2"
+      "url": "https://www.aviasales.ru/search/PQC0402UFA2"
     }
   },
   "highlights": [
@@ -1113,12 +1113,12 @@
       "resort_name": "Уфа",
       "one_way": true,
       "open_jaw": false,
-      "price": 40468,
-      "depart_date": "2027-02-02",
+      "price": 38868,
+      "depart_date": "2027-02-04",
       "return_date": null,
       "nights": null,
       "changes": 3,
-      "url": "https://www.aviasales.ru/search/PQC0202UFA2"
+      "url": "https://www.aviasales.ru/search/PQC0402UFA2"
     }
   ]
 }
